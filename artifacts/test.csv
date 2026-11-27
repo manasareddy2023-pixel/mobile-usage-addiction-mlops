@@ -1,0 +1,1201 @@
+Name,Age,Gender,Location,Daily_Usage_Hours,Sleep_Hours,Interllectual_Performance,Social_Interactions,Exercise_Hours,Anxiety_Level,Depression_Level,Self_Esteem,Screen_Time_Before_Bed,Phone_Checks_Per_Day,Apps_Used_Daily,Time_on_Social_Media,Time_on_Gaming,Time_on_Education,Phone_Usage_Purpose,Family_Communication,Weekend_Usage_Hours,Addiction_Level
+Maria Simon,17,Female,Timothyfurt,6.4,7.2,89,7,0.3,8,8,1,1.0,86,8,2.8,0.0,1.3,Social Media,9,9.6,8.9
+Timothy Taylor,63,Female,Thomasmouth,5.5,6.5,67,10,0.9,10,2,4,1.8,120,14,2.8,1.1,1.8,Browsing,7,3.9,10.0
+Caitlin Cook,17,Female,Floresview,8.9,7.0,93,9,1.4,9,8,3,0.0,70,5,1.8,1.8,0.5,Browsing,9,4.4,10.0
+Chelsea Wagner,15,Female,New Kim,4.3,7.1,95,1,1.6,5,10,10,2.1,88,17,2.8,3.0,1.5,Browsing,1,4.9,10.0
+Sean Valdez,25,Male,Amandaborough,8.3,5.6,51,3,0.7,3,4,6,1.0,110,20,3.9,2.0,1.6,Education,2,9.0,10.0
+Timothy Thompson,13,Female,Maddoxbury,5.6,9.2,82,10,2.5,10,4,9,0.1,78,9,0.8,1.2,1.5,Gaming,7,8.3,6.4
+Duane Rivers,16,Female,North Alexton,5.0,6.1,53,0,1.6,1,4,8,0.6,85,5,3.5,0.8,1.1,Education,9,6.6,9.0
+Elizabeth Harding,16,Female,Wilsonside,7.3,6.3,77,6,0.5,3,5,6,0.7,138,6,2.8,1.7,2.4,Browsing,4,8.6,10.0
+Michael Odonnell Jr.,14,Male,East Jessica,2.7,7.7,70,5,1.1,5,5,5,1.2,135,20,2.8,2.3,1.1,Browsing,9,5.4,10.0
+Rachel Garrett,16,Male,West Vanessaport,3.3,5.7,83,10,0.8,7,5,8,1.6,120,7,2.8,2.9,2.2,Gaming,10,8.1,10.0
+Phillip Mcdonald,23,Female,Lake Matthewburgh,5.2,4.9,89,5,0.4,3,7,9,0.7,91,7,2.6,4.0,1.1,Gaming,9,3.4,10.0
+Rebecca Fisher,15,Female,Avilafurt,7.1,4.7,80,5,1.2,1,8,7,1.0,148,17,2.7,0.3,1.5,Social Media,7,6.7,10.0
+Elizabeth Horn,19,Male,North Michaelton,4.8,9.1,75,2,1.4,2,7,7,0.4,103,16,1.6,2.4,1.0,Browsing,1,5.3,9.5
+Erika Brown,15,Female,Lake Alyssabury,6.2,6.1,75,6,0.2,8,3,2,1.2,76,8,2.1,1.0,1.4,Social Media,6,6.5,9.4
+Katherine Estrada,29,Other,Mooreburgh,3.2,4.2,67,5,0.1,7,2,3,1.5,89,9,3.1,1.1,0.9,Other,9,0.7,8.9
+Angela Duncan,17,Male,Lake Rebekah,5.5,8.5,64,8,0.0,9,9,1,0.6,41,7,2.3,2.7,0.3,Other,10,7.0,8.5
+Christopher Johnson,15,Male,Janettown,6.1,6.7,66,7,1.3,3,8,4,0.8,48,12,1.4,2.6,0.3,Browsing,1,3.1,10.0
+Holly King,72,Other,Jonathanchester,3.6,5.3,79,9,1.1,4,5,7,1.1,113,10,3.5,0.4,0.7,Education,4,7.0,9.1
+Kelly Kelly,15,Female,New Charles,4.0,6.5,87,8,0.2,2,10,9,1.7,59,6,4.1,0.4,0.3,Social Media,1,5.3,7.6
+Alexander Bailey,15,Other,Jasminville,0.8,7.4,70,7,1.7,9,1,1,0.8,67,10,2.9,0.9,1.2,Browsing,6,8.9,4.2
+Erica Allen,15,Female,Desireeville,4.7,5.2,58,10,0.5,2,10,5,0.6,65,17,2.2,0.7,1.0,Social Media,8,6.1,9.7
+Justin Reed,33,Female,Sarahshire,6.1,6.2,55,9,0.7,5,3,6,1.1,37,16,3.7,1.9,0.0,Other,8,7.4,10.0
+Joseph Reynolds,59,Other,South Carrie,6.5,5.6,83,0,1.5,10,4,3,1.5,64,11,2.2,2.7,1.0,Social Media,2,7.3,10.0
+Nicole Long,15,Female,South Jacob,3.2,6.8,63,3,0.0,4,9,1,0.6,126,19,2.8,3.1,0.6,Other,1,4.9,10.0
+Jared Howard,89,Male,Matthewshire,5.5,4.2,98,5,2.1,3,8,2,0.0,41,10,3.3,1.4,1.4,Browsing,7,4.2,10.0
+Robert Conley,74,Other,Brandonmouth,6.0,5.3,98,5,0.0,10,8,5,1.0,34,8,0.6,1.8,0.8,Gaming,8,7.8,8.0
+Jonathan Martinez,18,Female,Oliverview,5.6,6.5,87,3,1.0,7,5,3,0.6,118,13,2.4,0.6,1.1,Education,7,2.9,10.0
+Raymond Williams,23,Male,Port Rachelbury,7.1,6.3,63,9,1.2,9,4,10,2.2,137,16,3.2,1.3,0.2,Education,3,7.1,10.0
+Christopher Newman,66,Other,Brandonbury,5.3,6.1,98,2,1.7,9,4,2,1.1,51,7,3.2,0.0,0.9,Other,1,6.1,7.9
+Robert Ruiz,84,Female,Claireville,1.4,8.4,63,1,1.1,3,4,10,0.9,130,20,3.2,1.1,1.5,Browsing,4,5.5,8.1
+Christopher Green,21,Male,Hallton,1.1,5.5,78,0,0.8,9,1,7,0.6,126,11,2.7,0.6,0.4,Social Media,5,7.1,6.4
+Tiffany Burns,54,Other,Lake Hollychester,5.6,7.4,87,0,2.0,4,5,6,0.7,98,10,2.4,3.4,0.1,Other,2,8.4,10.0
+Dakota Daugherty,12,Female,Kathleenstad,6.3,8.2,77,10,1.9,5,10,6,0.9,95,5,2.8,1.2,1.3,Other,9,4.7,9.1
+Benjamin Delgado,17,Female,Mooreland,2.6,4.5,62,2,0.0,9,4,6,1.0,46,14,2.9,0.0,0.7,Browsing,4,8.0,7.0
+James Henderson,15,Female,Aliciamouth,1.2,8.0,98,3,1.5,6,8,3,0.9,82,19,4.5,0.0,0.7,Other,4,6.4,7.1
+Tammy Carter,19,Other,Marktown,7.4,6.3,75,6,1.5,9,7,2,0.3,85,9,2.9,2.9,0.0,Social Media,1,7.6,10.0
+Peter Villa,82,Female,Frankborough,5.5,5.7,92,7,0.6,10,10,5,1.2,91,12,2.3,0.9,1.4,Browsing,1,3.9,10.0
+Wendy Perry,16,Female,West James,6.1,3.2,60,4,0.5,5,8,1,1.3,48,11,2.0,2.8,0.4,Other,4,7.5,10.0
+Dean Ellis DVM,49,Male,Smithmouth,2.2,7.4,57,8,2.1,10,7,6,0.9,20,7,3.0,1.2,2.1,Other,5,5.2,4.5
+Miranda Lee,15,Male,North Henryfort,11.0,8.1,75,8,0.3,8,7,8,0.3,139,19,3.2,4.0,1.2,Social Media,5,4.1,10.0
+Jaime Barajas,18,Female,West Timothyshire,0.0,7.3,90,3,0.1,10,9,6,1.2,34,18,2.1,1.8,0.2,Education,7,9.4,4.5
+Morgan Weaver,19,Female,Lake Donald,6.1,6.5,82,6,0.6,4,4,4,1.1,95,10,2.8,2.5,2.3,Browsing,1,5.1,10.0
+Wyatt Mills,15,Female,Campbellland,4.3,6.3,87,6,1.8,3,9,3,1.1,129,20,1.2,1.5,1.3,Gaming,7,6.1,10.0
+Christine Webb,69,Male,Rachelside,8.0,4.8,74,0,1.9,6,4,4,0.8,80,19,3.7,1.8,2.1,Gaming,6,1.5,10.0
+Alyssa Soto,57,Male,Christensenhaven,6.4,5.5,82,7,0.5,1,9,9,0.3,64,12,5.0,0.3,0.0,Gaming,2,8.7,10.0
+Michael Wilkerson,89,Male,New David,3.9,9.1,100,8,1.0,9,1,3,1.1,116,8,3.0,1.2,1.9,Other,8,8.9,7.5
+Julia Smith,58,Female,Christybury,3.7,6.9,91,2,2.6,7,8,3,1.0,62,11,2.3,2.1,1.0,Other,1,8.0,8.1
+David Newton,6,Other,West Scott,2.8,7.1,64,1,0.1,4,2,4,0.8,109,12,3.1,1.0,1.6,Social Media,7,4.6,7.9
+Erin Hall,16,Other,Robinsonville,6.8,5.6,89,7,2.0,7,1,5,1.6,25,8,2.7,2.1,1.8,Browsing,7,6.8,10.0
+Mackenzie Wright,13,Male,Antoniohaven,4.8,8.6,78,8,0.0,3,3,10,1.0,51,9,3.0,2.4,1.6,Social Media,7,7.1,8.7
+Roberta Hoover,16,Other,Jamesshire,4.0,6.7,57,10,1.0,9,10,9,1.1,123,20,3.9,1.5,0.0,Education,9,7.7,10.0
+Michael Richard,19,Other,New Robin,5.3,6.9,51,0,0.0,9,9,4,1.4,143,10,2.1,1.6,1.5,Gaming,4,3.5,10.0
+Yvonne Davis,14,Female,Peterside,3.7,6.9,65,6,0.1,2,4,10,1.0,149,10,1.1,0.1,1.0,Social Media,6,6.1,6.4
+Mrs. Kristina Watson,39,Female,North Janetview,7.6,6.5,88,8,0.6,5,6,4,1.3,134,12,2.1,1.6,1.2,Education,4,12.0,10.0
+Douglas Mason,62,Other,New Darlene,5.9,5.0,74,1,1.0,9,8,3,0.8,94,6,4.6,2.7,1.2,Gaming,2,4.0,10.0
+Michael Odonnell Jr.,23,Male,East Jessica,2.7,7.7,70,5,1.1,5,5,5,1.2,135,20,2.8,2.3,1.1,Browsing,9,5.4,10.0
+John Kim,16,Male,Lake Pamelaberg,2.5,6.7,81,1,1.6,7,1,8,0.6,85,6,1.2,2.1,0.7,Other,5,7.4,5.4
+Timothy Adams,13,Other,New Larry,6.1,7.2,72,8,0.3,6,2,9,0.9,140,8,1.4,1.8,0.3,Browsing,3,4.7,10.0
+Patricia Hutchinson,15,Male,Lake Michael,3.7,6.1,76,6,0.0,8,3,2,0.8,54,15,3.4,0.3,1.1,Social Media,2,6.1,8.4
+Jorge Cox,30,Other,East Nathanmouth,3.5,7.2,65,4,1.2,2,8,8,0.1,113,12,0.8,0.6,1.2,Social Media,2,6.0,6.0
+Diana Taylor,67,Other,West Alyssa,5.6,6.0,60,10,1.7,9,4,10,1.1,92,7,2.8,1.5,0.3,Education,6,4.8,10.0
+Rose Figueroa,17,Male,Robertohaven,3.4,6.0,50,9,0.9,1,10,5,0.3,150,5,1.6,0.3,1.2,Social Media,5,4.7,6.3
+Kelly Long,59,Other,Jamesfurt,5.0,7.1,95,7,0.8,7,6,4,1.9,29,9,2.8,1.0,1.9,Education,1,6.5,7.6
+Cynthia Crawford,66,Female,Adamsstad,6.8,8.3,59,3,0.9,10,6,5,1.4,105,17,2.8,0.7,2.1,Gaming,7,6.0,10.0
+Anita Todd,14,Female,Shawnchester,4.5,6.8,67,0,1.0,9,3,9,1.8,95,16,3.8,1.9,0.2,Education,2,5.6,10.0
+Victoria Huff,73,Female,Donnaside,7.1,3.0,56,6,0.0,1,4,1,1.4,116,18,2.2,2.3,2.1,Other,5,4.1,10.0
+Shane Jefferson,94,Male,Wagnershire,3.5,6.5,100,9,2.0,8,4,5,0.9,150,12,0.2,2.3,1.6,Gaming,7,2.7,8.1
+Heather Wilson,16,Male,Chelseafurt,4.3,3.9,64,2,2.9,10,10,6,0.6,119,9,1.1,1.4,1.8,Other,4,6.7,9.0
+William Mendoza,13,Female,Mccannshire,5.0,8.6,81,9,0.8,9,9,2,0.1,97,11,1.8,1.4,0.4,Other,10,4.7,8.0
+Natalie Wood,13,Female,Lopezchester,4.9,7.2,56,7,0.5,10,10,8,1.1,42,17,2.8,1.1,2.4,Social Media,1,6.7,9.4
+Latoya Thomas,66,Other,Angelaburgh,7.8,5.4,91,8,0.9,9,6,4,1.0,147,11,2.8,1.3,0.9,Browsing,10,2.4,10.0
+Dana Koch,47,Male,Jenniferton,3.8,4.2,95,2,0.0,2,8,2,1.1,24,5,3.5,1.5,0.3,Education,5,8.8,8.2
+David White,19,Other,Andersonborough,1.4,6.1,62,5,0.4,8,2,1,0.3,77,8,1.4,1.5,1.3,Browsing,2,3.0,4.4
+Mrs. Jennifer Pena,19,Other,Larrystad,6.0,7.7,96,3,0.8,10,6,3,0.4,132,5,1.9,2.0,2.2,Education,1,4.8,9.7
+William Norris,11,Female,West Josephmouth,3.0,4.8,68,7,2.3,3,8,5,0.2,51,8,2.1,1.8,0.3,Social Media,2,5.9,7.1
+Heather Smith DVM,13,Female,Brownton,4.1,9.2,77,10,0.8,3,1,6,0.9,22,17,2.6,1.0,1.9,Gaming,2,1.0,6.9
+Ivan Martinez,18,Other,Sophiachester,5.0,6.6,82,1,1.3,7,5,5,0.4,25,14,0.5,1.0,0.0,Other,1,4.8,6.5
+David Harvey,19,Male,Port Carrietown,5.2,8.6,76,1,1.8,10,3,6,1.1,33,8,2.0,1.0,1.6,Other,5,8.8,6.2
+Scott Phillips,15,Male,East Patrick,3.9,6.8,67,8,1.0,3,3,10,2.0,108,5,3.0,0.0,0.9,Education,9,5.5,6.7
+Sarah Butler,18,Male,Lake Stacey,6.0,4.4,77,8,0.6,7,4,3,0.9,110,12,1.3,0.1,0.8,Education,5,6.6,9.8
+Christopher Gonzalez,46,Female,Jonathanshire,0.9,7.1,76,0,1.3,2,8,2,0.3,37,19,2.9,3.0,0.3,Education,3,8.3,7.8
+Michael Armstrong,88,Male,New Calvinhaven,3.2,7.0,100,3,0.6,5,8,5,0.5,35,11,2.2,1.6,0.7,Browsing,1,8.3,6.4
+Benjamin Miller,12,Female,Matthewport,4.3,3.2,91,4,0.4,6,4,5,1.9,104,20,2.6,1.1,0.9,Browsing,4,6.5,10.0
+Bianca Williams,19,Female,North Reginahaven,9.7,5.8,76,0,2.6,2,7,9,1.5,100,12,1.7,0.4,0.6,Gaming,7,7.6,10.0
+Debbie Alexander,17,Male,New Josephhaven,4.5,4.4,86,9,1.6,9,10,4,1.8,46,13,3.6,0.6,1.5,Other,1,7.7,10.0
+Patricia Clark,9,Female,Lake Brianaville,4.9,7.1,59,0,1.4,10,2,3,1.1,115,19,2.7,2.4,0.5,Browsing,5,6.9,10.0
+Sharon Kelly,15,Other,North Michael,6.0,3.0,88,7,0.3,9,10,2,0.7,27,8,3.0,1.2,1.1,Browsing,8,4.7,10.0
+Paul Rodriguez,24,Male,Lake Holly,2.8,4.4,60,8,0.0,2,4,7,1.2,95,9,2.8,0.4,0.5,Gaming,10,8.1,7.5
+Seth Martinez,57,Other,Drakeland,2.2,10.0,62,6,1.7,1,1,10,1.6,46,14,4.1,3.6,1.3,Education,5,5.2,8.6
+Robert Novak,15,Other,Lake Carolberg,5.1,4.7,85,5,0.4,10,5,8,1.1,57,6,1.3,1.2,0.7,Browsing,7,4.7,7.6
+David Oliver,17,Other,Melendeztown,5.7,7.2,82,5,1.9,9,9,7,1.2,66,20,3.8,1.2,0.5,Education,9,4.9,10.0
+Ms. Judy Allen,17,Male,Port Danielshire,4.4,5.5,57,9,0.2,9,10,5,0.8,136,8,1.1,1.3,0.7,Education,4,4.7,8.4
+Jessica Hall,7,Other,Greenshire,4.9,4.5,95,2,1.4,8,9,2,0.7,21,17,3.0,1.2,0.0,Gaming,8,3.5,10.0
+Kim Christian,13,Male,Millsbury,3.7,5.3,79,3,1.2,8,3,4,1.4,96,7,2.5,1.6,2.2,Browsing,7,5.3,8.5
+Pamela Johnson,15,Male,Derrickville,11.0,7.7,59,2,0.4,7,7,2,2.1,81,10,1.6,1.6,1.4,Browsing,8,6.2,10.0
+Richard Lamb,96,Male,Clarkton,6.0,7.6,61,3,1.1,6,6,3,1.5,95,20,2.9,0.0,0.6,Other,7,5.0,10.0
+Carrie Burnett,13,Other,Franklinmouth,0.9,7.9,67,1,0.9,2,2,4,1.4,62,11,3.1,0.0,1.8,Other,9,4.2,3.5
+Angel Hale,16,Female,Hugheschester,5.4,9.8,85,1,0.2,8,7,6,0.9,20,18,3.2,0.6,1.0,Gaming,7,5.2,8.3
+David Frost,13,Other,West Josephborough,7.3,8.1,76,0,2.4,1,1,5,1.5,51,8,1.9,1.5,1.6,Social Media,2,4.9,9.3
+Desiree Brady,19,Male,East Amanda,6.9,3.6,79,5,1.0,5,5,10,0.8,32,7,2.0,1.3,1.2,Education,7,6.6,10.0
+Danny Terry,14,Female,Smithhaven,2.4,8.2,99,10,0.0,7,5,10,1.5,68,14,2.5,2.2,1.4,Education,4,5.9,7.2
+John Ramos,14,Male,Gomezport,1.3,7.6,66,5,1.7,1,3,1,1.7,69,16,2.8,2.1,0.6,Gaming,10,3.3,7.0
+Dr. Jacqueline Carroll DDS,11,Other,Tinaview,1.2,3.8,81,5,0.9,7,3,9,1.2,52,8,3.4,0.3,1.4,Gaming,3,6.3,5.6
+Vanessa Farrell,73,Other,Lake Brenda,4.4,8.7,88,1,0.3,10,4,1,1.1,150,20,3.2,0.1,0.8,Other,4,5.4,10.0
+Jessica Day,14,Other,Port Jamesside,4.2,3.9,50,7,1.7,9,4,6,1.6,127,14,4.3,2.6,1.7,Gaming,7,4.4,10.0
+Anita Todd,32,Female,Shawnchester,4.5,6.8,67,0,1.0,9,3,9,1.8,95,16,3.8,1.9,0.2,Education,2,5.6,10.0
+Kayla Adams,13,Female,Lake Jamie,5.6,5.6,71,3,1.3,10,2,9,0.7,76,19,1.7,0.3,1.2,Gaming,3,5.8,10.0
+Amy Greene,48,Female,Port Nicholasberg,7.9,8.5,96,6,0.1,5,2,4,1.0,58,9,2.2,1.9,1.3,Education,5,3.5,10.0
+Stephanie Gutierrez,14,Male,Patrickhaven,3.2,4.8,50,3,1.4,3,1,3,1.1,89,7,1.9,2.6,0.9,Social Media,10,3.8,8.5
+Lance Butler,14,Male,Clarkbury,6.9,5.8,63,5,0.5,4,1,1,1.2,103,14,2.5,1.2,1.1,Education,6,6.4,10.0
+Jessica Berg,18,Male,Carsonshire,0.6,7.8,74,0,1.1,9,3,2,0.2,142,17,3.7,1.7,1.1,Browsing,10,6.2,8.3
+Ruth Kim,84,Male,Cookmouth,5.1,4.9,59,5,0.0,9,4,6,0.9,20,18,2.8,0.3,2.3,Social Media,3,4.5,9.8
+Lauren Beck,17,Male,Sharpland,7.4,6.3,75,0,0.8,2,10,1,1.6,98,12,1.2,0.3,0.4,Gaming,5,8.2,10.0
+Maria Fuller DDS,15,Other,South Jamesborough,2.9,5.8,67,9,0.0,7,3,1,1.1,86,13,2.6,1.7,0.9,Education,8,7.0,8.6
+Aaron Parker,15,Male,Port Maryborough,6.8,7.4,100,9,1.1,6,7,7,1.9,123,11,4.2,1.6,0.7,Social Media,5,6.8,10.0
+Travis Owens,18,Male,Vaughnside,4.5,5.2,66,1,2.1,3,4,1,1.3,144,16,1.0,2.3,2.1,Social Media,10,3.5,10.0
+Logan Ortega,16,Male,Robertsfort,4.7,7.6,58,9,0.4,10,6,9,0.2,98,16,3.5,1.1,0.2,Education,1,9.6,10.0
+Richard Dawson,16,Male,West Jody,4.8,7.7,50,8,0.9,2,4,8,0.9,102,8,2.2,0.6,1.7,Social Media,4,8.9,7.4
+William Hernandez,16,Male,Williamborough,6.3,6.3,62,10,1.4,1,5,4,0.2,40,9,2.6,1.1,0.4,Other,3,3.5,9.4
+Jessica Walker,15,Male,Claymouth,4.3,6.1,59,10,0.6,4,3,6,0.6,88,15,2.0,0.3,0.2,Other,8,2.6,8.3
+Linda Fletcher,51,Female,Lake Samanthabury,5.3,7.7,63,1,2.2,10,6,4,0.7,135,6,1.7,2.4,1.6,Other,9,5.7,9.4
+Martha Moon,17,Female,Carrieberg,4.5,5.4,83,2,1.9,6,6,4,1.0,24,16,1.5,1.1,0.2,Other,2,6.7,8.1
+Joshua Sullivan,42,Other,Millerberg,5.0,6.9,78,8,1.2,4,8,6,0.9,75,13,1.7,0.5,1.0,Social Media,7,6.6,7.8
+Ronald Robertson,85,Female,West Amber,5.3,8.8,99,9,0.7,4,9,3,1.3,119,11,0.7,2.9,1.8,Other,4,6.2,9.1
+Kelly Stanley,86,Female,Lake Joseph,4.6,8.7,98,7,1.2,4,6,1,1.4,122,10,3.8,1.9,0.2,Browsing,5,9.5,10.0
+Tina Powell,66,Female,Heatherland,8.0,5.9,80,9,1.3,10,9,4,1.9,28,6,1.5,1.6,1.2,Other,9,5.9,9.9
+Fernando Alexander,27,Female,West Melissabury,4.7,5.3,94,1,1.5,9,6,4,0.5,104,12,2.5,1.9,0.9,Social Media,4,4.5,10.0
+Gregory Washington,15,Other,Hollymouth,4.7,6.8,86,8,1.1,4,2,4,0.4,105,5,1.8,0.9,0.7,Browsing,7,4.6,7.1
+Joshua Cox,8,Male,Davidsonland,6.3,6.1,98,0,0.7,2,6,10,0.5,113,14,3.2,0.4,1.3,Other,2,2.0,10.0
+Melissa Williams,13,Male,East Nataliemouth,7.5,4.5,90,1,1.8,8,7,3,1.4,66,19,1.1,0.0,0.6,Education,8,7.3,10.0
+Kelly Gonzalez,13,Female,Mahoneyshire,3.6,6.1,73,6,0.0,4,10,7,1.0,37,17,3.1,1.1,1.4,Browsing,8,5.3,8.9
+Sarah Lam,70,Female,Dayside,3.8,9.7,75,8,0.8,6,10,4,1.4,115,10,1.0,2.6,2.2,Browsing,5,6.3,6.8
+Michelle Scott,82,Other,Taylorbury,5.7,6.2,97,4,1.4,7,2,4,0.8,134,14,2.3,1.5,0.0,Social Media,5,5.2,10.0
+Cassandra Hinton,38,Male,Woodmouth,3.4,5.8,73,8,2.0,6,10,7,1.2,128,14,2.4,1.7,1.9,Browsing,4,7.8,10.0
+Sandra Miller,14,Male,Sydneyshire,4.8,6.3,80,2,1.3,6,5,2,0.8,103,19,2.5,2.2,1.4,Social Media,8,11.5,10.0
+Dr. Elizabeth Porter,50,Other,Mirandaborough,2.1,7.3,71,7,0.5,4,1,4,1.7,54,9,2.5,1.5,1.6,Education,5,2.1,5.3
+Luis Nelson,98,Other,Ambermouth,4.0,5.3,62,6,0.8,7,1,7,0.7,119,8,3.5,1.2,0.8,Social Media,4,4.9,10.0
+Ian Lawson,18,Female,North Charlesmouth,6.5,6.9,53,2,0.9,3,7,5,0.9,64,15,1.8,0.9,1.7,Education,5,4.7,10.0
+Jennifer Hudson,19,Male,Vickifurt,4.2,6.9,86,8,1.7,5,1,9,1.0,100,15,2.6,2.2,0.9,Browsing,4,6.9,10.0
+Michael Johnson,14,Female,Lopezville,7.3,3.7,52,0,0.5,2,9,5,1.3,66,6,3.0,3.1,0.0,Browsing,2,5.5,10.0
+Carol White,17,Male,Hallland,2.6,8.3,100,8,0.5,10,3,9,1.6,123,19,0.5,0.0,0.7,Gaming,7,6.7,5.2
+Mitchell Kline,15,Other,Nicolehaven,5.7,6.7,74,5,1.1,1,6,10,1.7,54,5,2.1,3.9,1.0,Gaming,8,4.9,10.0
+Michelle Jones,10,Female,Matthewland,5.1,4.3,63,9,1.3,4,8,6,0.0,49,6,3.0,0.8,2.2,Browsing,1,7.9,8.9
+James Jones,85,Male,Sharpbury,6.2,4.9,78,8,1.9,4,3,5,0.9,63,8,1.9,1.9,0.1,Education,9,4.4,10.0
+Anna Collins,16,Other,East Matthewfort,4.1,6.9,99,8,0.0,10,2,6,2.2,31,13,1.8,2.2,1.7,Other,10,6.3,7.9
+Mr. Zachary Randall,17,Male,East Colleenburgh,4.2,7.9,67,3,0.7,9,7,1,0.8,56,19,2.4,1.0,0.7,Social Media,10,7.4,8.6
+Heather Gonzalez,16,Other,Danielton,4.9,5.0,70,4,0.1,3,4,3,1.2,80,18,3.6,0.3,1.1,Other,10,5.7,10.0
+Garrett Brown,18,Other,Barajasshire,2.6,5.4,86,6,0.8,6,9,3,0.9,90,12,2.9,1.4,1.3,Education,4,5.9,8.4
+Sheila Powell,15,Male,New Davidhaven,5.4,6.1,80,10,1.3,1,5,8,0.8,108,13,1.3,0.7,1.2,Gaming,6,1.4,9.1
+Melinda Flores,26,Male,Campbellfort,7.0,7.4,58,0,0.3,4,9,6,1.0,56,9,1.7,0.8,1.5,Other,3,9.5,8.7
+Jeffrey Gallagher,15,Female,North Heather,6.3,6.9,62,3,2.0,2,3,1,0.4,91,7,3.8,2.5,1.2,Browsing,4,7.4,10.0
+Margaret Ortega,77,Female,South Joshuaton,4.6,6.3,74,0,1.4,8,9,9,0.5,58,12,3.3,0.3,0.8,Social Media,4,10.1,8.6
+Ashley Ingram,19,Female,Sawyerchester,7.6,7.5,61,0,2.1,4,8,4,0.6,100,16,2.1,2.4,0.8,Other,7,5.6,10.0
+Yvette Holland,13,Other,Whitefort,4.9,6.6,56,9,1.8,2,7,5,1.0,53,7,2.0,0.0,0.5,Education,2,7.3,6.1
+Joseph Frazier,37,Other,New Kristopher,5.5,6.2,58,7,1.3,2,1,3,0.7,76,14,1.8,1.2,0.2,Other,5,1.2,9.7
+Dean Harrington,16,Male,Lake Laura,6.0,4.8,76,8,2.2,8,4,5,0.5,82,18,4.0,1.9,1.3,Other,8,6.2,10.0
+Brandon Taylor,19,Other,West Alison,5.5,7.0,57,5,1.5,10,9,1,0.0,27,17,2.4,0.0,1.4,Social Media,1,7.2,8.3
+Olivia Contreras,21,Female,Jacksonfort,4.7,8.3,91,3,2.2,7,6,6,1.3,134,18,0.8,0.7,0.8,Gaming,3,7.3,8.3
+Christopher Smith,19,Male,Lake Susanport,4.3,4.3,91,6,0.0,9,8,5,0.9,98,7,2.2,0.6,0.3,Social Media,8,5.2,8.3
+Molly Colon,19,Male,Rogersmouth,6.9,6.4,62,4,1.4,9,1,1,1.6,146,9,3.2,0.0,0.0,Browsing,8,5.8,10.0
+Rebecca Short,11,Male,Port Christina,2.6,6.7,59,1,1.0,2,8,1,1.5,50,19,1.2,2.7,2.0,Gaming,8,6.4,8.0
+Melanie Foster,19,Male,Michaelmouth,5.6,7.0,55,3,0.4,7,1,8,1.1,24,8,1.3,0.9,0.8,Other,7,3.5,6.4
+Michael Harris,13,Other,Lake Lori,3.6,6.0,65,9,0.4,5,2,6,1.6,83,11,1.1,2.2,0.8,Education,4,4.5,7.8
+Benjamin Cruz,18,Male,New Christophermouth,3.2,6.8,60,2,1.6,3,5,10,0.8,109,20,2.2,1.9,1.5,Social Media,8,0.4,10.0
+Joseph Watkins,38,Other,Emilystad,3.2,4.3,71,8,2.1,6,6,8,1.3,28,10,4.9,0.0,0.5,Browsing,1,10.0,8.5
+Juan Johnson,25,Female,Mikaylaton,3.9,7.2,80,3,2.7,10,4,4,0.7,92,16,1.1,2.5,0.3,Gaming,3,6.3,8.9
+Melissa Kent,15,Other,Dalehaven,3.0,7.7,71,1,0.5,9,10,3,1.0,21,20,2.9,1.8,0.0,Browsing,7,3.8,8.3
+Shawn Moreno,19,Male,Hugheshaven,2.7,7.3,82,8,1.5,10,1,2,1.3,131,10,2.2,0.9,1.7,Browsing,5,6.7,6.8
+Christopher Jackson,9,Male,South Nicoleside,8.3,6.9,97,0,0.8,7,9,2,1.3,70,7,2.7,1.9,0.8,Gaming,4,3.7,10.0
+Donald Horne,33,Female,Lake Jonathan,4.1,6.7,82,0,0.6,8,6,1,1.3,150,6,1.6,0.5,0.2,Social Media,6,3.4,7.0
+Bradley Jones,13,Female,West Kathleen,4.9,5.6,98,8,0.4,4,2,3,0.5,121,10,4.1,0.7,1.3,Other,1,6.3,10.0
+Alicia Curtis,16,Other,Butlerville,5.3,9.1,96,6,2.0,8,1,8,0.8,64,12,1.7,1.3,0.2,Gaming,6,7.0,7.4
+Eric Cunningham,14,Other,West Amyfort,8.7,6.0,87,9,1.0,1,8,8,0.0,137,5,1.6,1.3,1.0,Browsing,6,6.0,10.0
+Angel Morris,25,Male,Lake Coryville,5.4,7.1,100,5,1.4,10,2,4,1.3,58,6,2.2,3.0,0.5,Other,2,7.1,9.4
+Diana Hernandez,11,Other,Port Jennifershire,4.8,7.0,77,7,2.3,2,5,5,0.9,32,12,2.4,1.2,0.1,Other,10,6.6,7.9
+Christina Miller,4,Female,Richardfort,1.8,7.4,75,2,0.6,7,2,1,0.9,122,19,1.5,1.9,0.2,Browsing,9,8.6,7.7
+Kelly Carroll,12,Male,Elizabethton,7.2,6.1,77,9,0.0,1,3,2,1.1,26,7,0.8,1.9,1.2,Social Media,1,3.7,8.8
+Donna Williams,50,Male,New Dennis,3.8,8.8,91,8,0.0,10,3,10,0.7,85,10,2.2,0.0,1.6,Social Media,4,4.6,5.3
+Emily Reeves,19,Female,Woodwardburgh,5.9,6.8,53,4,0.5,10,7,2,1.7,137,9,3.7,0.0,0.2,Other,8,7.0,10.0
+Vickie Olson,58,Female,North Cheryl,5.6,7.5,58,10,0.2,5,3,7,0.4,111,11,3.1,1.7,0.1,Social Media,4,4.0,10.0
+Dr. Jordan Hamilton,14,Female,Williamsside,4.9,6.8,58,10,0.0,10,4,3,1.7,72,19,1.3,2.2,1.3,Gaming,2,10.6,10.0
+Denise Green,63,Female,Baileyville,6.9,7.0,79,4,0.9,6,4,7,0.9,73,12,2.9,1.6,0.7,Other,4,4.1,10.0
+Deborah Miller,66,Female,North David,3.4,8.6,63,1,1.8,1,3,3,2.5,110,6,4.9,1.1,2.2,Social Media,8,3.2,8.5
+Jessica Soto,55,Other,Bowenmouth,2.4,5.6,79,10,1.5,5,2,3,0.4,34,12,1.4,3.8,1.1,Gaming,5,5.9,7.9
+Alicia Jones,15,Male,East Janet,5.7,9.7,51,1,0.9,7,2,10,1.1,82,11,4.5,0.4,0.8,Education,2,2.2,9.6
+Christopher Kerr,14,Other,Jonmouth,2.3,4.2,87,10,0.3,3,8,6,1.1,71,12,1.3,2.2,0.4,Social Media,8,6.4,7.5
+Kyle Woodard,95,Female,Bakertown,1.5,6.3,87,1,0.9,6,1,10,1.4,45,8,3.1,2.8,0.7,Social Media,4,8.1,6.7
+Frances Walsh,19,Male,West Mikeberg,7.0,7.9,61,5,0.4,5,5,9,2.1,143,17,2.5,3.7,1.0,Education,10,8.3,10.0
+Joshua Moore,25,Other,Gonzalezland,5.1,7.0,64,4,1.5,10,6,7,1.7,140,5,0.5,1.7,0.9,Gaming,2,7.7,7.6
+Keith Jimenez,18,Other,Nashville,5.1,8.5,85,10,1.4,8,2,1,0.5,122,15,3.2,1.0,0.2,Education,8,8.7,10.0
+Alicia Robles,13,Male,Cardenasborough,8.1,5.1,68,5,1.1,6,8,3,0.0,101,14,4.5,0.0,0.0,Education,4,6.0,10.0
+Jeffrey Jones,3,Male,Baldwinborough,8.7,7.3,66,0,1.9,6,1,9,1.2,95,15,3.2,0.7,0.4,Other,2,8.8,10.0
+Angela Tucker DVM,16,Male,Wuberg,6.5,7.7,54,1,1.3,6,4,5,1.9,36,19,2.0,1.7,0.8,Education,6,5.5,10.0
+Rebecca Hebert,65,Other,Port Courtneyland,3.7,7.2,71,1,1.1,4,9,10,0.9,56,16,3.0,1.7,0.6,Education,1,5.4,9.1
+Casey Morton,18,Female,West Brian,5.9,5.9,58,0,1.6,9,4,9,0.4,44,10,2.8,2.4,0.3,Education,3,6.5,10.0
+Stephanie Patel,16,Female,Taylorville,4.3,5.9,61,9,0.0,3,2,2,1.8,28,15,2.1,0.0,1.9,Browsing,5,3.4,7.0
+Natalie Phillips,60,Female,Williamtown,5.7,9.0,61,4,1.3,9,7,6,0.1,133,9,4.4,1.8,0.1,Social Media,1,6.0,10.0
+Lisa Bowman,36,Female,West Emily,7.1,7.6,63,1,1.9,8,4,5,1.5,115,19,2.8,3.1,1.6,Education,10,0.3,10.0
+Aaron Ortiz,15,Male,West Juliehaven,4.8,6.3,61,6,1.6,8,7,2,0.6,67,11,3.6,1.3,1.4,Gaming,5,8.4,10.0
+Ashley Floyd,17,Female,Juliestad,7.0,7.3,65,7,0.0,7,4,7,0.0,25,8,2.3,2.3,1.5,Social Media,6,7.6,10.0
+Kevin Maddox,13,Female,West Miguel,5.0,7.1,89,8,1.9,7,6,4,0.9,146,6,2.5,2.6,0.8,Browsing,7,3.5,10.0
+Elizabeth Clark,93,Male,Hallfurt,4.5,6.1,77,7,0.0,5,9,7,1.1,114,17,2.4,1.6,1.4,Education,6,5.7,10.0
+Timothy White,56,Other,Davidfort,3.8,7.0,96,4,1.4,5,7,7,0.4,128,17,2.4,0.0,0.4,Social Media,3,5.0,8.7
+Nicholas Weeks,86,Male,East Robertoborough,1.3,7.3,83,7,1.5,2,6,7,0.8,51,17,2.4,3.1,0.7,Education,2,6.0,7.6
+Kelly Garza,16,Other,West Mikebury,3.7,8.2,60,4,0.3,9,1,7,0.7,139,14,4.6,2.2,0.0,Browsing,8,6.3,10.0
+Christopher Pena,3,Female,Elizabethbury,6.4,7.6,84,2,0.7,2,1,1,1.1,137,15,1.2,1.9,0.2,Gaming,3,6.5,10.0
+Kelly Curry,69,Female,Lake Kellieview,5.6,8.9,52,9,1.1,6,9,3,1.3,115,12,2.9,1.0,1.1,Browsing,9,7.4,9.8
+Anthony Small,14,Other,Port Lynn,2.3,7.5,84,9,0.6,1,9,2,0.7,46,6,2.8,2.1,0.0,Other,5,6.8,5.6
+Shelley Olson,5,Female,Port Steven,4.4,9.5,84,5,0.9,1,2,10,0.9,71,13,3.2,1.9,0.0,Education,4,7.9,8.8
+Kathryn Romero,17,Female,West Nancyfort,3.8,6.3,65,10,0.3,1,5,7,1.5,83,18,3.1,3.7,0.9,Browsing,2,5.9,10.0
+Tara Washington,88,Female,Lake Michaelview,6.0,5.4,62,6,1.1,6,6,1,1.1,79,20,2.1,0.6,1.2,Education,7,5.2,10.0
+Steven Chavez,14,Male,Yuport,4.3,5.9,75,4,2.5,5,1,8,2.2,105,17,1.9,1.4,1.4,Other,1,3.1,10.0
+Annette Thomas,14,Female,New Willie,0.3,5.8,64,7,0.4,4,9,2,0.0,43,18,2.0,1.1,0.7,Social Media,6,2.7,5.0
+Mr. John Stephens,18,Other,Nicoleville,5.4,5.6,55,6,2.3,8,10,2,0.9,60,19,5.0,1.3,1.0,Education,4,7.9,10.0
+Erin Green,75,Female,Jonesfurt,4.5,3.1,74,7,0.8,2,8,4,1.2,45,12,2.2,3.0,0.7,Social Media,7,5.4,10.0
+David Black,19,Male,Clarkstad,4.7,7.8,69,8,1.0,1,1,1,0.7,27,7,3.0,3.2,1.5,Social Media,10,3.8,8.9
+Emily Hensley,14,Female,Reedborough,0.0,5.6,51,4,1.3,10,7,6,1.2,74,5,1.2,2.9,0.8,Social Media,7,8.7,3.8
+Robert King,8,Other,Snyderbury,5.5,7.0,73,1,1.1,2,1,5,0.2,147,16,1.8,1.2,0.8,Social Media,5,5.7,10.0
+Tiffany Garcia,12,Other,East Josephfurt,2.9,4.8,51,7,1.8,3,7,3,1.0,123,13,3.1,2.5,0.7,Social Media,2,5.3,10.0
+Julia Ross,5,Male,Taraland,5.3,5.9,85,9,0.6,6,1,2,0.9,98,14,2.3,2.6,0.9,Education,8,8.9,10.0
+Bradley Fuller,77,Male,New Brandychester,5.8,9.1,98,6,1.0,7,8,4,1.5,92,15,2.0,1.6,1.5,Social Media,4,8.9,9.7
+Kristin Palmer,19,Male,Perrymouth,6.5,6.9,88,7,1.2,7,5,2,1.2,93,19,2.3,2.3,1.7,Gaming,3,6.1,10.0
+Patrick Gray,50,Male,West Jason,4.1,8.1,71,3,0.5,2,3,2,1.4,52,14,1.6,1.5,1.2,Other,10,3.1,7.0
+Debbie Small,2,Female,East Brian,8.8,7.7,62,5,1.7,8,6,3,0.6,34,18,3.2,1.2,1.5,Gaming,6,5.6,10.0
+Gary Hayes,15,Other,Rhodeschester,6.2,6.2,56,1,0.3,9,2,8,1.4,89,15,2.4,1.7,0.9,Gaming,8,6.3,10.0
+Jesus Yates,16,Female,New Jennifer,3.9,6.4,53,4,0.9,7,10,2,0.3,80,15,2.7,1.8,1.0,Other,8,9.4,9.8
+Zachary Ramos,17,Male,Patriciamouth,1.7,5.8,94,7,1.8,4,2,9,1.4,97,14,2.6,0.6,1.1,Browsing,7,8.1,6.7
+Daniel Jones,66,Male,Bateschester,8.5,6.7,69,1,1.7,5,2,6,1.0,47,10,1.7,1.7,0.9,Education,7,10.4,10.0
+Paula Hernandez,15,Other,West Makayla,7.7,6.6,69,6,1.4,7,10,5,1.7,23,16,3.2,0.7,0.7,Browsing,7,8.3,10.0
+Christopher Blevins,13,Male,Port Amandastad,5.7,5.8,95,8,1.1,1,3,8,1.4,64,19,2.5,1.4,1.2,Education,6,9.7,10.0
+Beth Price,16,Female,Shawnfurt,2.5,8.1,75,8,0.0,4,2,2,0.8,34,7,4.3,4.0,0.0,Education,4,8.4,8.8
+Bryan Mcdonald,19,Female,South Zachary,4.5,5.5,61,9,1.4,7,3,4,1.4,125,14,2.8,1.4,0.0,Other,10,7.2,10.0
+Phillip Goodman,84,Female,South Joan,8.2,5.3,65,6,1.7,3,10,7,1.3,90,10,2.6,1.7,1.5,Browsing,2,4.0,10.0
+Meredith Norris,69,Male,North Margaret,3.1,5.6,52,5,0.2,10,2,10,1.2,31,6,3.7,3.5,2.2,Education,9,4.2,9.3
+Mitchell York,18,Female,Audreyburgh,7.3,6.6,50,4,2.5,9,10,7,1.0,35,15,2.7,0.8,1.0,Education,4,4.5,10.0
+Maria Smith,99,Male,New Jaredfurt,1.5,4.3,56,9,0.8,9,8,2,0.8,88,20,1.3,2.6,0.0,Other,6,7.1,9.0
+Katelyn Pollard,14,Male,Littleberg,0.4,9.0,79,9,0.6,2,2,9,0.7,36,14,3.0,2.0,0.7,Education,7,8.5,4.4
+Claudia Kelly,29,Male,Contrerasburgh,4.6,8.9,93,6,1.3,5,7,7,1.0,44,8,1.0,0.8,0.3,Other,4,6.2,4.4
+John Flores,38,Male,North Chadfort,4.8,6.4,81,10,1.1,6,5,6,1.1,97,11,2.2,2.0,1.1,Education,3,4.5,9.9
+Emily Reeves,95,Female,Woodwardburgh,5.9,6.8,53,4,0.5,10,7,2,1.7,137,9,3.7,0.0,0.2,Other,8,7.0,10.0
+John Brown,25,Male,Campbellville,5.3,6.2,50,1,1.9,8,6,4,1.8,132,6,1.6,2.1,0.9,Education,3,5.0,9.7
+Jennifer Spencer,16,Other,East Claudiafort,6.8,8.5,69,3,0.6,1,3,3,1.7,50,7,3.7,3.0,0.3,Other,1,5.3,10.0
+Norman Hughes,14,Other,Rebeccaton,3.2,6.5,98,1,0.0,4,3,9,0.2,51,13,2.4,0.2,2.4,Social Media,9,5.9,6.2
+Lauren Matthews,13,Male,Christineton,8.3,6.2,65,9,1.3,5,6,8,1.3,144,5,2.3,0.0,1.5,Other,1,2.9,10.0
+Richard Thompson,21,Female,East Aprilberg,7.4,6.7,75,5,0.0,7,4,6,1.2,28,16,2.5,1.8,1.4,Education,2,5.7,10.0
+Tara Gibson,16,Male,New John,7.0,8.0,64,4,0.4,10,10,10,1.2,77,6,2.2,1.6,1.9,Browsing,8,6.5,9.5
+Eric Brown,18,Male,New Thomasville,6.1,4.8,66,0,1.1,1,3,6,1.3,24,20,1.7,2.3,0.0,Gaming,2,8.1,10.0
+Jade Burns,14,Other,New Brittanyhaven,5.0,8.8,72,1,0.5,5,8,10,0.5,69,20,3.0,2.2,0.0,Social Media,7,4.1,10.0
+Daniel Reyes,55,Other,North Kelly,9.3,6.9,88,2,0.7,6,2,3,1.2,106,9,2.0,0.3,0.9,Gaming,8,8.6,10.0
+Kelsey Humphrey,13,Female,Stevensshire,5.9,3.8,81,4,2.0,10,7,9,0.6,129,10,1.4,1.9,1.1,Education,9,6.4,10.0
+Nicole Valdez,15,Male,Martinfurt,5.4,3.6,97,2,1.0,6,8,8,1.2,99,11,2.6,0.4,1.2,Gaming,1,8.2,10.0
+Matthew Robertson,96,Female,Ramirezfurt,5.0,5.6,68,10,0.8,5,6,1,1.5,83,16,3.4,0.2,1.7,Other,7,9.3,10.0
+George Medina,17,Male,Rothberg,8.5,6.5,84,0,2.4,6,4,6,0.6,118,10,2.0,1.4,0.8,Gaming,1,4.4,10.0
+Michael Boyle,14,Male,East Tylerfort,1.4,7.4,56,6,1.0,3,9,4,1.6,25,17,2.7,1.0,0.4,Education,1,5.3,5.3
+William Cole,19,Other,Angelicamouth,3.7,5.7,65,9,0.4,1,6,8,0.3,143,6,3.4,1.3,0.0,Social Media,10,7.3,9.6
+Eric Nguyen,79,Other,New Sethshire,4.8,6.1,79,6,1.3,7,10,2,1.1,78,8,2.2,1.9,0.1,Other,4,5.6,9.0
+Shane Jefferson,15,Male,Wagnershire,3.5,6.5,100,9,2.0,8,4,5,0.9,150,12,0.2,2.3,1.6,Gaming,7,2.7,8.1
+Morgan Wilson,16,Female,Johnland,3.3,6.7,79,3,0.9,4,3,6,1.2,82,7,1.1,0.7,0.9,Gaming,8,7.0,4.8
+Misty Davis,37,Female,Wilkinsonville,4.8,6.5,56,7,1.0,3,8,9,1.9,118,12,2.6,2.1,0.5,Other,7,6.0,10.0
+Jose Wagner,13,Other,Amandatown,6.6,4.6,80,9,0.8,3,4,3,0.8,144,6,1.4,2.3,0.8,Social Media,6,6.3,10.0
+Christina Combs,18,Male,South Mary,3.9,8.2,97,8,0.3,2,4,7,0.5,35,19,2.1,0.0,1.0,Browsing,4,7.1,6.4
+Laura Burke,17,Other,Craigbury,5.9,6.6,54,10,1.6,10,10,6,1.1,29,12,2.2,0.0,0.2,Gaming,5,3.5,7.8
+Louis Cline,14,Other,South Rhonda,2.4,4.6,80,3,2.1,6,3,8,1.0,22,6,4.7,2.6,1.0,Other,4,3.2,9.0
+Amanda Jacobs,19,Other,Lake Janetborough,6.2,7.9,79,5,2.6,1,4,2,0.7,71,17,0.9,0.6,0.2,Gaming,10,8.1,8.6
+Ronald Davis,19,Female,Kimberlybury,2.5,5.6,87,9,0.7,8,5,3,1.6,90,12,3.4,1.4,1.2,Browsing,2,6.9,8.7
+Dwayne Rogers,13,Male,West Brianfort,3.8,6.8,50,5,0.1,10,6,5,0.6,74,8,2.8,4.0,0.0,Browsing,9,5.6,10.0
+Tiffany Perez,99,Male,North Paigemouth,5.1,8.3,50,3,1.9,1,3,7,0.9,148,5,3.2,0.5,1.4,Social Media,10,3.9,8.6
+Angel Hale,21,Female,Hugheschester,5.4,9.8,85,1,0.2,8,7,6,0.9,20,18,3.2,0.6,1.0,Gaming,7,5.2,8.3
+Adam Chavez,84,Other,Gabrielside,9.0,6.8,95,9,1.1,5,6,1,0.3,81,14,2.1,0.7,2.0,Gaming,2,4.2,10.0
+Regina Carey,64,Female,Katherinetown,0.0,8.1,75,2,0.7,4,9,7,0.6,138,11,3.0,2.8,1.3,Education,1,6.3,6.7
+Ricardo Maynard,14,Male,Taraport,6.2,5.8,53,2,0.0,3,6,5,1.7,109,19,2.1,1.9,1.1,Other,5,4.3,10.0
+Kelly Long,15,Other,Jamesfurt,5.0,7.1,95,7,0.8,7,6,4,1.9,29,9,2.8,1.0,1.9,Education,1,6.5,7.6
+Rebecca Ortiz,49,Female,West Stephanie,2.4,6.6,75,8,0.5,3,8,4,0.5,136,14,2.8,2.1,0.1,Gaming,6,9.2,9.5
+Whitney Sanchez,76,Female,West Danieltown,8.9,7.2,87,9,1.4,3,2,5,1.4,21,7,2.6,1.3,0.8,Education,4,5.9,10.0
+John Evans,14,Other,Port Pamelatown,2.2,5.1,69,7,1.0,6,3,8,1.3,24,16,2.6,2.2,1.1,Other,9,7.6,8.1
+Michelle Robinson,15,Other,Lake Samantha,4.0,6.8,60,4,1.7,2,4,2,0.7,21,12,2.3,1.5,1.9,Gaming,3,7.1,7.2
+Michael Cole,10,Other,Lake Jacob,3.8,7.8,57,3,2.1,10,1,4,0.4,89,5,2.8,0.0,1.0,Browsing,9,6.8,5.5
+Donna Wood,18,Other,Stevenshire,7.8,8.0,61,1,0.5,1,3,2,1.1,89,18,2.9,0.5,0.8,Education,1,8.8,10.0
+Benjamin Baird,7,Male,Taylorview,0.8,6.8,65,5,1.4,5,7,1,0.7,138,14,4.2,0.9,0.3,Other,6,6.5,8.1
+Ian Riley,13,Other,Port Stephen,8.7,8.6,97,9,1.0,10,3,2,0.5,59,5,3.4,2.2,1.9,Social Media,2,9.7,10.0
+Robert Powell,92,Female,North Shawnberg,5.6,8.3,94,2,0.0,4,6,9,1.0,144,5,1.8,0.9,1.8,Social Media,9,5.7,8.0
+Gary Smith,17,Other,South William,9.8,5.0,65,0,0.6,5,2,9,1.6,81,8,2.0,2.1,1.6,Education,10,8.1,10.0
+Willie Wright,14,Female,Swansonmouth,5.9,7.7,69,3,1.5,4,6,9,1.9,126,10,2.9,2.0,1.2,Gaming,9,6.8,10.0
+Emily Phelps,18,Male,Malonemouth,7.2,6.7,62,7,1.1,7,6,3,1.0,32,15,3.2,0.2,1.9,Gaming,3,3.9,10.0
+Zachary Herman,16,Male,Port Hollymouth,4.7,8.3,54,5,0.4,9,5,6,1.8,71,14,2.5,2.3,1.9,Gaming,8,4.7,9.6
+Scott Glass,16,Female,Morrowmouth,6.6,5.4,51,3,0.7,2,3,10,1.5,114,11,2.1,1.9,0.9,Education,9,4.1,10.0
+Mr. Christopher Buck,17,Other,Wardmouth,3.3,7.2,89,2,1.7,8,9,6,0.5,98,18,1.9,1.6,1.2,Gaming,7,7.5,8.8
+Linda Barry,67,Female,Lovechester,7.0,5.6,72,0,0.9,3,8,6,1.5,145,17,4.0,1.9,1.9,Gaming,9,5.0,10.0
+Ana Davila,30,Other,North Ronald,1.0,7.1,74,0,1.2,3,4,1,0.7,56,15,1.7,0.5,0.7,Social Media,10,9.2,3.8
+Brittany Klein,87,Male,Lake Julianborough,7.6,7.0,61,7,2.7,10,3,7,1.6,121,5,3.1,1.7,1.9,Social Media,10,11.6,10.0
+Kayla Lopez,56,Other,Lake Tracyland,4.9,6.4,81,1,0.4,10,4,10,0.9,77,15,3.2,2.0,1.3,Browsing,2,4.7,10.0
+Nicole Nguyen,79,Male,South Joseph,7.7,5.8,86,8,1.4,7,8,7,1.3,76,11,2.9,3.7,1.2,Browsing,5,8.6,10.0
+Elizabeth Torres,16,Male,Port Catherinetown,4.1,6.6,80,9,1.8,8,5,2,0.2,73,16,3.7,1.6,2.6,Education,9,4.9,10.0
+Harry Moran,17,Female,Wilsonton,6.4,7.4,51,5,1.1,3,5,1,0.6,100,18,1.7,1.2,2.4,Gaming,10,9.3,10.0
+Zachary Parks,37,Female,Bradyton,7.4,6.6,100,3,1.1,2,3,5,1.3,90,19,2.1,0.8,0.6,Other,9,9.3,10.0
+Ann Bennett,73,Female,New Kristin,3.5,6.6,92,7,2.2,4,5,6,1.6,29,15,3.4,1.6,1.1,Gaming,2,8.9,8.8
+James Gutierrez,41,Male,Port Tracy,5.1,4.6,94,8,1.0,2,4,9,0.0,84,19,2.0,1.9,0.8,Browsing,4,6.5,10.0
+Alyssa Jenkins,19,Male,New Joannachester,9.4,8.0,97,5,0.8,2,6,2,0.7,53,11,3.6,2.5,0.7,Social Media,8,6.2,10.0
+Sabrina Murphy,33,Other,West Virginia,4.4,9.4,67,1,0.6,7,6,6,1.6,31,13,1.8,1.3,0.2,Gaming,1,4.2,6.0
+Deanna Heath,17,Female,West Johntown,10.3,7.0,57,2,0.4,6,9,4,1.0,136,20,3.9,1.7,0.2,Browsing,10,8.7,10.0
+Jason Murray,15,Other,Port Melissa,2.1,6.3,50,4,2.1,7,6,10,1.4,88,16,2.6,1.3,2.2,Gaming,10,4.2,7.8
+Sandra Byrd,13,Female,New Amy,6.4,4.7,87,7,0.8,7,8,9,1.5,149,9,2.4,1.7,1.2,Other,1,4.8,10.0
+Logan Burns,93,Female,East Kristin,6.9,5.6,94,6,1.2,8,3,10,1.2,113,8,1.2,1.8,0.3,Browsing,8,5.4,10.0
+Lauren Martinez,14,Male,Smithport,1.9,4.6,56,1,2.6,6,6,1,1.0,101,15,2.1,2.4,1.8,Browsing,6,7.0,9.1
+Steven Roberts,26,Other,Hernandezville,3.6,5.3,93,8,0.0,5,5,8,1.3,119,15,1.1,1.0,0.0,Education,3,7.5,8.4
+Sharon Roth,16,Female,Lake Molly,7.7,6.9,81,10,1.3,5,2,9,1.7,75,16,3.8,2.9,0.0,Other,6,4.8,10.0
+Michael Diaz,22,Male,Samanthaborough,2.6,8.8,55,8,0.9,5,9,4,0.3,132,14,2.1,2.3,2.1,Browsing,6,3.9,8.0
+James Miller,14,Female,South Michelle,8.8,6.9,59,8,1.7,10,9,9,1.5,84,19,4.4,0.3,1.3,Education,6,6.6,10.0
+Lisa Wallace,57,Female,Brockville,4.2,7.3,81,5,0.7,9,8,5,1.1,28,15,3.0,2.2,0.6,Gaming,4,8.0,9.3
+Karen Vargas,13,Female,Lake Wandaberg,6.0,7.7,88,1,1.2,3,1,9,1.2,100,18,1.8,2.1,2.2,Browsing,4,5.6,10.0
+Curtis Castro,67,Male,East Amber,8.1,7.2,91,6,1.4,8,7,8,0.3,120,13,1.4,2.2,1.9,Education,9,6.0,10.0
+Jeffrey Banks,15,Other,West Barbara,3.3,5.3,51,2,1.6,5,2,3,0.8,102,15,0.6,1.8,0.8,Gaming,1,3.5,8.1
+Joseph Montgomery,13,Female,Lesterfort,7.4,4.3,77,0,0.0,1,1,1,1.0,133,20,1.8,0.1,0.1,Gaming,10,9.3,10.0
+Lisa Baker,18,Female,North Brookebury,5.0,8.5,99,4,0.0,5,2,6,0.0,134,15,4.1,1.3,1.2,Education,1,6.0,10.0
+Ashley Adams,26,Male,South Timothyland,4.0,9.0,92,0,1.2,9,3,6,2.1,97,16,1.1,2.2,0.7,Social Media,2,6.4,7.9
+Michael Ramirez,19,Female,Angelahaven,8.3,6.7,67,7,1.3,9,6,1,1.2,43,8,2.5,2.3,1.8,Social Media,2,3.5,10.0
+Sandra Hanson,14,Female,East Calebburgh,6.8,5.5,55,1,0.6,9,10,10,1.1,129,10,3.2,2.6,0.7,Browsing,8,4.9,10.0
+Tommy Marshall,17,Male,Wendytown,0.0,7.1,85,3,0.0,8,4,10,0.7,99,15,1.9,1.7,0.8,Browsing,4,5.3,5.0
+Brandy Scott,14,Other,North Randy,5.2,5.7,86,9,0.0,4,2,1,1.0,120,14,1.6,1.2,0.2,Gaming,10,7.4,10.0
+Kenneth Bell,16,Female,Janicefurt,6.9,6.7,50,0,3.0,2,1,1,1.0,68,10,2.4,3.0,1.4,Gaming,4,9.5,10.0
+Todd Patel,16,Female,Wilsonburgh,6.3,5.7,55,10,1.5,2,7,3,0.3,61,7,3.1,0.0,1.9,Gaming,2,5.2,9.2
+Heather Bailey,14,Female,New Amanda,6.9,6.1,59,4,0.7,2,6,6,0.7,114,15,1.4,1.9,2.6,Other,2,6.9,10.0
+Dr. Kelly Collins,19,Female,Brianbury,5.9,10.0,59,2,0.0,2,10,9,1.4,50,20,3.7,0.6,0.7,Browsing,7,3.6,10.0
+Joseph Orr,55,Male,Joshuaberg,3.0,4.8,98,3,1.4,4,10,9,0.0,20,5,2.6,0.4,0.4,Gaming,10,9.3,5.0
+Steven Estrada,43,Other,East Wanda,4.4,7.0,61,1,0.0,6,4,10,1.3,110,20,0.7,0.0,1.7,Browsing,8,0.2,7.8
+Richard Jackson,65,Female,Kingville,5.1,8.9,62,7,3.5,2,4,7,1.5,80,7,1.7,1.2,1.6,Browsing,8,10.4,6.5
+Ryan Gonzalez,14,Female,North Johnmouth,3.8,6.2,95,4,0.8,7,1,2,1.5,32,9,3.1,1.6,1.4,Gaming,5,2.1,7.8
+Holly Arellano,15,Male,Port Dawnton,5.7,6.8,55,2,0.0,5,1,10,1.4,35,18,5.0,0.5,0.0,Browsing,9,4.9,10.0
+Robert Barnes,8,Male,Wendytown,5.5,7.0,73,10,0.5,1,4,8,1.1,102,16,2.8,1.4,1.8,Other,9,2.5,10.0
+Erin Gonzalez,29,Male,West Kristi,4.9,6.1,71,8,1.8,2,5,8,1.0,64,11,1.0,0.0,1.2,Gaming,8,5.0,6.3
+Zachary Ramos,26,Male,Patriciamouth,1.7,5.8,94,7,1.8,4,2,9,1.4,97,14,2.6,0.6,1.1,Browsing,7,8.1,6.7
+Lucas Gonzalez,13,Male,West Tiffany,4.1,8.6,88,1,1.1,6,3,4,0.8,21,17,2.8,0.7,0.0,Social Media,10,4.6,7.1
+John Gonzalez,80,Other,Lake Tiffany,3.3,6.0,89,6,0.1,3,10,8,0.1,124,15,2.4,1.5,0.6,Browsing,2,7.4,9.7
+Joyce Johnson,26,Male,East Earl,4.6,6.7,73,8,0.2,1,10,1,1.7,51,7,2.6,0.0,1.0,Browsing,4,11.8,6.3
+Jade Burns,78,Other,New Brittanyhaven,5.0,8.8,72,1,0.5,5,8,10,0.5,69,20,3.0,2.2,0.0,Social Media,7,4.1,10.0
+Maria Sullivan,19,Female,Garciabury,2.9,7.0,75,5,0.4,2,1,5,1.3,34,20,0.7,2.1,0.5,Browsing,6,5.7,6.9
+Robert Dorsey,17,Other,Lake Jesus,2.5,6.6,84,4,1.1,7,4,6,0.9,38,20,3.0,2.4,0.0,Browsing,3,3.8,9.4
+Jordan Shelton,18,Other,Michelleside,7.2,3.0,84,4,1.8,3,8,5,0.9,83,8,2.9,2.6,1.6,Education,4,6.4,10.0
+Gary Gonzalez,43,Female,Lake Ericchester,4.5,8.8,74,3,1.6,10,10,5,0.9,44,20,1.4,1.6,1.7,Other,7,4.8,8.0
+Jenna Johnson,82,Female,Janechester,3.1,5.3,97,9,1.3,2,4,7,0.1,21,7,2.7,0.1,0.5,Education,8,6.0,5.1
+Troy Rodriguez,17,Other,East Christine,4.3,3.8,50,10,0.0,8,9,6,0.4,73,7,3.4,1.1,0.4,Gaming,3,5.2,9.8
+Michele Hoffman,14,Other,New Leslie,4.9,9.6,98,8,1.5,6,6,9,0.5,57,16,2.1,0.8,1.6,Social Media,7,9.6,7.3
+Bridget Santos,18,Other,South Bobbyland,10.6,6.7,79,6,0.2,4,5,5,0.5,97,20,1.0,1.8,2.2,Education,1,7.4,10.0
+Steven Morgan,19,Female,Wellsland,5.6,4.7,98,10,0.9,5,5,4,0.8,108,16,4.2,3.0,0.4,Other,2,9.1,10.0
+Makayla Smith,45,Other,Watkinsville,5.1,7.9,51,0,0.5,1,5,4,1.7,115,5,2.9,1.2,0.7,Other,5,7.9,8.5
+Heather Bailey,14,Other,Alexandraville,3.4,6.4,84,2,0.0,10,8,9,1.3,38,6,1.8,0.7,1.1,Education,3,5.1,4.7
+Scott Whitaker,16,Male,Port Cherylland,2.6,5.5,52,2,1.8,10,7,9,1.2,29,19,2.9,2.5,0.7,Browsing,2,2.9,9.6
+Dylan Brown,42,Male,Lake Sharon,6.5,4.5,90,8,2.6,4,5,6,1.5,82,19,2.8,2.5,1.3,Gaming,3,2.0,10.0
+Samantha Robinson,17,Other,South Robertland,4.9,6.5,89,1,0.8,7,1,5,1.2,37,12,1.8,2.0,1.2,Social Media,3,7.8,8.6
+Abigail Mitchell,16,Male,Ortegafort,2.8,5.9,57,2,1.0,6,6,1,1.0,81,16,1.7,1.7,1.0,Browsing,2,8.0,8.1
+Judy Nelson,25,Female,North Teresafurt,4.9,6.4,92,1,1.3,6,7,2,0.9,26,13,1.1,0.6,1.6,Other,8,7.0,6.5
+Dawn Williams,18,Female,Danielborough,3.9,6.1,84,6,1.8,9,2,9,1.1,87,20,2.5,2.5,0.7,Other,9,2.4,10.0
+Vincent Logan,6,Male,Gilbertshire,3.2,6.8,85,3,0.2,10,9,8,0.6,119,20,1.1,2.3,0.9,Gaming,4,4.5,9.6
+Teresa Johnson,64,Female,North Richardton,5.1,3.8,57,10,0.5,7,3,2,0.8,133,18,2.8,0.5,1.3,Gaming,3,5.8,10.0
+Russell Reynolds,100,Female,Fernandomouth,5.3,7.3,96,10,0.8,3,2,1,1.2,103,7,1.6,1.4,0.0,Education,4,7.9,8.1
+Charlotte Hudson,90,Other,Jamestown,7.4,5.4,80,10,0.6,3,9,2,0.8,148,19,4.0,0.6,0.5,Other,6,6.2,10.0
+Sue Adams,34,Female,Scottberg,5.7,6.2,98,8,0.8,1,7,10,1.0,26,16,2.6,1.9,1.3,Social Media,5,4.2,10.0
+Devon Dixon,93,Female,Gibsonmouth,4.0,7.5,69,6,1.3,6,1,2,1.0,141,20,2.2,1.2,2.1,Browsing,7,4.3,10.0
+John Cooper,15,Other,Paulstad,3.0,6.1,80,5,1.4,1,4,2,1.2,95,16,3.0,1.9,0.2,Other,7,7.5,10.0
+Mark Brown,7,Other,Lindsayfurt,3.6,6.8,71,10,1.5,3,2,9,2.0,30,11,3.8,3.1,1.0,Other,2,2.3,9.9
+Linda Andersen,14,Male,Dannyport,6.8,6.8,87,2,0.6,7,9,2,1.3,73,9,3.8,1.1,2.0,Education,10,7.2,10.0
+Samuel Curtis,16,Other,Lyonsmouth,0.4,5.3,81,3,1.3,5,5,4,0.5,22,5,1.8,2.1,1.1,Gaming,6,8.3,3.1
+Nicholas Cook,15,Male,Lake Walterport,7.5,7.3,65,0,1.0,7,6,3,0.5,149,17,3.2,1.5,0.6,Other,10,5.5,10.0
+Jason Marks,17,Other,Brownburgh,5.1,4.6,58,8,0.4,2,6,7,0.2,137,12,1.3,2.7,1.8,Gaming,1,4.8,10.0
+Robert Quinn,16,Female,Michaelfurt,0.0,8.1,82,3,1.5,9,7,6,1.1,40,16,3.3,2.5,1.0,Education,5,6.5,5.8
+Christine Wallace,20,Female,Kylestad,7.1,4.9,61,1,1.5,9,7,2,0.4,86,14,2.2,1.5,1.9,Browsing,10,4.6,10.0
+Kimberly Raymond,83,Female,South Theodore,1.6,4.4,50,6,0.1,7,5,1,1.2,65,14,1.8,1.8,1.8,Social Media,9,3.8,7.1
+William Cervantes,15,Female,Hillfort,5.2,8.2,56,0,1.9,9,10,6,0.0,144,15,1.7,1.0,1.2,Gaming,7,9.0,9.7
+Cynthia Fisher,71,Male,Lake Jamiebury,3.3,5.3,50,4,0.0,7,1,6,0.3,141,14,0.7,3.2,0.0,Gaming,5,5.1,10.0
+Jill Espinoza,15,Other,West Veronicabury,4.9,6.3,85,3,0.7,10,7,1,0.6,88,10,3.7,2.2,0.8,Other,5,3.4,10.0
+Andrew Pratt,16,Male,Moodymouth,4.9,6.1,51,4,1.1,9,6,9,0.8,142,18,0.4,1.7,0.5,Other,10,6.7,10.0
+Dr. Lisa Williams DVM,82,Other,Youngchester,4.9,8.3,100,5,1.5,4,4,5,0.6,137,13,3.7,1.8,0.4,Social Media,1,4.0,10.0
+Michelle Hicks,59,Female,Stewartport,3.7,5.9,83,6,1.4,3,1,5,1.2,83,11,1.5,0.9,0.9,Browsing,1,5.9,7.0
+Erika Jones,13,Male,New Jessemouth,2.5,7.6,90,7,0.1,5,2,10,1.0,61,7,2.6,1.9,2.4,Browsing,3,2.1,5.8
+Alicia Smith,94,Male,West Cynthiabury,3.6,4.4,66,1,0.6,3,8,7,1.5,61,12,1.1,0.3,0.3,Gaming,2,7.6,6.4
+Ronald Mueller,66,Female,Beckfort,4.9,4.7,66,8,1.5,7,4,1,0.9,92,20,1.3,1.1,0.4,Social Media,7,3.3,10.0
+Heather Gonzalez DDS,17,Female,East Samuelland,3.2,3.0,76,7,1.4,10,4,10,1.7,39,17,2.8,1.7,0.2,Other,4,6.5,10.0
+Robert Moss,14,Female,Ronniefort,7.2,7.2,87,1,0.1,2,2,10,0.8,145,9,0.7,1.5,0.0,Social Media,6,6.6,10.0
+Joshua Moore,49,Male,Jamieville,6.0,3.1,78,1,1.0,4,4,2,0.6,130,6,2.7,1.8,1.6,Browsing,3,10.0,10.0
+Annette Rodriguez,2,Male,North Taylor,6.8,6.2,87,7,0.0,1,4,10,0.6,72,5,1.0,1.1,0.4,Social Media,2,4.3,8.2
+Samuel Williams,70,Male,New Michaelhaven,0.0,7.0,89,7,1.7,1,4,10,1.5,60,7,2.7,0.3,0.9,Education,8,4.4,2.1
+Michael Brown,14,Female,New Donald,2.2,8.4,77,2,0.1,7,6,5,0.0,81,13,1.2,0.4,0.7,Browsing,4,6.8,3.8
+Kathy Guerrero,15,Male,New Stacy,3.5,5.2,59,2,2.3,9,3,10,0.8,81,14,3.5,2.2,0.8,Social Media,10,5.0,10.0
+James West,70,Other,Alvaradoside,6.9,6.9,70,3,1.6,2,1,9,1.2,69,9,1.9,1.7,0.0,Social Media,1,6.4,10.0
+Matthew Jackson,18,Male,South Aaronborough,4.4,7.9,94,2,1.4,7,6,3,0.5,125,19,1.8,2.1,0.0,Browsing,10,7.5,10.0
+Jane Carpenter,43,Male,Snyderhaven,5.9,7.7,93,3,1.5,7,1,10,0.9,99,11,3.2,1.7,1.0,Other,3,8.4,10.0
+Mary Cox,17,Male,Shannonview,7.6,6.1,71,7,1.0,2,10,10,0.4,49,13,3.0,2.2,0.1,Education,3,7.7,10.0
+Edwin Lambert,15,Other,New Emilyberg,6.4,8.5,79,3,0.0,2,8,9,0.5,50,14,5.0,1.2,0.0,Social Media,5,5.6,10.0
+Michael Wheeler,89,Other,North Tara,5.3,8.7,85,2,1.6,5,4,4,1.2,58,11,0.7,0.3,0.0,Gaming,2,6.8,5.3
+Julie Thornton,61,Female,North Angela,4.3,9.0,58,0,0.8,7,3,3,1.1,70,20,1.7,0.3,1.1,Browsing,3,7.1,7.2
+Jessica Berg,69,Male,Carsonshire,0.6,7.8,74,0,1.1,9,3,2,0.2,142,17,3.7,1.7,1.1,Browsing,10,6.2,8.3
+Laura Giles,15,Female,Thomasview,3.3,5.3,65,7,1.1,6,5,1,1.6,142,9,3.3,0.0,0.9,Social Media,9,7.9,8.6
+Kimberly Gonzalez,95,Other,Johnsonbury,7.7,9.3,68,7,0.0,6,3,3,0.1,73,13,3.3,0.0,0.0,Education,10,6.5,10.0
+Michael Duarte,13,Other,Josephville,5.5,9.0,73,9,0.0,10,7,5,1.1,148,13,1.9,2.1,1.5,Education,8,7.1,10.0
+Michael Lowe,18,Other,South James,5.7,7.5,67,8,1.0,1,10,10,0.8,103,10,0.7,2.2,0.6,Other,2,6.4,8.9
+Tiffany Brown,18,Other,West James,6.2,7.2,58,10,0.7,3,6,4,1.0,31,12,2.3,0.5,2.4,Social Media,7,7.5,8.4
+Wesley Miller,98,Female,Sherryton,6.4,10.0,89,0,1.2,9,9,8,0.5,128,9,4.1,3.2,1.4,Education,2,4.6,10.0
+Stephanie Fletcher,17,Other,Port Jonathanside,3.9,8.0,80,3,1.5,4,5,10,0.3,41,11,2.6,0.0,1.1,Social Media,2,5.7,5.5
+Melanie Bowman,21,Other,New Timothy,3.1,8.0,98,10,0.9,4,4,9,1.1,45,19,2.2,0.5,1.8,Education,9,4.5,6.5
+Wendy Bailey,68,Male,Youngtown,4.6,3.0,68,1,0.6,10,7,6,2.2,104,16,3.2,2.2,1.0,Social Media,8,7.5,10.0
+Alexis Carrillo,25,Female,Matthewtown,4.1,5.9,93,10,0.9,6,9,6,1.3,24,18,1.9,2.1,1.3,Education,2,8.4,9.2
+Susan Pineda,18,Female,New Charlesborough,5.7,5.3,73,4,0.2,4,7,7,1.1,143,7,2.3,1.2,1.5,Education,9,5.3,10.0
+Tracey Barnes,90,Female,East Stanleyland,5.7,7.9,50,3,3.4,5,8,5,1.1,47,14,2.8,2.1,0.4,Browsing,5,7.7,10.0
+Amanda Lee,19,Male,Richardsonberg,4.4,7.1,74,1,0.8,3,9,2,1.7,54,11,2.7,1.6,1.7,Other,10,6.3,8.4
+Dr. Hailey Lewis,13,Female,Lake Traviston,2.7,6.9,67,9,0.8,6,2,1,0.1,115,18,4.1,1.7,1.2,Other,1,6.4,10.0
+Alison Wilkerson,14,Other,Devinton,3.8,5.8,86,8,1.4,3,1,1,0.1,103,20,0.5,2.1,0.2,Gaming,4,3.0,9.6
+Robert Dorsey,19,Other,Lake Jesus,2.5,6.6,84,4,1.1,7,4,6,0.9,38,20,3.0,2.4,0.0,Browsing,3,3.8,9.4
+Tiffany Burns,19,Other,Lake Hollychester,5.6,7.4,87,0,2.0,4,5,6,0.7,98,10,2.4,3.4,0.1,Other,2,8.4,10.0
+Rachel Carter,10,Other,West Sherryberg,1.1,7.7,52,7,1.1,4,6,4,1.4,89,19,0.9,2.5,1.1,Gaming,3,6.3,6.2
+Tracy Perez,19,Male,New Andrew,4.7,7.9,85,3,1.4,7,5,4,0.4,33,19,1.8,1.4,1.3,Education,3,4.3,8.4
+Michael Ray,30,Female,West Shawn,5.3,6.0,84,4,1.1,10,5,6,0.7,103,17,2.7,2.2,0.8,Browsing,3,2.6,10.0
+Gregory Martinez,14,Male,South Adamside,3.0,6.6,82,0,0.8,1,3,3,0.6,84,6,3.7,2.3,1.0,Other,9,6.7,8.6
+Steven Tanner,3,Other,Craigstad,8.1,6.8,59,1,0.0,7,3,1,0.6,129,7,0.7,2.5,1.5,Other,1,5.1,10.0
+Alyssa Mayer,38,Male,Rodriguezton,1.3,3.4,68,9,1.0,1,10,9,1.4,95,5,2.1,0.0,0.7,Other,2,7.7,4.6
+Debra Owen,19,Male,Nicoletown,2.6,7.5,83,10,1.4,10,9,7,0.5,24,5,2.5,1.1,0.5,Education,2,6.5,3.9
+Tyler Wilson,15,Female,Fryehaven,5.7,5.4,51,1,0.0,3,10,2,0.7,67,10,4.0,1.2,1.6,Other,8,8.3,10.0
+Stacey Paul,15,Female,Caseyborough,6.2,7.8,57,5,1.3,9,6,5,0.6,75,16,2.9,0.0,0.4,Other,3,5.4,9.9
+William Anderson,9,Male,Lauriestad,2.1,5.2,66,9,1.2,4,9,1,0.7,97,13,3.7,2.6,1.0,Social Media,2,10.6,10.0
+Daniel Hines,80,Female,North James,6.6,5.5,68,2,2.0,4,2,9,1.4,138,19,3.6,0.5,2.1,Browsing,3,6.7,10.0
+Hannah Garcia,75,Female,Savannahview,8.3,6.1,82,6,1.6,7,6,3,0.3,106,17,2.2,0.0,0.7,Gaming,4,2.8,10.0
+Andrew Lambert,95,Male,New Kevin,5.4,6.1,82,5,0.8,8,6,8,1.6,79,5,2.1,1.6,0.0,Gaming,3,7.9,8.6
+Jill Maxwell,66,Male,East Traceyville,5.4,6.0,98,2,0.4,9,8,6,1.2,25,9,3.8,1.8,1.1,Browsing,2,4.3,10.0
+Brandy Williams,13,Male,Stephanieburgh,7.7,7.5,58,0,1.4,9,10,6,1.2,41,9,3.6,1.2,1.7,Browsing,10,4.7,10.0
+Christopher Brown,13,Other,Petersonside,4.2,7.0,53,1,0.7,1,6,6,0.4,85,18,3.1,0.5,1.1,Gaming,6,5.3,9.6
+Tony Smith,14,Female,North Alexis,5.7,5.5,77,6,1.1,10,1,9,1.0,114,10,3.0,1.4,2.2,Social Media,5,7.9,10.0
+Edwin Lambert,29,Other,New Emilyberg,6.4,8.5,79,3,0.0,2,8,9,0.5,50,14,5.0,1.2,0.0,Social Media,5,5.6,10.0
+Thomas Horton,15,Female,East Heathershire,1.7,7.5,69,6,0.0,2,8,7,1.2,79,19,2.3,0.9,0.6,Social Media,1,3.7,6.5
+Kelly Briggs,18,Male,East Josephborough,8.9,3.9,91,5,0.7,9,3,4,0.9,33,13,2.7,1.4,3.0,Gaming,3,5.0,10.0
+Aaron Scott,21,Female,Port Jamesland,1.5,8.6,66,4,1.9,1,5,6,0.9,106,5,4.0,3.8,0.2,Browsing,5,6.8,8.1
+Victoria Wu,38,Female,Karenbury,6.2,7.3,98,8,1.5,5,9,5,0.9,36,7,2.8,3.0,1.7,Gaming,5,9.3,10.0
+Jennifer Dodson,19,Other,Lake Brandonstad,5.2,6.2,53,2,1.6,2,6,2,0.3,22,10,0.0,1.7,0.7,Gaming,6,8.6,6.2
+Justin Brown,19,Male,Port Nathanport,4.4,6.4,77,8,1.7,8,10,2,0.5,144,13,2.9,0.7,2.0,Social Media,8,6.9,10.0
+Shane Davis,84,Female,East Alicia,6.4,6.3,89,1,2.6,5,9,9,0.2,31,12,3.7,0.7,1.3,Other,7,4.4,10.0
+William Saunders,17,Male,South Kellyberg,4.2,6.9,87,9,0.2,9,6,6,1.0,117,13,1.3,2.3,1.1,Browsing,10,2.3,9.3
+Kenneth Holloway,18,Female,Reynoldsbury,4.0,7.0,75,0,0.2,4,8,10,1.4,118,17,1.0,0.1,1.6,Other,3,5.4,7.4
+Colleen Norris,38,Female,West Nathan,3.7,5.5,57,8,0.0,2,9,3,1.0,33,17,3.0,0.2,0.7,Gaming,7,3.6,8.2
+Lisa Gibson,17,Male,Lake Georgeton,4.5,7.3,91,5,0.8,8,1,8,1.3,135,13,2.7,2.4,1.4,Other,4,6.7,10.0
+Daniel Stephenson,50,Other,Nicolefort,7.2,8.4,56,8,0.2,1,8,9,1.5,72,14,2.2,3.0,0.1,Other,8,6.0,10.0
+Brandon Peters,17,Other,Lake Anthonyland,3.0,5.7,66,6,0.7,2,3,2,1.4,39,14,2.8,1.8,0.3,Education,2,6.5,8.3
+Judith Snyder,86,Male,Kimberlyfurt,3.7,5.8,67,8,1.5,8,1,5,1.0,60,20,2.7,1.0,1.5,Social Media,10,8.6,9.7
+Melissa Gordon,15,Male,Julieshire,2.2,5.1,65,5,2.3,5,4,2,0.8,148,12,2.5,1.2,1.1,Social Media,4,7.7,8.7
+Jesse Burch,13,Female,South Lorichester,5.9,4.4,73,5,0.2,10,1,6,1.0,94,10,3.4,1.1,0.9,Browsing,4,8.9,10.0
+Mrs. Andrea Figueroa,17,Other,Jefferymouth,2.9,6.2,50,1,0.6,2,8,9,1.5,56,5,3.0,1.1,0.8,Education,6,5.2,6.0
+Heather Johnson,54,Other,Masonbury,4.8,6.5,57,7,0.7,9,10,8,0.8,68,16,0.5,3.7,0.0,Education,3,7.9,10.0
+Jeremy Trevino,43,Other,Port Dawn,4.0,7.2,79,2,1.6,7,4,1,1.9,112,14,4.0,2.1,1.0,Social Media,10,5.5,10.0
+Dwayne Rogers,52,Male,West Brianfort,3.8,6.8,50,5,0.1,10,6,5,0.6,74,8,2.8,4.0,0.0,Browsing,9,5.6,10.0
+Diana Hess,18,Male,Mccannshire,4.2,7.6,58,1,1.2,4,2,7,1.1,59,15,2.7,1.1,0.8,Education,9,4.3,8.4
+Cheryl Powell,15,Male,West Brittanyberg,5.1,8.2,54,5,2.1,5,2,5,1.5,97,17,2.3,1.9,1.2,Gaming,8,4.0,10.0
+Christina Tate,15,Other,Sheilaburgh,4.3,6.7,88,5,0.9,5,3,4,1.3,96,11,1.9,0.0,1.1,Social Media,5,5.6,7.0
+Kenneth Vega,16,Other,New Chris,3.2,6.5,97,1,2.6,8,2,7,0.9,50,13,2.1,2.2,1.2,Education,9,5.3,7.9
+Rhonda Hurley,61,Female,Hartmouth,4.8,4.8,59,0,0.8,7,1,5,0.5,55,13,2.0,1.2,1.5,Other,7,3.3,9.3
+Scott Davis,15,Female,Ericaborough,8.5,5.8,76,4,1.9,4,2,8,0.5,144,10,1.3,1.0,1.2,Social Media,9,3.9,10.0
+Dorothy Hodges,14,Other,New Larryville,8.7,6.5,86,9,0.5,5,4,6,1.0,35,6,2.3,1.8,1.0,Browsing,4,7.9,10.0
+John Kim,68,Other,Lake Cassandratown,9.8,5.1,54,4,1.2,1,6,5,0.6,91,20,2.6,1.6,0.6,Gaming,5,5.4,10.0
+Michelle Lucas,19,Male,New Vanessa,7.7,3.1,98,7,0.1,8,6,9,1.0,105,11,3.2,1.7,2.0,Gaming,7,6.1,10.0
+Mary Leblanc,10,Other,Millermouth,2.7,4.1,73,5,1.6,10,7,8,0.8,56,13,1.9,1.5,0.1,Browsing,4,5.9,7.8
+Angela Morales,14,Other,South Louis,2.4,6.0,84,3,0.0,9,7,5,0.3,65,20,2.1,1.5,1.4,Gaming,8,4.0,8.3
+Jennifer Reed,42,Other,Chenborough,4.1,3.0,93,9,0.7,7,4,5,1.1,81,15,3.6,1.2,1.7,Education,3,4.7,10.0
+Sara Cunningham,13,Female,New Gabrielle,6.0,6.4,89,6,2.1,8,9,3,1.0,96,9,0.5,0.8,2.3,Social Media,8,5.4,7.8
+Maria Mendez,14,Female,Shawnfurt,3.4,8.4,72,10,1.5,6,10,1,1.0,32,15,2.6,1.4,2.2,Education,10,2.8,6.8
+Jeffrey Coleman,18,Male,Lake Richardside,3.2,5.4,78,3,1.4,4,10,9,0.4,145,17,2.4,1.1,0.5,Social Media,7,4.6,10.0
+Jennifer Watson,18,Other,North Christie,1.5,8.6,60,8,1.5,3,8,8,1.8,119,15,4.3,3.2,2.2,Browsing,8,3.2,10.0
+Yesenia Vasquez,12,Other,South Ronald,3.8,6.4,86,9,0.0,9,9,5,0.4,20,20,2.6,1.5,1.9,Browsing,1,2.5,9.1
+Teresa Nelson,19,Male,Hollyton,7.6,3.0,69,10,0.4,5,7,8,0.5,66,7,2.1,3.1,2.0,Social Media,5,5.8,10.0
+Nina Humphrey,10,Male,New Carlabury,8.4,7.7,100,1,1.9,8,3,10,1.6,47,14,3.4,1.5,2.2,Gaming,1,4.0,10.0
+Nathan Rivera,17,Female,Kathleenland,8.5,5.0,53,4,0.0,9,1,9,1.2,127,16,2.8,2.0,0.0,Education,5,5.7,10.0
+Diana Hoffman DDS,14,Male,Kellyview,4.9,8.3,96,3,2.2,9,8,6,0.5,74,14,2.9,0.4,2.3,Other,1,7.9,8.3
+Jackie Mathews,15,Other,Youngborough,4.6,5.8,73,1,1.1,3,7,4,0.6,127,11,2.2,2.1,1.3,Social Media,8,2.2,10.0
+Michael Ware,17,Female,New Cynthiafurt,2.6,8.9,72,5,1.5,6,6,6,1.4,127,15,3.5,0.5,1.4,Education,1,5.0,7.7
+Heather Owens,14,Other,Diazside,2.5,9.8,59,4,1.7,3,6,6,0.9,46,9,1.6,0.9,0.8,Education,6,3.3,2.8
+Shane Pitts,6,Female,Caitlinberg,5.8,4.7,75,2,2.4,4,10,10,1.2,36,16,4.1,1.5,2.0,Education,10,7.2,10.0
+Victoria Robertson,15,Male,South Christopherstad,5.0,4.8,60,5,0.0,9,9,8,0.9,42,14,3.0,1.0,0.9,Education,3,1.8,10.0
+Kelly Giles,50,Male,West Kimberlyfurt,6.2,4.5,65,3,1.3,5,7,1,1.1,115,10,2.1,1.6,1.0,Social Media,7,6.6,10.0
+Belinda Wilkerson,16,Female,Evanshaven,6.0,7.1,55,2,0.0,9,9,10,0.5,134,20,1.5,2.2,0.0,Education,10,4.3,10.0
+Judy Nelson,19,Female,North Teresafurt,4.9,6.4,92,1,1.3,6,7,2,0.9,26,13,1.1,0.6,1.6,Other,8,7.0,6.5
+Jennifer Levine,3,Female,West Michael,5.8,7.0,76,8,1.7,5,5,5,1.7,116,19,3.0,2.2,2.2,Education,9,3.3,10.0
+Crystal Grant,52,Female,Port John,6.6,6.2,92,6,0.8,7,2,2,0.9,106,13,3.2,0.1,0.0,Education,4,3.8,10.0
+Teresa Nelson,71,Male,Hollyton,7.6,3.0,69,10,0.4,5,7,8,0.5,66,7,2.1,3.1,2.0,Social Media,5,5.8,10.0
+Amber Davis,13,Other,Connerbury,4.7,6.0,93,4,0.0,10,3,9,1.1,38,19,3.0,0.2,1.6,Social Media,2,5.8,9.5
+Tasha Eaton,16,Male,Levyside,2.6,5.6,72,6,0.4,9,4,8,1.1,132,15,3.3,1.4,2.2,Browsing,7,3.7,10.0
+Ashley Peterson,16,Female,South Gabrielland,8.1,3.8,85,3,0.9,4,4,4,1.1,98,18,3.3,1.9,2.5,Browsing,2,3.9,10.0
+Matthew Floyd,64,Male,Katherineport,4.2,7.0,62,6,0.4,8,3,8,0.9,68,14,1.8,1.9,1.3,Other,6,4.3,8.6
+Jeanette West,98,Other,South Autumn,4.0,6.9,62,4,1.0,5,8,3,0.4,28,19,3.0,0.6,0.4,Browsing,5,5.2,8.5
+Sandra Ellis,8,Other,North Elizabethfort,4.5,7.3,50,9,0.0,7,8,10,1.7,28,6,1.3,2.2,1.7,Browsing,7,3.6,6.1
+Carol Weaver,90,Male,Gibsonchester,8.0,5.7,65,6,1.7,9,2,6,0.5,89,6,0.8,3.2,0.8,Other,6,3.3,10.0
+Brittney Watts,6,Female,East Rebecca,4.9,6.7,95,0,1.3,6,1,4,1.1,59,18,2.4,1.2,0.1,Gaming,6,4.4,9.9
+Sherry Cooley,16,Male,Bernardberg,6.5,5.9,69,6,1.1,5,4,4,0.8,136,13,3.3,0.0,1.0,Other,6,6.2,10.0
+Chad Johnston,17,Female,Port Zacharyside,5.8,4.0,67,3,1.8,3,2,5,0.0,141,12,2.7,0.6,0.7,Social Media,1,6.4,10.0
+David Maxwell,14,Male,North Nicoleside,3.8,3.9,100,8,1.2,5,2,5,0.5,135,5,0.0,2.5,2.3,Education,3,3.9,8.0
+Gregory Hughes,19,Other,Port Charles,4.4,6.6,97,6,1.6,8,10,4,1.2,134,17,2.2,1.5,1.8,Education,4,6.8,10.0
+James Richard,40,Other,Russomouth,6.7,5.5,77,2,1.1,1,6,6,0.9,36,6,0.3,0.8,0.9,Browsing,1,3.2,7.0
+Christina Gallegos,17,Female,Port Dawn,8.6,6.0,56,0,2.1,7,10,9,1.3,114,17,2.1,0.1,0.9,Education,10,5.4,10.0
+Alison Gibbs,56,Male,Meganville,4.5,5.0,80,1,2.7,6,9,1,1.3,129,6,1.3,3.1,0.8,Education,2,2.8,10.0
+Bobby Sellers,18,Male,East Christian,2.5,7.0,96,2,1.2,4,10,8,0.5,134,10,2.6,1.6,1.0,Social Media,2,5.8,7.9
+Robert Jones,16,Female,Zamoraville,7.1,5.6,79,9,0.5,2,3,9,0.7,141,11,2.7,1.8,1.5,Other,4,6.3,10.0
+Aaron Scott,14,Female,Port Jamesland,1.5,8.6,66,4,1.9,1,5,6,0.9,106,5,4.0,3.8,0.2,Browsing,5,6.8,8.1
+Jason Mccann,45,Female,Cynthiastad,3.2,5.9,60,5,0.7,3,9,2,1.6,102,19,3.0,0.2,0.0,Other,5,4.8,9.3
+Christopher Harris,18,Other,Jessicaview,5.4,7.2,67,1,0.0,7,5,4,0.3,96,12,3.1,2.2,1.2,Gaming,2,3.3,10.0
+Sarah Frye,13,Female,Port Jillianton,6.5,5.6,58,2,0.0,5,1,8,0.5,79,9,2.9,3.1,1.2,Social Media,5,6.8,10.0
+Jill Martin,17,Male,Russoton,5.6,5.0,61,7,2.9,9,8,9,1.4,136,5,4.0,2.2,2.2,Other,5,4.0,10.0
+Steven Ross,17,Female,Yeseniaside,1.6,4.6,87,3,0.9,5,7,3,1.1,53,9,1.7,1.0,1.1,Gaming,4,8.0,4.9
+Lynn Floyd,39,Other,Callahanhaven,6.1,4.3,75,6,0.6,3,2,6,1.2,103,7,4.9,1.5,0.2,Browsing,5,6.2,10.0
+Christopher Chavez,37,Female,Davidhaven,6.6,7.6,61,5,1.5,6,2,2,0.0,28,20,3.0,1.8,1.2,Other,2,5.4,10.0
+Zachary Moore,89,Male,Lake Emilyhaven,7.8,5.5,96,8,1.6,8,1,6,1.1,74,18,2.7,3.2,0.0,Gaming,6,6.8,10.0
+Molly Daniels,23,Male,North Catherine,2.9,6.1,85,1,2.0,1,5,4,1.1,27,14,3.1,0.3,0.8,Gaming,1,4.4,6.6
+Michael Wheeler,13,Other,North Tara,5.3,8.7,85,2,1.6,5,4,4,1.2,58,11,0.7,0.3,0.0,Gaming,2,6.8,5.3
+Laurie Collins,14,Male,North Kenneth,3.9,5.7,89,2,1.5,5,9,10,0.7,22,8,2.6,2.0,1.4,Browsing,6,6.8,7.7
+Lee Gaines,19,Other,North Michaelhaven,9.5,6.7,59,2,0.6,8,8,7,1.0,79,17,2.6,0.0,2.1,Gaming,1,8.7,10.0
+John Brown,16,Male,Campbellville,5.3,6.2,50,1,1.9,8,6,4,1.8,132,6,1.6,2.1,0.9,Education,3,5.0,9.7
+Donna Martinez,19,Male,Andrewsmouth,4.5,6.8,85,0,1.7,1,5,7,1.1,143,7,2.1,0.7,0.7,Other,4,6.3,8.2
+Laurie Valdez,10,Female,East William,6.5,7.1,60,6,1.0,1,6,7,0.6,49,19,2.2,1.5,0.4,Other,2,5.3,10.0
+Shane Walker,18,Male,Cooperland,4.9,7.0,94,3,1.3,6,9,8,0.6,109,13,2.3,0.0,0.0,Gaming,6,5.4,8.5
+Mark Steele,15,Female,New Peterborough,6.1,5.4,65,10,0.0,4,4,8,1.1,111,15,2.2,0.7,1.5,Gaming,2,6.8,10.0
+Rachel Mills,61,Other,Melissaside,5.9,7.5,98,5,1.7,1,4,2,1.8,108,18,1.1,0.3,0.3,Gaming,3,5.6,9.3
+April Patton,24,Other,Port Michaelhaven,3.4,4.4,85,7,0.2,9,7,7,0.0,51,20,2.6,0.0,2.0,Other,6,4.7,8.8
+Donna Martinez,24,Male,Andrewsmouth,4.5,6.8,85,0,1.7,1,5,7,1.1,143,7,2.1,0.7,0.7,Other,4,6.3,8.2
+Michael Massey,62,Female,Kevinport,4.4,8.6,94,0,0.0,3,4,1,1.8,38,8,2.7,1.1,0.8,Education,6,3.7,6.3
+Martha Moon,100,Female,Carrieberg,4.5,5.4,83,2,1.9,6,6,4,1.0,24,16,1.5,1.1,0.2,Other,2,6.7,8.1
+Luis Krueger,24,Other,Vincentborough,5.8,5.4,83,10,0.0,3,6,3,1.4,104,14,0.0,0.5,1.2,Social Media,1,4.9,8.5
+Phillip Warren,2,Other,Port Markbury,9.0,7.1,82,5,1.3,4,5,7,1.0,149,8,1.7,1.0,0.0,Gaming,4,0.9,10.0
+Ashley Mathews,4,Other,South Sandra,5.2,5.7,53,6,0.1,5,6,4,1.1,24,7,3.5,0.6,0.6,Gaming,2,4.8,8.3
+Felicia Prince,40,Other,Zacharyland,6.1,5.8,99,7,1.7,8,7,7,0.2,66,19,4.2,0.0,1.3,Gaming,7,8.9,10.0
+Edward Avila,13,Male,Leebury,3.0,9.1,79,0,1.8,1,7,6,0.9,70,13,2.7,2.2,1.3,Education,10,9.1,7.3
+Julie Hogan,15,Other,East Staceyton,7.6,5.7,56,1,0.0,7,1,7,1.0,75,14,1.6,1.1,1.4,Browsing,6,4.1,10.0
+Sherry Elliott,13,Male,South Amber,6.5,8.1,61,5,0.4,7,4,9,2.2,98,6,3.6,1.8,1.1,Browsing,8,2.5,10.0
+Kathryn Meyers,17,Other,Lake Jessicastad,6.6,5.4,91,6,1.4,6,6,7,1.3,137,17,0.2,2.0,1.8,Other,8,10.0,10.0
+Maxwell Garza,18,Female,Port Jennifer,5.7,9.9,91,9,0.8,5,7,7,0.9,29,14,1.4,2.8,1.5,Education,3,9.2,8.3
+Jessica Jones,15,Other,Smithberg,5.5,5.3,69,0,0.0,1,7,1,0.0,45,12,1.9,1.3,0.9,Social Media,9,6.6,9.4
+Margaret Martinez,37,Male,East Lisabury,4.7,7.9,82,8,0.7,4,6,7,1.0,39,15,3.2,2.0,1.0,Education,5,5.5,9.7
+Danny Terry,25,Female,Smithhaven,2.4,8.2,99,10,0.0,7,5,10,1.5,68,14,2.5,2.2,1.4,Education,4,5.9,7.2
+Jill Wilson,13,Male,Stacychester,3.5,5.0,97,4,1.1,9,2,5,1.6,34,5,1.1,1.6,1.5,Browsing,8,6.9,5.4
+Cynthia Fisher,16,Male,Lake Jamiebury,3.3,5.3,50,4,0.0,7,1,6,0.3,141,14,0.7,3.2,0.0,Gaming,5,5.1,10.0
+Alexander Gilbert,18,Other,Wyattside,3.9,6.8,68,9,0.7,8,5,6,1.4,75,6,2.5,0.5,1.5,Education,6,6.0,6.2
+Alicia White,13,Male,Millerton,6.6,5.0,88,8,2.1,10,7,10,2.0,56,20,2.1,1.4,0.4,Education,9,6.2,10.0
+Alexandra Brown,73,Male,Butlertown,6.7,5.8,95,6,0.0,4,8,10,0.9,53,11,2.4,1.4,1.7,Education,8,2.6,10.0
+Daniel Gibson,16,Female,Lake Jamesburgh,3.6,7.5,94,9,0.0,3,10,5,0.8,24,18,1.7,2.2,0.5,Browsing,4,5.9,7.8
+Curtis Wang,14,Female,Jessestad,8.3,9.5,66,10,0.0,2,10,6,0.3,131,11,3.8,2.1,1.5,Browsing,4,1.4,10.0
+Malik Pitts,14,Female,East Mark,5.3,9.1,58,10,0.9,5,5,9,1.2,83,16,2.0,1.5,0.9,Gaming,5,3.1,9.1
+Alyssa Mayer,13,Male,Rodriguezton,1.3,3.4,68,9,1.0,1,10,9,1.4,95,5,2.1,0.0,0.7,Other,2,7.7,4.6
+Brenda Holland,15,Other,Bowenshire,4.9,3.4,68,7,1.1,1,10,7,0.9,86,20,1.0,0.0,0.7,Browsing,8,5.8,9.9
+Meredith Garcia,63,Other,Port Erica,2.8,8.0,57,10,1.3,5,5,8,1.5,62,15,5.0,1.2,0.5,Gaming,10,5.6,9.2
+Michael Gomez,16,Male,Tristanborough,7.0,8.1,99,8,0.9,6,5,8,1.1,51,5,4.4,1.7,2.9,Social Media,7,9.0,10.0
+Scott Gutierrez,19,Female,North Christinamouth,3.9,8.4,63,9,0.2,8,5,7,0.5,113,17,3.6,2.3,0.8,Browsing,1,2.3,10.0
+Linda Fletcher,18,Female,Lake Samanthabury,5.3,7.7,63,1,2.2,10,6,4,0.7,135,6,1.7,2.4,1.6,Other,9,5.7,9.4
+Bryan Blackwell,69,Male,Port William,4.2,8.1,85,9,2.3,5,2,9,0.9,85,17,2.7,3.0,0.8,Browsing,3,5.3,10.0
+Christine Hansen,65,Other,Jamesbury,4.1,5.5,67,2,0.2,1,7,4,0.5,120,16,4.3,2.1,2.0,Browsing,8,11.0,10.0
+Jason Marks,5,Other,Brownburgh,5.1,4.6,58,8,0.4,2,6,7,0.2,137,12,1.3,2.7,1.8,Gaming,1,4.8,10.0
+Nicole Jones,16,Male,Rebeccaport,7.7,7.4,50,10,1.8,8,2,10,0.8,26,10,2.7,2.3,0.9,Education,10,3.8,10.0
+Benjamin Holmes,19,Female,Dayside,7.6,6.5,62,6,0.4,8,1,1,1.2,52,13,2.2,1.2,0.7,Social Media,1,6.6,10.0
+Christopher Sims,18,Male,East David,8.9,5.7,86,4,1.6,5,3,6,0.6,24,9,3.6,1.3,2.0,Social Media,10,9.6,10.0
+Edward Kemp,53,Female,Johnsshire,7.6,6.0,63,8,1.0,9,1,6,0.9,27,19,3.3,4.0,1.5,Other,6,7.3,10.0
+Theresa Russell,16,Female,East Tylermouth,0.6,5.7,72,7,0.5,7,2,7,1.8,26,7,4.4,2.0,1.0,Social Media,5,4.5,6.1
+Jill Baldwin,49,Male,Port Lisa,6.7,7.6,95,2,1.0,1,5,1,1.8,136,17,3.7,1.5,0.7,Social Media,8,6.6,10.0
+Krista Young,87,Other,Dillonchester,5.5,6.3,62,8,1.5,10,2,7,0.6,113,10,3.8,0.3,0.1,Other,7,5.4,10.0
+Anthony Young,12,Male,Port Brandon,8.2,5.1,79,8,2.8,9,3,3,0.8,90,19,3.1,1.3,2.3,Other,7,6.3,10.0
+Holly Dean,53,Female,Port Abigail,2.7,6.7,99,8,0.9,5,4,8,1.6,45,14,2.3,1.6,1.1,Browsing,3,6.8,7.0
+Linda Sampson,13,Other,Jacobmouth,5.0,7.0,65,10,0.9,8,7,9,1.9,22,15,1.2,1.3,1.4,Education,7,5.8,7.4
+Elizabeth Jennings,58,Female,East Darrenmouth,1.6,7.6,53,1,0.3,3,9,4,0.9,104,10,2.5,2.3,2.0,Social Media,9,6.2,6.7
+Samuel Taylor,13,Female,Ramirezview,5.2,9.0,99,1,0.4,5,7,1,0.6,64,16,2.3,0.5,1.2,Browsing,7,8.7,8.0
+Karl Doyle,24,Female,Robinsonhaven,4.9,9.3,63,9,1.6,9,7,9,1.1,90,8,3.2,2.6,1.0,Browsing,1,5.9,9.4
+Samantha Robinson,92,Other,South Robertland,4.9,6.5,89,1,0.8,7,1,5,1.2,37,12,1.8,2.0,1.2,Social Media,3,7.8,8.6
+Edward Palmer,22,Other,Port Stephen,5.1,3.4,96,3,0.9,2,3,3,1.3,104,13,2.9,0.3,1.3,Browsing,10,3.3,10.0
+Gabriel Kemp,19,Other,Bradland,2.2,7.4,56,8,0.4,10,7,3,0.5,58,14,1.4,1.7,0.9,Gaming,9,6.1,5.6
+Wendy Jennings,18,Other,East Christopherfurt,5.6,4.1,92,6,0.5,9,2,10,1.1,38,9,2.8,2.2,1.0,Browsing,5,7.3,10.0
+Gary Hayes,20,Other,Rhodeschester,6.2,6.2,56,1,0.3,9,2,8,1.4,89,15,2.4,1.7,0.9,Gaming,8,6.3,10.0
+Karen Alvarez,15,Female,East Andrewport,3.6,10.0,54,9,0.3,4,8,8,1.0,28,7,4.2,2.7,0.2,Other,3,4.9,7.5
+John Jackson,22,Male,Port Garybury,6.3,9.1,64,1,0.0,5,3,4,1.6,106,7,1.2,2.4,0.0,Browsing,6,2.1,8.9
+Jerome Grant,62,Male,Gallagherland,7.9,9.7,84,8,1.1,3,2,1,0.7,47,20,4.7,1.0,0.6,Gaming,6,6.8,10.0
+Matthew Tucker,43,Male,Michaelland,3.1,5.6,88,0,1.6,3,9,3,0.1,74,9,5.0,0.7,0.9,Education,8,5.3,9.3
+Melissa Horn,17,Female,Brendaport,3.4,6.8,87,2,1.1,9,1,4,0.5,80,11,2.2,1.2,1.7,Social Media,6,6.3,7.2
+Margaret Lewis,53,Other,North Colleen,4.9,8.7,85,9,0.7,2,8,7,1.7,41,18,3.2,0.9,1.4,Education,3,5.2,9.1
+Jessica Stevens,19,Other,East Bailey,5.2,8.7,51,1,1.5,3,10,8,0.9,81,18,2.6,0.1,0.3,Browsing,3,5.7,8.8
+Donald Sutton,28,Male,Meghanmouth,7.3,10.0,94,4,0.5,1,10,4,1.7,122,19,2.1,2.2,0.0,Browsing,2,7.1,10.0
+Latoya Caldwell,70,Male,Lake John,5.8,3.0,53,0,2.1,6,10,6,1.4,56,19,2.7,2.0,1.1,Gaming,8,3.6,10.0
+Claudia Kelly,17,Male,Contrerasburgh,4.6,8.9,93,6,1.3,5,7,7,1.0,44,8,1.0,0.8,0.3,Other,4,6.2,4.4
+Joel Simmons,18,Female,Watersland,3.7,6.5,99,1,0.3,5,3,9,0.5,93,6,1.0,3.3,1.3,Other,3,2.8,7.8
+Robert Rice DDS,14,Female,West Brianborough,4.3,5.3,66,8,1.4,4,10,2,1.1,79,11,1.8,1.0,0.4,Gaming,10,4.7,8.2
+Christina Griffin,17,Female,Port Donaldland,4.0,7.4,53,6,0.9,2,7,6,1.2,64,12,2.5,0.0,0.9,Gaming,9,6.1,6.5
+Melissa Gordon,45,Male,Julieshire,2.2,5.1,65,5,2.3,5,4,2,0.8,148,12,2.5,1.2,1.1,Social Media,4,7.7,8.7
+Michelle Krueger,48,Other,Hernandezbury,8.2,5.1,76,4,1.1,6,1,4,0.9,29,12,2.3,1.4,1.5,Gaming,3,7.5,10.0
+Jeffrey Jordan,7,Male,South Michael,4.5,8.7,100,2,1.9,5,10,5,1.0,127,6,2.7,2.4,1.0,Browsing,2,5.5,9.0
+Victor Carrillo,12,Other,Lake Stephenfort,8.2,5.1,82,1,0.0,6,3,2,0.2,108,15,2.2,1.8,1.0,Gaming,10,8.3,10.0
+Grant Salinas,16,Female,East Jonathon,6.6,5.9,65,2,1.1,2,7,4,0.9,113,16,2.4,2.0,0.7,Other,3,7.0,10.0
+Regina Bryan,18,Male,Georgemouth,5.8,5.5,95,5,0.6,9,3,3,1.1,89,8,1.4,1.9,2.2,Education,6,6.7,9.7
+Angela Parrish,16,Female,East Kyle,4.8,5.4,82,2,1.3,5,8,2,0.9,39,14,1.4,1.6,0.5,Gaming,7,7.9,8.7
+Paul Church,63,Female,Katelynborough,8.0,5.8,95,5,0.1,6,4,9,0.3,136,6,3.2,1.7,0.5,Other,5,8.4,10.0
+Mark Harris,16,Female,North Michael,7.1,4.6,93,9,1.7,9,6,8,0.8,70,16,2.3,0.8,1.5,Gaming,9,4.6,10.0
+Lauren Webb,13,Other,Westton,3.4,7.2,66,4,0.6,8,9,3,1.6,146,8,1.9,0.0,0.7,Gaming,7,8.5,6.2
+Mr. Cameron Kirk,17,Female,North Kaylaburgh,7.6,5.8,94,6,0.0,8,5,7,1.4,38,14,3.7,0.9,1.8,Other,2,3.1,10.0
+Miss Jennifer Howard,54,Other,South Jessica,3.2,6.2,80,5,1.6,7,2,3,0.2,36,6,1.1,2.1,0.6,Social Media,7,5.7,5.2
+Dennis Aguirre,19,Male,East Julia,5.6,7.3,83,0,1.2,5,10,7,1.3,31,16,4.3,2.4,1.5,Browsing,4,8.5,10.0
+Walter Howell,98,Male,Shannonport,5.8,5.3,99,6,0.8,2,4,5,0.4,41,18,2.3,1.6,1.5,Gaming,10,4.1,10.0
+Belinda Wilkerson,76,Female,Evanshaven,6.0,7.1,55,2,0.0,9,9,10,0.5,134,20,1.5,2.2,0.0,Education,10,4.3,10.0
+Rebecca Reynolds,65,Female,Lake Adrianberg,5.5,6.9,65,3,0.4,6,9,9,0.4,82,6,1.6,1.1,0.2,Browsing,4,6.2,7.6
+Michael Brown,19,Female,Jonathanstad,5.7,7.9,93,0,0.0,7,6,6,1.7,87,8,1.4,2.5,1.8,Gaming,1,7.3,9.0
+Stephen Cohen,27,Female,Burgessfort,5.5,6.6,90,4,1.1,7,5,10,1.3,106,17,4.0,0.7,1.4,Social Media,7,7.1,10.0
+Joseph Morales,80,Male,Lake Stephanie,8.2,6.1,60,8,0.9,6,3,7,0.0,47,16,5.0,1.1,0.8,Education,3,4.9,10.0
+Michele Young,31,Other,New Levi,7.1,4.7,85,8,2.8,9,2,9,0.4,88,8,2.8,2.3,1.1,Education,4,10.3,10.0
+Emily Price,13,Other,Lake Danielstad,3.3,6.3,96,7,1.0,4,4,8,1.7,141,8,1.3,2.5,0.7,Gaming,3,9.7,8.4
+Mr. Brian Garcia,7,Other,Cynthiaville,8.4,5.2,95,2,0.4,9,6,6,0.6,108,14,2.6,2.9,0.1,Browsing,1,2.3,10.0
+Rose Gordon,17,Male,Port Shaunhaven,4.7,6.9,78,9,1.3,9,2,3,1.2,91,6,2.6,0.9,1.3,Education,8,4.6,7.8
+Albert Williams,16,Male,West Loristad,4.4,4.7,69,4,0.4,3,4,3,0.2,119,8,2.6,2.0,2.6,Other,2,9.4,10.0
+James Olson,20,Female,Masonside,3.5,3.2,84,3,0.1,4,10,6,0.7,131,16,1.9,1.0,2.0,Other,4,8.2,10.0
+Steven Moreno,19,Female,Velezfort,3.4,8.5,54,10,2.5,8,5,9,0.9,42,6,2.2,2.0,1.0,Education,4,6.4,5.4
+Mary Solomon,19,Female,West Felicia,6.1,7.2,62,4,1.7,9,5,9,1.9,72,12,2.7,1.3,0.7,Gaming,8,7.8,10.0
+Timothy Williams,8,Female,West Christina,7.3,7.1,84,1,0.5,4,2,10,1.5,92,13,2.9,2.3,1.0,Other,10,6.0,10.0
+Stephanie Collins,54,Other,Reyesmouth,3.7,5.7,50,3,1.3,3,8,1,0.8,104,10,3.0,1.7,1.2,Social Media,9,4.8,9.6
+Laura Smith,28,Female,Velasquezshire,7.1,5.8,78,8,2.2,5,10,7,1.3,64,6,2.5,3.2,0.0,Browsing,3,7.8,10.0
+David Young,14,Female,West Kristen,6.0,5.0,89,0,0.8,5,6,4,0.6,140,15,2.7,0.0,1.0,Gaming,5,5.3,10.0
+Adrian Knox,37,Other,Lindseystad,5.8,5.5,93,8,0.8,2,3,10,0.5,137,8,0.3,1.5,0.4,Education,6,5.7,9.2
+Emma Hendrix,16,Male,Aprilburgh,7.0,6.8,77,9,0.0,10,6,9,0.6,140,10,3.4,1.4,1.1,Social Media,6,5.1,10.0
+Elizabeth Ayala,42,Male,Edwardton,2.5,6.2,75,7,0.0,10,5,7,0.9,112,12,3.5,2.6,1.5,Other,9,5.6,10.0
+Diane Riley,66,Female,North Grace,4.6,7.3,58,4,0.7,1,10,10,0.7,143,20,3.9,2.1,0.4,Social Media,7,8.6,10.0
+Lindsay Fry,18,Male,Sherryfort,7.1,6.8,86,10,1.7,4,7,8,0.9,45,5,4.0,0.1,1.3,Education,7,7.1,9.7
+Karen Fitzgerald,15,Female,Lake Deborah,5.2,7.5,50,5,0.6,3,3,6,1.5,97,18,1.1,0.1,0.0,Social Media,6,6.7,8.2
+Deanna Barnes,95,Male,East Aaronfort,4.8,5.8,93,2,0.3,3,10,6,1.3,64,15,0.0,1.4,1.3,Education,7,3.4,7.6
+James Phillips,53,Female,Johnmouth,5.5,6.4,98,7,1.0,9,7,1,1.1,140,13,2.8,0.0,0.7,Gaming,1,6.5,10.0
+Steven Pineda,18,Other,Reginafurt,4.3,6.7,64,9,0.2,2,4,6,0.4,123,5,3.8,0.0,0.3,Other,4,4.7,8.2
+Kristine King,14,Other,East Johnland,7.7,9.8,68,8,1.1,8,4,4,0.7,122,20,3.3,1.7,1.9,Education,5,5.3,10.0
+Ronald Wise,13,Other,Emilyfurt,5.3,7.6,76,1,1.0,7,3,9,0.5,130,10,1.8,0.0,1.0,Education,9,7.2,7.9
+John Thomas,51,Other,New Luisfort,4.0,5.8,84,1,0.7,1,6,10,2.4,149,20,2.9,1.8,2.2,Education,9,5.5,10.0
+Amanda Gomez,13,Female,Port Patrickfurt,5.0,6.0,90,8,1.7,10,7,1,0.3,29,7,2.4,0.8,2.1,Social Media,1,7.7,7.2
+Kathryn Meyers,17,Other,Lake Jessicastad,6.6,5.4,91,6,1.4,6,6,7,1.3,137,17,0.2,2.0,1.8,Other,8,10.0,10.0
+Julie Martinez,18,Female,Amandaburgh,5.0,5.3,77,9,1.0,6,6,9,1.1,122,15,2.8,0.8,0.9,Gaming,8,7.3,10.0
+Kimberly Caldwell,21,Female,North Jennifer,1.9,8.0,88,3,0.6,7,2,5,0.7,46,14,2.4,1.7,0.6,Social Media,3,5.0,5.7
+Abigail Vargas,30,Female,Susanbury,8.6,5.5,88,6,0.8,3,6,8,0.9,60,11,3.8,0.2,1.3,Gaming,1,6.0,10.0
+Steven Hill,19,Other,Patrickberg,6.7,5.9,72,1,1.1,1,3,10,1.6,75,16,2.3,2.7,0.3,Education,5,9.3,10.0
+Christina Tate,13,Other,Sheilaburgh,4.3,6.7,88,5,0.9,5,3,4,1.3,96,11,1.9,0.0,1.1,Social Media,5,5.6,7.0
+Brandon Sanchez,18,Male,South Raymondmouth,6.2,6.9,67,2,0.3,8,9,2,1.1,122,16,2.3,1.4,1.9,Education,6,4.7,10.0
+Mike Herring,7,Female,Lake Josephfort,6.7,5.5,88,5,0.5,6,10,3,1.3,121,19,0.6,1.8,1.6,Other,7,10.5,10.0
+Jeremy Martin,14,Male,Port Carrie,6.6,4.8,81,8,0.1,10,2,10,1.3,65,8,2.7,2.7,0.6,Browsing,10,3.4,10.0
+Michelle Jones,13,Female,Matthewland,5.1,4.3,63,9,1.3,4,8,6,0.0,49,6,3.0,0.8,2.2,Browsing,1,7.9,8.9
+Tiffany Winters,3,Female,South Lorichester,6.9,4.3,70,7,1.5,9,1,10,1.3,40,12,2.7,1.9,1.1,Browsing,10,8.4,10.0
+Kelsey Kemp,14,Female,Ashleyborough,4.6,7.1,58,7,0.8,9,5,2,0.8,55,14,2.1,1.4,2.5,Social Media,10,4.7,8.4
+Robert Berry,18,Other,Melissatown,5.5,7.5,97,7,2.1,8,8,10,1.2,118,17,3.4,1.9,0.4,Gaming,8,6.0,10.0
+Brenda Taylor,17,Other,West Deniseport,3.4,9.0,56,3,2.1,7,8,7,1.0,74,12,1.6,1.3,1.0,Other,5,5.7,5.7
+Justin Williamson,35,Male,South Roy,5.5,7.1,86,10,1.4,9,6,7,1.3,72,17,4.2,2.7,1.5,Other,3,5.5,10.0
+Gary Jordan,13,Female,Amystad,6.0,4.2,56,8,1.1,2,7,1,1.0,46,9,1.4,1.7,0.4,Social Media,10,5.6,9.7
+Charles Lewis,98,Female,Cooktown,7.4,6.5,90,2,2.5,4,1,1,0.6,103,7,1.3,0.6,2.0,Other,5,3.3,9.5
+Jennifer White,17,Other,West Davidchester,5.0,7.2,80,8,0.2,4,4,1,1.7,122,16,2.0,2.2,1.2,Social Media,7,7.4,10.0
+Caitlin Collins,19,Male,East Angela,2.9,3.0,54,5,2.0,8,4,3,1.5,73,19,2.1,0.9,1.0,Education,6,5.7,9.7
+Cynthia Crawford,16,Female,Adamsstad,6.8,8.3,59,3,0.9,10,6,5,1.4,105,17,2.8,0.7,2.1,Gaming,7,6.0,10.0
+Dorothy Hodges,91,Other,New Larryville,8.7,6.5,86,9,0.5,5,4,6,1.0,35,6,2.3,1.8,1.0,Browsing,4,7.9,10.0
+James Mcclure,18,Female,West Gregory,2.5,7.9,88,9,0.2,10,1,5,0.0,90,9,3.5,1.7,1.4,Social Media,9,4.3,7.3
+William Baker,36,Other,North Jennifer,4.3,4.8,60,4,2.2,4,2,3,1.0,127,14,1.6,1.9,1.1,Gaming,4,6.6,10.0
+William Vaughn,5,Other,East Kevinland,3.9,5.8,95,6,1.7,1,6,8,0.4,83,19,2.0,1.2,0.0,Browsing,1,4.6,9.7
+Daniel Schmitt,16,Male,Port Craigview,5.9,5.0,54,3,0.5,7,10,5,1.0,53,10,2.8,0.8,0.0,Education,9,6.1,10.0
+Amy Smith,8,Female,Port Jordanmouth,0.0,6.0,75,0,0.8,5,7,4,1.2,111,7,3.0,1.6,0.0,Education,1,3.6,5.2
+David Wilson,15,Female,New Williamside,5.5,6.6,100,8,0.7,10,9,8,0.7,58,19,2.7,0.5,0.8,Other,9,4.8,10.0
+Cynthia Gallagher,38,Other,Weberbury,2.7,4.7,69,10,0.0,1,8,4,1.4,59,14,1.9,1.2,1.0,Gaming,9,5.3,7.4
+Connie Lynch,14,Other,North Michelleburgh,7.8,8.6,54,4,1.3,7,3,4,1.8,46,18,1.0,2.5,0.5,Browsing,8,7.5,10.0
+Jeffrey Austin,97,Male,Noahton,4.3,7.0,60,10,2.4,7,2,5,0.8,144,15,2.9,0.7,1.4,Social Media,3,3.1,10.0
+Brandon Santiago,19,Female,Lake Huntermouth,0.0,8.8,95,10,1.9,6,1,5,0.6,21,18,3.6,1.4,1.0,Browsing,4,6.2,4.6
+Adam Berry,7,Male,West Lisa,4.3,9.3,93,9,0.0,4,3,2,1.5,106,18,3.6,0.0,1.0,Education,7,4.5,9.0
+Mr. Ian Pierce,16,Female,Brownhaven,6.9,8.1,53,4,0.4,7,2,4,1.0,110,7,0.7,0.4,0.9,Other,8,7.9,7.6
+Christopher Jennings,79,Other,Christopherhaven,4.6,6.7,76,7,1.1,7,7,1,1.3,144,12,1.9,2.8,1.5,Gaming,5,4.9,10.0
+Jeffrey Parker,15,Male,Charlesbury,7.5,10.0,71,3,0.6,4,4,8,0.4,109,12,0.8,1.3,2.8,Other,1,10.0,9.2
+Ashley Gibson,31,Other,South Jasonborough,2.2,5.1,90,2,0.9,3,4,5,1.1,122,7,4.4,2.3,0.7,Other,1,6.0,10.0
+Donna Shaffer,6,Male,Hugheschester,4.7,5.9,61,10,0.1,10,4,2,2.0,95,12,3.3,2.4,0.6,Social Media,3,5.1,10.0
+Jeffrey Williams,13,Other,Gonzalesville,4.9,7.9,66,4,0.4,1,7,3,2.0,23,16,0.0,1.3,1.6,Gaming,10,7.9,5.9
+Scott Harris,80,Other,Jessicabury,8.1,8.2,86,0,1.0,3,6,2,1.1,73,19,1.8,2.0,0.0,Education,6,5.9,10.0
+Anna White,23,Other,Kimfort,7.3,5.7,95,8,0.0,9,2,6,0.5,91,16,2.1,0.0,0.9,Education,9,7.7,10.0
+Jessica Howard,3,Male,Bauerside,6.5,5.3,57,1,1.8,7,4,4,0.9,44,13,2.7,0.5,1.4,Education,6,8.0,10.0
+Christopher Yang,15,Other,Port Ashleyland,7.6,7.3,84,9,0.1,4,5,8,1.2,134,8,1.9,0.9,0.2,Education,9,6.9,10.0
+Charles Wolfe,100,Other,Malonetown,3.2,8.5,58,3,1.9,1,3,3,0.7,71,11,2.5,0.0,1.5,Browsing,6,5.3,5.1
+Morgan Williams,16,Other,South William,4.9,3.3,99,10,1.0,9,1,8,1.0,60,9,0.0,1.1,1.1,Other,8,10.6,7.4
+Brad Sanchez,41,Other,Port Samanthaberg,5.5,5.4,63,8,0.0,5,10,3,2.0,72,14,1.4,0.0,0.8,Other,1,8.3,8.4
+Blake Orr,14,Other,New Manuelstad,4.2,7.7,52,10,0.8,10,9,7,1.6,73,20,2.5,0.9,0.0,Social Media,2,7.6,9.2
+Brooke Gay,2,Female,South Richard,1.1,6.8,77,9,1.9,3,9,4,1.6,38,19,4.2,3.8,0.0,Education,2,3.7,10.0
+Debbie Thompson,17,Other,Martinezborough,6.3,5.0,74,10,0.1,8,8,9,0.4,24,9,1.8,0.7,0.6,Browsing,2,7.9,8.6
+Marcus Villanueva,13,Male,Marieberg,7.1,8.3,55,10,1.6,3,6,7,0.9,29,13,3.5,2.9,1.4,Social Media,1,9.2,10.0
+Nicholas Powell,14,Male,Lake Ashleyville,4.8,6.5,51,1,0.7,9,2,3,1.4,146,16,2.0,3.0,1.5,Other,7,6.6,10.0
+Kenneth Mcintosh,16,Male,New Lisa,4.5,9.3,50,10,1.1,1,2,4,0.8,29,12,2.9,4.0,0.2,Education,2,5.2,9.7
+Mr. Samuel Miller DDS,15,Male,Port Vincentchester,3.2,8.3,58,8,1.6,8,8,4,1.0,72,7,3.2,1.0,1.1,Gaming,3,4.2,6.1
+Tanya Smith,61,Other,South Rachel,3.3,9.0,57,9,2.5,8,8,3,1.2,36,19,2.3,1.1,0.3,Education,5,7.2,6.7
+Megan Colon,13,Other,West Jeremy,2.0,8.4,78,10,1.6,5,1,10,0.4,140,17,2.0,0.8,2.4,Gaming,1,5.1,6.8
+Ashley Chang,13,Female,Harrisbury,4.1,6.3,57,3,2.0,5,3,7,0.4,78,13,1.7,2.2,0.3,Gaming,3,5.8,9.0
+Michael Mason,27,Female,Salazarbury,8.9,6.3,95,8,1.8,1,7,1,0.6,148,7,2.3,0.0,1.0,Gaming,10,9.6,10.0
+Brett Mcfarland,18,Male,Port Michael,0.1,3.0,76,8,2.0,6,9,7,0.6,102,10,3.1,1.4,0.8,Social Media,10,5.8,7.1
+Monica Roberts,13,Male,West Kristinaview,3.9,6.3,64,9,1.3,6,7,8,0.9,135,11,1.2,1.5,1.5,Social Media,7,2.2,8.4
+Rebecca Campbell,19,Male,Kristinmouth,7.4,5.7,95,0,0.8,1,2,3,1.5,59,6,1.7,1.3,0.9,Gaming,4,8.1,9.9
+Vincent Fischer,17,Female,Thomasport,3.6,4.8,70,6,1.8,6,7,6,1.1,145,10,1.3,0.9,0.3,Other,8,5.3,8.3
+Victor Carrillo,13,Other,Lake Stephenfort,8.2,5.1,82,1,0.0,6,3,2,0.2,108,15,2.2,1.8,1.0,Gaming,10,8.3,10.0
+Megan Williams,53,Female,Lake Johnfort,6.7,5.2,75,6,2.0,8,4,7,0.1,122,16,2.6,1.7,0.5,Other,4,4.2,10.0
+Wesley Carey,19,Male,West Sarah,4.1,6.9,92,5,0.8,1,2,6,1.8,39,13,1.5,3.2,1.4,Gaming,3,5.5,8.7
+Amy Smith,14,Female,Port Jordanmouth,0.0,6.0,75,0,0.8,5,7,4,1.2,111,7,3.0,1.6,0.0,Education,1,3.6,5.2
+Caitlin Stanley,15,Female,East Adrian,6.2,4.6,72,5,1.7,6,9,4,1.4,32,7,1.5,1.0,0.0,Other,6,6.8,8.4
+Anthony Sanchez,15,Other,Keithland,1.0,5.9,83,9,1.2,4,7,7,0.8,84,17,2.1,2.9,1.0,Social Media,9,6.6,8.1
+Robert Daniels,15,Male,New Mia,7.6,5.2,82,2,1.0,5,5,1,0.8,67,5,1.8,1.0,0.6,Gaming,1,7.4,10.0
+Douglas Lucas,18,Female,Stewartbury,8.0,6.1,76,5,1.4,7,10,7,0.8,50,15,4.0,1.6,0.0,Social Media,8,11.3,10.0
+James Frazier,13,Male,Jenniferbury,7.5,5.2,68,6,0.8,7,6,7,0.0,84,11,2.1,2.7,0.1,Browsing,3,6.8,10.0
+Kevin Peters,32,Male,Kelleychester,6.3,4.7,52,7,0.7,4,8,6,1.4,112,7,3.9,2.7,2.7,Other,3,4.4,10.0
+Joshua Woods,84,Female,Michaelfurt,3.1,5.0,91,2,0.0,2,3,6,1.0,40,14,3.1,3.0,1.0,Social Media,4,7.8,10.0
+Richard Lamb,18,Male,Clarkton,6.0,7.6,61,3,1.1,6,6,3,1.5,95,20,2.9,0.0,0.6,Other,7,5.0,10.0
+Tracy Miller,67,Female,West Cody,4.6,6.5,80,2,0.0,2,5,10,0.6,20,14,4.5,1.2,2.1,Other,3,4.6,10.0
+Sarah Rodriguez,18,Other,North Jerrybury,6.9,7.3,76,8,1.0,4,6,5,1.3,108,17,1.7,0.2,0.7,Education,7,5.4,10.0
+Marcus George,14,Female,Johnberg,3.0,6.1,81,1,0.5,4,8,6,1.6,103,6,2.4,1.0,0.7,Other,4,5.1,6.6
+Dana Koch,18,Male,Jenniferton,3.8,4.2,95,2,0.0,2,8,2,1.1,24,5,3.5,1.5,0.3,Education,5,8.8,8.2
+Joshua Young,82,Male,Bettyberg,5.7,5.6,67,9,0.5,10,8,2,0.8,126,9,2.7,0.6,0.3,Education,1,8.5,10.0
+Becky Newman,48,Male,New Joshua,4.6,8.4,93,7,0.8,9,5,1,0.6,25,8,2.9,1.1,1.3,Education,4,4.6,6.5
+Steven Morgan,98,Female,Wellsland,5.6,4.7,98,10,0.9,5,5,4,0.8,108,16,4.2,3.0,0.4,Other,2,9.1,10.0
+Brandi Glover,13,Male,Robertberg,5.9,4.8,80,0,0.0,6,3,8,1.9,84,6,2.1,2.6,3.0,Browsing,10,8.4,10.0
+Ruth Saunders,14,Female,Jonesview,4.2,5.0,82,2,1.0,7,1,8,0.6,72,9,3.3,1.7,1.4,Other,1,3.2,9.9
+Beverly Miranda,48,Male,Berryhaven,8.3,7.1,95,1,1.9,4,1,3,1.5,53,6,3.4,0.0,1.6,Browsing,6,5.2,10.0
+Ana Le,18,Female,Cameronbury,7.9,6.5,55,4,0.0,8,9,5,2.0,97,11,1.8,0.8,0.3,Gaming,9,2.4,10.0
+Virginia Brown,19,Male,Smithhaven,5.5,5.2,78,5,1.8,1,3,4,1.1,136,11,2.3,1.4,0.5,Browsing,6,6.8,10.0
+Isaac Keller,17,Female,South Melissafurt,5.4,3.0,76,0,1.7,9,8,8,0.9,58,8,1.2,3.1,0.0,Gaming,9,4.3,10.0
+Michael Ray,16,Female,West Shawn,5.3,6.0,84,4,1.1,10,5,6,0.7,103,17,2.7,2.2,0.8,Browsing,3,2.6,10.0
+Brian Brooks,25,Male,East Richardtown,3.1,5.7,91,5,2.2,9,1,3,0.5,32,17,0.9,0.7,1.0,Social Media,3,7.6,5.9
+Heather Wilson,14,Male,Chelseafurt,4.3,3.9,64,2,2.9,10,10,6,0.6,119,9,1.1,1.4,1.8,Other,4,6.7,9.0
+Kristina Stevenson,70,Male,Warrenmouth,6.2,6.9,81,3,1.1,2,6,4,0.7,67,14,3.8,0.4,0.2,Education,3,5.3,10.0
+Lori Henry,16,Male,East Janettown,7.6,7.9,87,4,0.2,9,3,4,0.6,146,14,2.8,1.1,1.9,Education,2,6.4,10.0
+Angelica Moon,82,Female,North Laurenshire,6.7,7.9,87,8,1.6,9,7,2,0.6,135,14,2.8,1.4,0.6,Other,5,6.5,10.0
+Brenda Smith,14,Male,Charlesburgh,5.5,8.3,84,7,0.9,10,7,2,1.1,133,20,2.8,2.4,0.0,Other,4,7.5,10.0
+Robert Foster,15,Other,Smithburgh,6.0,7.4,57,5,1.0,9,8,3,0.9,113,18,2.5,0.4,0.6,Education,8,5.0,10.0
+Jeffrey Taylor,15,Other,Karenstad,8.2,6.3,62,3,0.4,10,10,10,1.2,21,15,1.5,1.3,0.8,Gaming,10,4.9,10.0
+Richard Rodriguez,16,Female,Port Joseview,3.2,6.5,89,8,1.1,10,10,2,0.6,61,20,1.9,0.8,1.4,Social Media,4,6.4,7.9
+Dr. Tracie Smith,15,Other,Duncanfort,2.0,6.9,87,9,0.4,1,4,6,1.1,33,17,2.1,2.8,1.3,Gaming,8,9.0,7.5
+Melissa Wang,88,Female,East Kaylaberg,4.3,9.5,52,6,0.0,6,5,9,1.0,41,17,3.5,1.4,1.8,Education,6,6.5,8.7
+Amanda Vance,16,Male,Jasonberg,0.8,6.0,71,3,0.4,10,7,2,1.4,139,18,3.2,0.0,1.5,Gaming,10,6.3,7.4
+Gregory Foster,13,Other,New Samantha,5.1,8.8,99,1,2.6,5,8,10,1.2,140,16,1.7,2.5,1.0,Other,5,7.3,10.0
+Michael Burch,14,Female,East Christopherville,0.0,8.5,74,1,1.2,9,10,5,1.4,146,11,3.2,1.8,0.7,Education,3,7.9,5.9
+Alex Tanner,18,Male,Kiarachester,8.1,5.0,58,2,0.9,2,3,5,1.6,30,15,3.5,1.6,0.8,Gaming,6,5.1,10.0
+Tammy Payne,47,Other,South Thomas,5.9,8.5,87,2,0.0,4,10,9,1.5,48,6,3.0,1.5,0.7,Social Media,2,6.5,8.3
+Spencer Cook,15,Female,East Kelly,5.8,7.3,77,10,0.4,10,3,7,1.2,74,8,2.0,1.5,2.1,Education,8,5.9,8.7
+Barry Rose,19,Male,Williamhaven,1.8,4.7,87,1,0.3,2,5,10,0.6,24,14,2.2,0.0,0.0,Social Media,9,5.7,4.9
+Diane Cole,35,Male,Kyleshire,4.3,9.2,68,9,0.4,8,9,6,1.0,96,16,1.5,1.8,1.7,Social Media,4,4.3,8.1
+Madison Thomas,19,Male,Williamschester,6.8,9.4,67,6,0.8,8,1,2,1.3,57,20,1.1,1.1,1.0,Social Media,6,7.1,9.4
+Wendy Clayton,14,Other,East April,3.7,5.1,56,1,1.7,1,10,2,0.8,99,6,1.7,1.7,1.6,Other,4,7.6,7.7
+Melanie Williams,98,Other,Christianburgh,6.2,6.4,88,8,0.6,2,7,3,0.2,82,12,3.4,1.4,0.4,Social Media,5,7.5,10.0
+Michelle Faulkner,13,Male,South Cassandraville,6.4,7.7,51,7,0.5,9,2,6,0.1,146,20,2.0,3.6,0.7,Gaming,8,9.7,10.0
+Christopher Preston,15,Male,North Maryhaven,5.2,3.0,54,5,1.8,6,2,6,1.3,95,12,1.4,2.8,1.1,Browsing,2,8.9,10.0
+Samantha Moore,64,Male,Coreyhaven,0.3,4.5,54,3,3.4,6,1,5,1.1,47,18,2.5,2.4,1.3,Browsing,9,3.3,7.5
+Laura Griffin,94,Female,Lake Stephanieport,3.9,6.3,98,4,1.5,8,3,7,1.0,84,9,1.5,0.8,1.1,Gaming,8,3.7,6.5
+Michael May,5,Female,Jaredtown,3.1,4.6,90,9,0.9,5,3,5,1.5,85,6,1.8,3.1,1.4,Social Media,8,3.2,8.6
+Melissa Clark,75,Other,South Mariahmouth,6.4,6.5,90,6,0.4,7,2,3,1.5,54,14,1.3,1.7,1.9,Education,2,3.9,10.0
+Charlene Singh,100,Other,Tashaside,3.1,5.7,90,4,1.2,4,6,3,0.6,42,8,2.7,1.0,1.3,Other,7,5.0,6.4
+Nicholas Perry,45,Other,West Chris,4.7,5.9,80,10,0.1,2,3,6,0.7,141,9,2.7,2.7,1.7,Social Media,3,6.8,10.0
+Karina Miller,42,Other,Villaside,4.5,8.9,59,7,0.6,10,5,10,1.0,129,10,1.3,1.3,1.5,Gaming,7,3.2,7.2
+Charles Jackson,94,Other,Christopherberg,7.2,7.5,93,8,0.3,1,3,6,0.4,55,6,1.9,3.1,1.1,Education,5,1.2,10.0
+John Duncan,16,Female,Dillontown,5.0,7.1,63,5,1.8,4,3,9,1.0,105,12,2.2,1.5,2.2,Other,8,1.9,9.6
+Denise Maldonado MD,16,Female,Lake Francesview,0.9,5.5,63,3,0.9,4,9,6,0.8,134,10,1.5,1.8,0.4,Browsing,5,6.5,6.1
+Mr. Brian Garcia,15,Other,Cynthiaville,8.4,5.2,95,2,0.4,9,6,6,0.6,108,14,2.6,2.9,0.1,Browsing,1,2.3,10.0
+Dr. Christine Lopez DDS,48,Other,New Heather,5.4,4.1,64,5,1.6,8,2,2,1.3,20,16,3.4,3.2,1.0,Education,2,7.8,10.0
+Brenda Castillo,15,Male,Port Tanner,8.7,4.8,93,1,1.7,7,9,8,0.4,26,9,2.3,2.1,0.6,Other,5,3.6,10.0
+Laura Clements,13,Other,Port Andrew,4.4,5.4,69,9,0.9,2,8,1,1.2,142,18,3.4,1.6,1.1,Browsing,9,6.6,10.0
+Maurice Jones,20,Female,Jeffreyburgh,4.1,4.2,83,2,0.2,9,7,3,0.7,101,6,2.3,0.6,0.1,Social Media,8,8.5,8.1
+Patricia Robertson,15,Male,Port Robertville,4.4,9.7,71,0,3.0,9,5,6,0.0,73,9,2.9,1.6,1.2,Browsing,5,5.2,7.3
+Heather Smith DVM,22,Female,Brownton,4.1,9.2,77,10,0.8,3,1,6,0.9,22,17,2.6,1.0,1.9,Gaming,2,1.0,6.9
+Mr. Jaime Martinez,98,Other,Ryanhaven,3.7,6.8,64,2,1.0,5,4,7,1.9,123,10,2.8,2.4,0.6,Browsing,8,8.5,10.0
+Francisco Henry,81,Male,North Lauren,5.1,5.1,57,9,2.0,9,8,9,1.2,20,9,3.0,0.4,0.8,Other,2,3.7,8.2
+Robert Adams,45,Other,North Matthewland,5.3,4.7,82,1,0.7,10,1,5,0.0,141,14,1.2,0.4,2.1,Other,8,6.0,10.0
+Steven Hall,19,Male,South Robertport,3.9,8.0,76,4,3.4,9,10,3,0.9,63,9,2.4,0.1,1.5,Other,6,8.0,5.5
+Kristina Morgan,16,Female,Annstad,4.3,7.3,95,9,2.1,4,3,3,0.7,130,16,3.8,0.6,2.5,Browsing,7,6.2,10.0
+Brian Carey,16,Other,New Madisonburgh,4.1,7.9,100,2,1.5,9,5,8,1.5,53,10,3.1,1.2,1.1,Gaming,8,7.1,7.5
+Alfred Crawford,73,Other,West Eric,5.2,7.8,75,8,4.0,5,9,4,1.4,134,15,1.5,1.8,0.2,Other,6,5.7,10.0
+Kathleen Shelton,99,Other,South Robyn,3.7,7.4,54,7,0.2,8,7,7,0.5,21,19,3.0,0.7,0.3,Education,4,6.1,7.9
+Erin Gonzalez,19,Male,West Kristi,4.9,6.1,71,8,1.8,2,5,8,1.0,64,11,1.0,0.0,1.2,Gaming,8,5.0,6.3
+Christian Mejia,85,Male,North Beverlyview,5.8,6.8,78,5,0.9,10,6,1,0.9,85,10,2.5,2.1,2.8,Gaming,7,2.3,10.0
+Zachary Lee,18,Female,Mcculloughfurt,6.6,7.2,97,6,0.5,9,7,5,0.5,35,13,4.9,0.1,1.6,Education,5,4.9,10.0
+Joseph Patterson,17,Male,Mcdanielstad,2.9,7.9,83,6,1.4,3,7,1,0.0,30,5,2.4,2.8,2.0,Other,8,8.0,5.7
+Christine Bryant,13,Male,Cherylborough,8.2,8.3,56,3,1.8,4,6,3,1.2,80,20,2.6,2.6,1.2,Education,4,1.6,10.0
+Sheila Stephenson,14,Male,Brianland,4.2,8.7,79,4,0.6,4,4,5,1.0,124,14,3.4,2.2,1.0,Education,10,7.3,10.0
+David Good,14,Male,Katrinaberg,5.0,6.8,51,6,0.0,10,7,9,0.4,150,9,1.7,0.6,0.7,Other,1,5.9,8.7
+Michael Duarte,75,Other,Josephville,5.5,9.0,73,9,0.0,10,7,5,1.1,148,13,1.9,2.1,1.5,Education,8,7.1,10.0
+Nancy Allen,16,Male,Wileytown,5.1,6.9,83,1,1.5,3,1,8,1.7,110,10,3.4,1.5,0.7,Gaming,2,6.0,10.0
+Cindy Mason,17,Female,Lake Benjamin,3.5,7.6,55,5,0.0,10,9,3,1.4,133,7,1.8,3.0,2.1,Other,4,4.0,8.6
+Sharon Schwartz,16,Female,Sabrinaton,2.7,5.1,82,9,0.4,3,5,6,0.5,67,17,3.5,0.9,1.0,Education,2,1.8,9.3
+Ethan Ortega,81,Male,South Michelle,3.7,7.0,52,0,2.1,8,2,8,1.6,119,14,3.2,3.4,0.8,Other,5,4.5,10.0
+Michael Graves,34,Other,Lindaton,8.8,9.5,56,1,0.0,1,9,9,2.2,84,9,3.5,0.7,1.7,Gaming,10,6.6,10.0
+Curtis Jones,19,Other,Shaneburgh,5.2,7.4,87,9,0.2,6,3,9,1.5,57,13,2.2,0.7,1.8,Browsing,9,6.9,8.1
+Abigail Cox DDS,63,Other,Jasonburgh,6.8,7.5,100,2,0.1,1,5,1,0.6,36,11,3.3,1.4,1.2,Social Media,3,5.1,10.0
+Kevin Thomas,19,Male,Carterland,4.8,7.1,100,4,1.3,1,5,6,0.8,36,12,2.1,0.0,0.0,Education,3,5.1,6.5
+Kyle Escobar,97,Other,New Kimshire,6.2,4.4,99,10,1.0,2,10,9,1.1,131,8,0.8,1.9,1.3,Other,3,9.5,10.0
+Amy Hall,17,Male,South Donna,4.6,5.8,97,3,2.3,7,8,2,2.1,40,20,3.9,1.5,1.2,Browsing,6,8.4,10.0
+Tracy Parker,91,Other,Nelsonborough,3.0,4.2,96,2,0.9,10,3,8,0.7,96,7,2.3,2.0,0.5,Gaming,9,2.9,8.5
+Kimberly Hooper,14,Male,Bentleytown,1.6,6.1,70,7,0.0,9,5,1,1.6,42,5,4.8,0.8,1.5,Social Media,3,1.8,6.0
+Michael Tucker,68,Male,New Gregstad,5.8,6.9,84,8,2.3,3,9,3,0.5,106,7,3.1,1.2,1.5,Social Media,6,5.5,10.0
+Stephen Norris,7,Other,East Zachary,6.9,4.2,59,8,1.1,10,10,5,0.9,65,5,2.6,3.0,0.4,Education,3,7.9,10.0
+Christy Roberts,14,Other,South Robert,5.9,6.3,94,2,1.5,3,4,2,1.0,127,14,1.8,2.9,0.9,Education,3,6.6,10.0
+Mrs. Megan Johnson,18,Other,West Tinafurt,5.0,3.5,62,7,0.6,5,6,2,0.3,71,9,3.3,2.7,1.4,Social Media,10,7.8,10.0
+Nicole Jimenez,19,Other,Lake Anthony,0.0,5.4,69,8,2.0,6,10,6,1.5,136,8,3.3,1.2,0.0,Gaming,3,3.7,6.1
+James Lang,17,Male,Mcconnellborough,2.7,6.4,80,6,0.9,10,3,8,1.0,44,8,2.4,0.6,0.8,Social Media,10,5.3,5.0
+Debbie Schmidt,16,Other,North Kevinshire,1.9,6.8,99,7,1.4,1,4,3,1.7,80,18,2.2,0.9,1.4,Browsing,4,6.0,6.8
+David Fernandez,17,Female,Wisechester,3.9,5.8,86,4,2.3,1,5,9,1.6,66,15,1.4,0.2,1.3,Gaming,8,6.5,6.9
+Jeffrey Franklin,35,Male,Sharonside,6.4,4.4,60,5,0.5,7,1,3,0.6,42,10,2.4,1.2,0.4,Browsing,5,5.9,10.0
+Daniel Grant,19,Other,Lake Taramouth,7.0,5.9,63,2,1.1,5,3,9,1.1,89,9,2.4,1.6,0.9,Education,3,5.9,10.0
+Cassandra Lin,88,Female,Port Joe,5.1,6.4,55,4,2.1,8,3,10,0.7,75,17,2.5,2.8,0.0,Gaming,9,8.2,10.0
+Rebecca Elliott,26,Female,Judymouth,8.8,5.1,81,8,0.8,10,9,7,0.1,133,5,1.6,2.1,1.5,Social Media,1,9.3,10.0
+Lori Henry,84,Male,East Janettown,7.6,7.9,87,4,0.2,9,3,4,0.6,146,14,2.8,1.1,1.9,Education,2,6.4,10.0
+Karen Lynch,88,Female,Jacobville,0.9,6.3,85,3,2.5,6,7,8,0.6,36,8,2.5,0.5,1.9,Education,5,3.3,3.1
+Christy Lopez,15,Male,Thorntonville,3.6,5.5,73,8,1.8,6,4,10,1.0,52,16,1.4,0.1,1.7,Browsing,8,3.5,6.6
+Elizabeth Olson,51,Female,Nixontown,8.9,3.5,91,3,1.5,8,4,6,1.2,77,6,1.2,1.4,1.1,Social Media,5,8.1,10.0
+Kristin Bolton,14,Female,New Tiffany,7.1,3.0,87,8,1.6,7,1,3,1.4,79,12,3.1,1.6,0.6,Browsing,3,5.7,10.0
+Danielle Bush,13,Male,North Christopher,3.5,5.5,58,6,1.5,5,5,9,1.5,70,8,1.7,1.2,0.4,Gaming,10,8.1,6.6
+Kelly Gibbs,63,Other,Chavezmouth,5.1,6.0,94,10,0.0,1,6,9,0.7,98,14,3.9,1.4,0.6,Browsing,3,5.1,10.0
+Angela Duncan,13,Other,North Bruce,3.1,7.7,68,4,1.2,5,7,10,1.1,124,7,3.0,0.9,0.8,Education,6,7.3,7.0
+Kevin Smith,17,Female,New Jason,8.4,7.1,90,2,2.0,7,7,8,1.2,71,9,1.3,1.4,1.5,Education,3,8.9,10.0
+Benjamin Bradley,15,Other,Rhondafurt,7.3,5.0,67,2,0.5,8,5,5,1.4,77,18,1.2,1.1,0.8,Gaming,4,8.0,10.0
+Patrick Robinson,79,Male,Washingtonchester,1.1,7.0,58,9,1.1,4,5,3,0.8,135,10,2.4,3.3,2.1,Gaming,6,6.6,8.0
+Jared Bridges,19,Other,Jessicaberg,8.6,5.2,63,0,1.1,6,4,8,1.3,72,15,0.2,1.8,0.7,Browsing,9,6.6,10.0
+Mr. Lance Harding MD,14,Male,Amberburgh,2.1,10.0,78,7,1.6,2,10,1,1.5,70,7,1.9,0.5,1.5,Social Media,6,8.4,2.3
+Angela Johnson,13,Female,Holmesburgh,8.2,6.9,50,6,0.9,6,7,1,1.2,22,7,1.4,0.7,1.4,Browsing,3,3.1,8.7
+Stephanie Fletcher,48,Other,Port Jonathanside,3.9,8.0,80,3,1.5,4,5,10,0.3,41,11,2.6,0.0,1.1,Social Media,2,5.7,5.5
+Spencer Ingram,17,Male,New Victoriaville,4.4,5.4,59,10,0.3,10,4,10,0.7,40,6,0.8,1.4,0.8,Gaming,9,2.6,5.9
+Jason Brown,14,Female,Kennethfurt,7.3,7.0,87,5,0.0,2,2,8,0.5,35,8,1.9,3.3,3.0,Browsing,6,6.5,10.0
+Sarah Willis,19,Other,Schultzbury,8.0,7.7,52,5,0.7,5,2,8,1.6,47,8,2.8,3.3,1.7,Education,6,7.8,10.0
+Mariah Walsh,18,Other,East Matthew,5.4,4.2,80,10,0.7,10,5,6,1.0,129,20,3.9,1.4,0.3,Education,3,5.3,10.0
+James Adams,16,Female,North Cristina,4.8,6.7,65,4,1.1,10,4,3,0.4,67,6,3.9,2.0,0.9,Browsing,10,6.8,9.9
+Amanda Castro,61,Female,East Larry,7.9,6.8,53,1,0.8,6,8,3,0.6,29,14,2.7,1.0,1.7,Education,4,8.0,10.0
+Tonya Knight,15,Female,Port Sean,1.9,7.4,64,4,1.4,3,8,5,0.8,35,19,4.0,2.8,0.9,Social Media,6,5.4,9.5
+Terrence Newman,33,Female,Sanchezfurt,5.0,7.6,100,8,1.1,4,3,8,0.0,100,12,2.5,1.8,1.1,Other,4,5.6,9.9
+Samantha Hartman,95,Female,Andreabury,6.2,8.1,54,9,1.0,8,9,9,0.8,40,19,1.7,2.0,0.0,Gaming,2,9.2,10.0
+Daniel Rowland,8,Male,East Jonathan,4.2,8.3,81,7,1.6,9,10,8,0.4,96,20,1.9,3.8,0.3,Education,10,5.3,10.0
+Kayla Adams,6,Female,Lake Jamie,5.6,5.6,71,3,1.3,10,2,9,0.7,76,19,1.7,0.3,1.2,Gaming,3,5.8,10.0
+Samuel Maldonado,63,Female,New Phillip,3.5,5.6,75,5,0.0,7,7,9,0.8,143,19,3.3,0.5,0.5,Other,10,7.7,10.0
+Justin Jones,19,Female,Aaronfurt,2.2,5.3,93,1,0.2,9,3,4,0.7,122,8,0.0,1.4,1.3,Gaming,2,8.1,5.0
+William Morrow,17,Male,Bellmouth,7.0,5.7,52,4,2.0,10,1,7,1.2,30,19,1.8,2.4,1.3,Browsing,3,9.1,10.0
+Taylor Martin,97,Other,Elizabethport,6.7,6.1,61,1,2.0,8,8,7,0.6,137,17,2.9,0.8,2.3,Browsing,1,6.1,10.0
+Amanda Coleman,65,Female,Port Kayla,4.9,5.3,64,10,0.7,2,9,4,1.4,109,8,1.1,3.5,1.2,Gaming,1,2.9,10.0
+Melissa Rivera,40,Female,North Jaredberg,5.1,7.4,98,4,1.4,4,9,10,1.8,105,8,1.5,1.3,1.9,Education,7,5.0,7.9
+Andrew Bray,13,Female,Mahoneyland,4.2,6.3,90,8,2.6,9,4,5,0.4,59,8,1.8,0.0,1.8,Social Media,10,10.8,5.6
+Anthony Andrews,17,Other,Banksshire,4.1,7.2,57,10,0.9,3,10,1,1.4,145,10,1.5,1.7,0.7,Gaming,7,6.7,8.6
+Nicole Ferguson,18,Male,Wareshire,4.9,7.5,67,2,2.6,1,9,9,1.0,87,16,3.6,2.6,0.5,Other,6,5.7,10.0
+Ian Taylor,18,Male,Castromouth,7.2,6.4,62,6,1.2,2,9,2,1.1,108,6,2.6,1.5,0.5,Browsing,10,7.5,10.0
+Alexander Gilbert,31,Other,Wyattside,3.9,6.8,68,9,0.7,8,5,6,1.4,75,6,2.5,0.5,1.5,Education,6,6.0,6.2
+Eric Nguyen,16,Other,New Sethshire,4.8,6.1,79,6,1.3,7,10,2,1.1,78,8,2.2,1.9,0.1,Other,4,5.6,9.0
+Heather Reyes,59,Male,Gonzalezmouth,6.3,6.6,56,3,0.9,9,3,9,1.0,82,13,2.8,2.2,0.0,Social Media,1,5.7,10.0
+David Steele,7,Other,Bestshire,6.4,6.4,77,8,1.0,2,7,2,0.8,148,10,2.3,1.9,0.5,Education,9,6.4,10.0
+Tommy Marshall,10,Male,Wendytown,0.0,7.1,85,3,0.0,8,4,10,0.7,99,15,1.9,1.7,0.8,Browsing,4,5.3,5.0
+Brian Ross,32,Male,Williamshaven,5.2,8.0,64,9,1.3,9,1,3,1.1,62,8,3.2,2.7,1.5,Other,3,3.0,9.9
+Brian Rodriguez,70,Male,Riveramouth,5.1,5.2,54,2,1.5,1,3,3,0.9,37,5,4.1,0.6,1.3,Social Media,5,4.0,8.9
+Melanie Singh,15,Male,Lake Ambershire,0.6,7.9,100,5,1.3,6,8,2,1.0,65,13,2.9,2.1,1.4,Other,3,4.6,5.6
+Steven Tanner,16,Other,Craigstad,8.1,6.8,59,1,0.0,7,3,1,0.6,129,7,0.7,2.5,1.5,Other,1,5.1,10.0
+Gary Hudson,14,Other,Barajastown,1.2,5.9,59,5,0.0,10,6,8,0.0,95,18,3.7,1.1,1.8,Education,7,1.8,8.5
+Steven Hendricks,46,Male,Rasmussenport,6.7,3.9,90,6,0.0,10,1,3,1.4,31,14,2.1,1.6,0.3,Browsing,4,4.7,10.0
+Brenda Arnold,17,Male,Port William,4.0,6.8,87,1,0.9,4,5,8,1.3,83,17,2.5,1.3,1.3,Browsing,2,6.1,9.5
+Janice Herrera,19,Male,East Robert,5.6,6.3,100,8,1.7,4,5,1,0.9,117,13,2.2,0.6,1.2,Gaming,4,8.6,10.0
+Tyrone Perkins,14,Male,Bettyburgh,5.3,6.8,84,3,1.0,6,4,1,1.5,106,11,1.9,1.7,1.4,Social Media,5,6.2,9.8
+Joseph Franklin,16,Male,West Lisaview,5.8,7.2,88,5,1.0,9,9,2,0.7,30,15,2.6,0.7,0.5,Browsing,10,9.7,9.1
+Tyrone Perkins,43,Male,Bettyburgh,5.3,6.8,84,3,1.0,6,4,1,1.5,106,11,1.9,1.7,1.4,Social Media,5,6.2,9.8
+Jamie Munoz,19,Male,East Courtneyshire,5.6,9.0,63,5,1.2,7,9,6,1.2,68,10,2.7,2.9,2.2,Social Media,1,5.7,10.0
+Johnny Vargas,87,Female,North Marisaside,5.0,7.7,70,6,2.6,3,3,7,1.0,110,20,2.7,0.9,0.0,Social Media,6,3.7,10.0
+Jeffrey Benson,91,Other,Jonestown,5.1,7.5,79,5,2.0,2,1,3,0.8,82,16,1.2,2.1,0.7,Browsing,1,7.0,9.5
+Kenneth Mcintosh,77,Male,New Lisa,4.5,9.3,50,10,1.1,1,2,4,0.8,29,12,2.9,4.0,0.2,Education,2,5.2,9.7
+Laura Griffin,13,Female,Lake Stephanieport,3.9,6.3,98,4,1.5,8,3,7,1.0,84,9,1.5,0.8,1.1,Gaming,8,3.7,6.5
+Diana Herrera,17,Female,West Tiffanystad,5.0,4.3,66,9,1.0,4,7,2,0.5,28,15,5.0,2.4,0.8,Browsing,7,6.9,10.0
+Jason Ford,88,Other,Codyshire,5.4,7.6,51,0,0.8,1,9,1,1.5,21,5,1.9,3.6,0.7,Browsing,7,6.3,8.5
+Erika Hill,14,Other,Joannmouth,3.7,7.5,53,6,1.3,7,4,3,0.2,115,18,3.1,1.8,0.4,Other,2,4.5,10.0
+Emily Moore,15,Female,Sandrahaven,7.8,7.9,79,4,2.2,2,5,9,1.3,30,15,1.7,0.2,0.5,Browsing,8,5.2,9.3
+Parker Lopez,6,Male,Laurentown,4.7,8.3,97,6,0.2,3,8,6,1.3,119,9,3.0,0.6,1.1,Gaming,9,5.5,8.3
+Michael Brown,17,Female,East Ryanhaven,4.0,5.5,76,10,0.3,6,2,8,1.3,114,11,1.8,0.9,1.9,Other,7,2.7,8.4
+Stacey Walker,16,Male,Smithton,3.8,8.8,55,10,0.8,9,1,7,0.5,83,15,3.4,1.8,0.0,Social Media,5,7.5,9.3
+Michael Morris,46,Female,North Michaelland,0.2,5.4,60,5,1.5,6,3,2,2.4,102,17,1.7,1.2,0.1,Gaming,10,6.6,5.8
+Amanda Harris,19,Other,Port Josephchester,6.9,7.2,98,4,0.9,4,5,3,0.9,63,10,2.1,1.4,0.9,Browsing,4,3.3,10.0
+Willie Silva,13,Other,East Stephaniehaven,3.2,3.6,72,1,0.0,4,2,3,1.5,57,8,3.9,2.1,1.0,Gaming,1,6.2,10.0
+Jason Brown,74,Female,Kennethfurt,7.3,7.0,87,5,0.0,2,2,8,0.5,35,8,1.9,3.3,3.0,Browsing,6,6.5,10.0
+Kenneth Gray,16,Other,North Johnny,4.6,8.8,96,1,1.5,3,8,9,1.0,25,14,1.3,2.3,1.2,Social Media,2,5.0,7.1
+Philip Johnson,16,Other,West Willieton,6.4,8.5,98,1,2.6,7,10,8,0.9,55,20,2.2,0.8,1.0,Education,6,5.0,10.0
+Edward Bradley,17,Other,Port Lindseyberg,7.4,4.6,86,6,0.0,8,3,9,1.6,90,20,2.3,1.3,0.0,Social Media,2,7.0,10.0
+Phillip Stewart,67,Male,New Cory,5.1,6.4,74,6,0.0,2,5,7,1.7,90,17,3.1,0.5,1.3,Education,3,6.9,10.0
+Jeremy Carter,16,Female,Lake Marybury,1.8,6.7,73,10,1.6,1,9,5,0.7,143,8,4.6,1.8,0.7,Social Media,9,1.7,9.3
+Dakota Bradford,64,Female,East Sara,5.4,7.1,100,7,1.9,2,4,9,1.3,139,20,3.4,1.9,0.9,Other,5,8.9,10.0
+Keith Molina,19,Male,Lake Mitchell,3.8,8.0,57,8,1.5,3,9,4,0.1,129,8,2.2,4.0,0.0,Browsing,3,4.9,10.0
+Brian Farmer,13,Other,Hawkinsview,5.1,4.8,89,9,0.1,8,6,2,0.9,133,6,4.5,2.4,1.3,Browsing,1,7.9,10.0
+John Benson,14,Other,Nolanside,2.1,7.1,50,1,0.9,2,1,8,0.6,26,18,3.3,0.8,0.0,Education,8,7.0,6.8
+Craig Morales,29,Female,Patriciatown,5.8,6.4,53,10,3.4,7,5,2,0.6,100,5,2.5,0.2,0.9,Browsing,6,6.9,8.3
+Sandra Byrd,86,Female,New Amy,6.4,4.7,87,7,0.8,7,8,9,1.5,149,9,2.4,1.7,1.2,Other,1,4.8,10.0
+Jennifer Espinoza,58,Other,Masseyfort,5.2,4.0,69,7,1.8,4,6,3,1.6,30,9,1.7,0.8,1.2,Education,2,7.5,8.1
+Robert Melendez,18,Male,New Michaelbury,6.9,4.2,75,6,0.0,3,8,2,1.3,137,8,3.0,0.0,1.1,Other,3,4.8,10.0
+Tracy Miller,17,Female,West Cody,4.6,6.5,80,2,0.0,2,5,10,0.6,20,14,4.5,1.2,2.1,Other,3,4.6,10.0
+Anita Griffith,89,Other,Whitneybury,8.7,5.8,57,10,0.1,4,8,10,2.1,129,18,2.8,2.4,3.0,Gaming,7,2.6,10.0
+Mark Williams,33,Female,West Timothystad,5.3,7.8,71,1,1.8,7,5,2,1.1,37,19,3.0,1.6,1.1,Gaming,10,6.5,10.0
+Deborah Rice,12,Male,Dillonburgh,7.1,5.3,51,7,1.8,2,9,5,0.9,148,10,2.0,0.9,1.6,Other,2,4.1,10.0
+Eddie Maynard,15,Male,West Tylerside,4.1,8.5,91,9,0.8,6,2,5,0.0,49,15,2.2,1.3,1.9,Social Media,9,4.7,7.3
+Alicia Jones,16,Male,East Janet,5.7,9.7,51,1,0.9,7,2,10,1.1,82,11,4.5,0.4,0.8,Education,2,2.2,9.6
+Kerri Miller,87,Male,Markfurt,10.3,9.8,86,8,0.0,3,7,2,0.9,68,9,2.9,0.7,0.7,Browsing,5,5.8,10.0
+Daniel Klein,31,Other,East Jordan,7.4,6.8,63,1,0.0,9,8,1,1.7,97,16,5.0,3.0,0.0,Other,6,9.2,10.0
+Amanda Lindsey,16,Female,North Frank,6.0,6.4,91,4,2.0,9,4,3,1.6,38,17,1.0,1.1,0.0,Browsing,10,6.2,9.1
+Gabriel Smith,81,Male,Blackfurt,2.0,8.0,65,5,0.0,1,1,5,1.1,51,5,2.4,1.3,1.6,Other,6,6.0,3.7
+Carla Hall DDS,79,Male,Stantontown,5.1,6.6,98,7,1.0,9,7,1,0.9,92,11,2.9,1.3,1.2,Education,7,5.4,10.0
+Miranda Baker,13,Male,North Melissaborough,5.9,7.0,79,0,1.1,7,6,7,0.3,40,19,0.5,0.3,1.5,Education,4,4.6,7.8
+Ashley Kennedy,2,Male,Rachelside,7.2,6.2,65,6,1.2,1,2,2,1.9,70,19,2.8,0.5,0.7,Browsing,4,4.5,10.0
+Taylor Sanchez,7,Other,Stephaniechester,2.9,3.3,56,2,1.1,2,7,2,1.5,89,11,2.5,0.0,0.6,Browsing,5,6.2,7.7
+Thomas Horton,9,Female,East Heathershire,1.7,7.5,69,6,0.0,2,8,7,1.2,79,19,2.3,0.9,0.6,Social Media,1,3.7,6.5
+Michelle Perez,13,Female,West Alanfort,4.0,6.2,59,7,0.2,10,10,1,0.7,114,13,2.7,2.5,0.8,Social Media,5,6.9,10.0
+Katherine Gonzales,39,Other,Lake Jennifer,4.6,8.5,89,7,1.7,8,10,6,0.6,61,16,2.7,0.4,0.3,Other,4,9.3,7.9
+Brett Mcfarland,54,Male,Port Michael,0.1,3.0,76,8,2.0,6,9,7,0.6,102,10,3.1,1.4,0.8,Social Media,10,5.8,7.1
+Kathleen Tran,59,Female,West Johnathanborough,8.0,4.7,71,3,0.9,6,8,4,0.5,84,9,4.4,1.6,0.0,Browsing,7,7.1,10.0
+Brenda Randall,5,Female,Devinfurt,6.3,6.9,64,6,1.2,9,3,6,2.3,142,9,4.0,2.4,2.3,Education,4,5.3,10.0
+Christopher Jensen,59,Male,Lake Johnhaven,3.6,8.5,97,8,1.7,9,1,3,0.4,54,5,2.5,2.5,1.3,Education,10,5.4,6.4
+Mr. Paul Chen,56,Male,West Davidfort,7.0,4.3,53,0,1.6,9,6,5,1.4,133,13,1.7,2.2,0.7,Browsing,2,9.5,10.0
+Adam Mccormick,3,Other,Gonzalezview,6.0,7.1,69,3,1.3,7,9,6,1.5,53,12,3.0,1.3,0.2,Browsing,5,4.8,10.0
+Jessica Harris,85,Other,Lake Michaelport,4.3,4.0,95,6,1.3,8,6,8,0.5,24,13,3.5,2.0,0.0,Gaming,8,6.9,10.0
+Kenneth Holloway,75,Female,Reynoldsbury,4.0,7.0,75,0,0.2,4,8,10,1.4,118,17,1.0,0.1,1.6,Other,3,5.4,7.4
+Scott Ramirez,3,Female,Williamsbury,5.3,3.4,83,1,0.6,3,6,4,1.9,144,12,2.2,1.6,1.1,Browsing,7,4.9,10.0
+Ethan Hopkins,15,Other,North Kayla,3.9,4.9,64,3,1.3,9,10,8,0.9,136,20,2.2,0.9,0.6,Education,2,5.0,10.0
+Desiree Thompson,92,Female,Galvanville,5.3,7.5,97,9,2.3,10,1,10,0.6,109,5,1.8,1.1,1.4,Browsing,10,8.5,7.6
+Ruth Saunders,89,Female,Jonesview,4.2,5.0,82,2,1.0,7,1,8,0.6,72,9,3.3,1.7,1.4,Other,1,3.2,9.9
+Shannon Evans,18,Female,Spencerland,3.9,5.8,73,9,1.5,3,4,3,1.5,103,11,1.6,0.7,0.3,Browsing,5,5.0,7.6
+Julie Jones,53,Female,Lake Laurentown,8.5,6.4,54,9,1.0,4,5,6,0.5,23,18,1.0,1.6,2.1,Gaming,6,3.9,10.0
+Eric Davis,18,Female,Lake Dillon,5.6,6.3,95,2,0.6,4,1,2,1.1,52,17,0.7,0.5,0.4,Education,4,7.9,8.1
+Adam Humphrey,19,Female,West Justin,9.5,6.9,79,10,0.3,8,9,8,1.9,137,20,2.9,2.7,0.2,Social Media,5,6.6,10.0
+Christopher Oneal,25,Male,Jesseview,6.2,5.5,61,7,1.2,10,10,8,0.2,123,6,3.5,1.6,1.2,Gaming,4,4.8,10.0
+Duane Rivers,62,Female,North Alexton,5.0,6.1,53,0,1.6,1,4,8,0.6,85,5,3.5,0.8,1.1,Education,9,6.6,9.0
+Beverly Miranda,19,Male,Berryhaven,8.3,7.1,95,1,1.9,4,1,3,1.5,53,6,3.4,0.0,1.6,Browsing,6,5.2,10.0
+Austin Davis,54,Other,Michellebury,6.5,9.0,65,6,0.3,5,8,7,0.0,116,16,2.0,1.9,0.1,Gaming,9,7.1,10.0
+Samantha Moore,13,Male,Coreyhaven,0.3,4.5,54,3,3.4,6,1,5,1.1,47,18,2.5,2.4,1.3,Browsing,9,3.3,7.5
+Johnny Vargas,15,Female,North Marisaside,5.0,7.7,70,6,2.6,3,3,7,1.0,110,20,2.7,0.9,0.0,Social Media,6,3.7,10.0
+Jennifer Hunt,92,Male,New Hunter,3.3,7.4,93,10,0.8,6,1,7,0.1,97,19,1.9,0.8,0.0,Other,10,2.4,8.0
+Robert Gomez,24,Male,Lisaburgh,6.1,6.1,86,9,1.6,7,4,7,0.1,93,18,3.1,2.0,0.5,Social Media,4,5.9,10.0
+Brian Blackburn,57,Male,West Angela,5.9,9.2,100,6,0.0,4,5,8,0.6,44,14,2.8,0.4,0.9,Social Media,1,4.0,8.2
+Rebecca Williams,13,Male,Port Shawnland,3.8,7.1,99,7,1.1,3,7,10,0.8,26,20,4.1,1.8,0.1,Other,6,6.2,10.0
+Dr. Tracie Smith,9,Other,Duncanfort,2.0,6.9,87,9,0.4,1,4,6,1.1,33,17,2.1,2.8,1.3,Gaming,8,9.0,7.5
+Robert Nash,17,Male,Murrayland,7.0,5.6,58,9,0.7,3,6,4,1.3,85,18,2.8,1.6,0.7,Gaming,4,5.8,10.0
+Joshua Alvarez,62,Other,West Adammouth,6.8,10.0,79,3,0.9,7,2,9,0.3,117,18,1.4,0.7,0.9,Social Media,8,3.7,9.8
+Brendan Mcdaniel,13,Other,Georgeton,4.5,6.4,61,7,1.2,10,6,5,1.4,121,15,0.9,0.7,1.4,Education,7,6.5,8.3
+Deborah Gonzalez,93,Other,North Julieland,11.5,8.6,96,0,1.3,3,1,10,0.2,58,12,3.0,0.0,1.4,Browsing,5,4.8,10.0
+David Good,89,Male,Katrinaberg,5.0,6.8,51,6,0.0,10,7,9,0.4,150,9,1.7,0.6,0.7,Other,1,5.9,8.7
+Alejandro Jennings,19,Female,Kaylaport,3.1,5.7,53,10,0.4,3,7,5,0.5,46,16,3.2,2.1,0.5,Gaming,3,4.6,9.7
+Christina Fields,37,Female,Gabrielleborough,3.7,6.0,64,1,1.2,10,3,9,1.5,117,17,2.4,1.5,0.9,Social Media,5,7.0,10.0
+Danielle Bates,14,Other,Charleston,4.5,4.8,82,4,1.1,1,6,5,1.0,21,20,1.9,2.9,0.2,Gaming,5,7.8,10.0
+Tom Hall,12,Male,Kathyland,3.2,6.7,81,8,0.8,1,8,8,0.5,75,6,3.8,0.8,1.5,Browsing,10,4.8,7.2
+Nicholas Nichols,10,Male,North Jennifer,6.5,5.5,64,5,0.0,6,10,5,0.0,67,14,2.4,0.3,0.6,Education,5,4.7,10.0
+Martin Clark,14,Other,Howardbury,6.8,7.5,84,1,2.7,7,8,10,1.7,116,9,1.3,1.2,1.3,Education,4,7.7,9.7
+Anne Gonzales,14,Male,Lisaland,3.0,5.6,77,1,0.4,7,7,6,1.4,27,17,4.0,0.9,0.9,Education,1,5.3,9.0
+Michelle Scott,16,Other,Taylorbury,5.7,6.2,97,4,1.4,7,2,4,0.8,134,14,2.3,1.5,0.0,Social Media,5,5.2,10.0
+Gregory Sims,13,Other,Robertsonberg,3.0,6.5,75,2,0.4,9,4,6,1.3,140,10,3.1,1.3,0.6,Social Media,4,3.7,9.0
+Diana Taylor,14,Other,West Alyssa,5.6,6.0,60,10,1.7,9,4,10,1.1,92,7,2.8,1.5,0.3,Education,6,4.8,10.0
+Dr. Jacqueline Carroll DDS,14,Other,Tinaview,1.2,3.8,81,5,0.9,7,3,9,1.2,52,8,3.4,0.3,1.4,Gaming,3,6.3,5.6
+Brandon Holden,26,Other,North Jermainestad,3.5,6.5,82,2,2.4,1,2,3,0.3,53,17,1.3,2.1,0.6,Social Media,4,1.6,8.1
+Michael Hopkins,18,Female,North Austin,10.6,9.1,93,8,2.8,10,6,8,1.4,36,7,3.7,1.2,2.5,Other,8,6.3,10.0
+Kevin Fernandez,17,Female,Sheltonfurt,3.8,7.5,63,9,1.7,10,10,2,1.0,148,10,3.1,0.0,1.2,Social Media,5,7.3,8.1
+Justin Brown,47,Male,Port Nathanport,4.4,6.4,77,8,1.7,8,10,2,0.5,144,13,2.9,0.7,2.0,Social Media,8,6.9,10.0
+Christy Nelson,13,Female,South Heather,5.9,7.3,68,0,0.2,1,3,6,1.8,64,15,4.3,1.2,2.0,Education,4,10.5,10.0
+Eric White,93,Other,New Courtneyland,4.4,6.2,89,2,1.4,10,1,4,1.5,43,9,1.7,1.9,0.8,Education,8,1.1,7.6
+Donna Gregory,95,Female,Hoffmanfurt,3.6,7.7,51,3,0.3,3,1,10,0.9,81,12,2.9,1.5,1.4,Browsing,7,7.5,8.2
+Jeffrey Davis,77,Other,South Marie,3.5,6.6,74,6,2.0,10,7,1,1.1,126,10,2.2,0.9,0.0,Other,1,5.1,7.8
+Allen Williams,14,Other,Emilystad,5.7,8.6,94,1,1.5,8,8,1,0.0,141,13,2.4,0.4,0.8,Browsing,4,6.2,9.6
+Sabrina Burns,16,Female,Dianeport,4.2,7.6,57,0,0.5,8,8,4,1.6,102,5,3.2,2.4,0.7,Gaming,1,9.2,9.0
+Michael Crane,48,Female,Kerrchester,5.7,8.0,96,1,0.9,3,4,2,1.5,65,20,3.3,2.7,1.9,Gaming,3,7.8,10.0
+Joshua Bryant,17,Male,South Joshuastad,5.4,7.9,83,5,1.8,4,2,2,0.6,91,14,1.5,2.7,0.7,Education,10,5.0,10.0
+Kimberly Villanueva,96,Other,East Lance,2.9,7.8,89,10,0.4,2,9,10,1.5,65,7,3.3,1.6,1.3,Other,9,9.1,6.6
+Kelly Palmer,14,Female,Seanshire,6.7,8.2,94,10,1.0,10,6,1,1.3,76,9,0.8,1.0,0.8,Other,10,5.6,7.7
+Dawn Henry,15,Male,Johnhaven,5.2,6.4,61,10,2.4,5,6,8,0.8,136,7,2.6,3.5,0.7,Education,1,5.7,10.0
+Diana Hess,10,Male,Mccannshire,4.2,7.6,58,1,1.2,4,2,7,1.1,59,15,2.7,1.1,0.8,Education,9,4.3,8.4
+Susan Hernandez,18,Female,East Juliaborough,8.6,8.1,72,7,0.6,5,2,3,1.5,101,19,2.0,2.1,2.1,Social Media,5,2.9,10.0
+Jason Perez,14,Male,Amandaland,2.3,5.5,74,5,0.0,7,8,8,0.8,78,19,1.2,1.6,2.3,Browsing,4,7.3,7.7
+Jennifer Cantrell,13,Female,Wallaceville,4.2,6.0,87,3,1.2,5,7,3,0.0,22,7,2.8,1.1,1.5,Other,7,10.6,6.9
+Joseph Lopez,19,Other,North Georgeberg,4.7,4.9,97,2,2.3,8,6,8,1.3,130,13,4.0,2.9,0.3,Gaming,9,5.3,10.0
+Maria Anderson,86,Other,Hernandezside,6.2,6.3,97,3,0.9,1,2,7,1.4,63,6,3.5,0.7,0.6,Education,1,6.2,9.7
+Allison Lopez,19,Male,Port Elizabethshire,4.4,3.6,92,7,1.5,9,9,1,1.1,41,13,2.7,3.0,0.7,Social Media,4,10.4,10.0
+Thomas Bryant,18,Female,Lake Toniview,4.7,4.7,58,2,0.0,3,10,8,0.7,36,13,3.4,2.2,2.3,Other,4,4.3,10.0
+Robert Russo,76,Other,Markville,5.6,7.8,53,0,1.2,8,5,1,0.5,65,9,3.5,1.4,0.3,Gaming,8,1.6,9.7
+Donna Williams,16,Male,New Dennis,3.8,8.8,91,8,0.0,10,3,10,0.7,85,10,2.2,0.0,1.6,Social Media,4,4.6,5.3
+Nicholas Nichols,18,Male,North Jennifer,6.5,5.5,64,5,0.0,6,10,5,0.0,67,14,2.4,0.3,0.6,Education,5,4.7,10.0
+Robin Phillips,34,Female,Austinport,3.7,7.6,51,0,2.2,9,4,6,0.7,143,7,4.1,1.6,1.3,Gaming,4,3.1,9.9
+Kerri Miller,14,Male,Markfurt,10.3,9.8,86,8,0.0,3,7,2,0.9,68,9,2.9,0.7,0.7,Browsing,5,5.8,10.0
+Jeffrey Mendoza,88,Male,Angelaside,3.5,5.1,77,6,1.7,1,1,2,1.2,91,9,2.0,0.9,1.1,Other,2,7.7,7.5
+Deborah Gonzalez,16,Other,North Julieland,11.5,8.6,96,0,1.3,3,1,10,0.2,58,12,3.0,0.0,1.4,Browsing,5,4.8,10.0
+Samantha Heath,19,Male,South Alison,2.9,7.6,74,0,1.3,10,2,10,1.2,48,6,2.8,2.1,0.4,Education,8,3.5,6.2
+Kimberly Clements,26,Other,Howeside,0.0,7.6,71,6,0.8,6,8,6,1.7,98,5,2.2,0.0,1.3,Social Media,3,11.1,1.4
+Anna Garrison,97,Other,Elizabethhaven,7.5,6.5,67,0,1.2,10,6,9,0.5,51,12,1.7,0.8,0.9,Other,5,4.8,10.0
+Peggy Bond,16,Other,East Laurieview,4.5,7.8,93,5,1.0,7,7,2,1.3,83,17,2.6,1.2,2.4,Education,8,6.0,9.5
+Ryan Richards,14,Male,Erikastad,6.3,6.5,81,8,1.1,4,4,8,0.9,140,6,2.8,1.8,0.6,Education,5,9.5,10.0
+Cassandra Ortiz,70,Male,East Michael,4.7,6.4,88,0,1.0,6,8,6,1.3,99,13,2.8,1.3,1.6,Other,7,3.6,10.0
+Megan Burke,59,Male,Ryanview,4.0,6.7,89,9,0.6,5,8,7,1.6,26,20,2.9,1.1,1.4,Gaming,5,6.0,9.2
+Jasmine Lin,69,Other,Ericamouth,0.5,6.2,57,7,1.0,6,6,1,0.9,73,7,4.0,2.3,1.2,Education,8,5.7,6.6
+Bradley Gomez,19,Other,Cookbury,8.4,6.9,75,0,1.8,1,6,4,1.3,48,10,1.3,1.7,0.3,Browsing,5,3.8,10.0
+Stephanie Diaz,39,Other,Millerhaven,6.0,6.1,71,8,1.9,9,10,6,0.6,99,17,4.7,0.0,0.7,Education,9,3.5,10.0
+Jennifer Thomas,38,Male,Charlesfort,5.5,10.0,61,0,0.5,8,9,7,0.7,81,10,2.7,1.2,0.4,Social Media,5,6.7,8.0
+Steven Brown,72,Other,New Peter,9.0,8.1,92,1,1.1,1,5,3,0.9,21,18,2.9,0.9,0.9,Gaming,7,7.3,10.0
+Jennifer Hernandez,14,Other,Simmonsfurt,6.2,8.1,55,4,2.6,7,8,10,1.7,103,14,1.4,3.6,1.6,Education,7,7.3,10.0
+Kelsey Duke,60,Female,Jasmineshire,6.3,3.9,60,6,0.9,1,5,10,0.6,30,16,2.3,0.2,1.0,Social Media,10,7.7,10.0
+Edward Palmer,14,Other,Port Stephen,5.1,3.4,96,3,0.9,2,3,3,1.3,104,13,2.9,0.3,1.3,Browsing,10,3.3,10.0
+Dennis Mcneil,19,Female,Harrisport,3.6,7.8,59,9,0.3,1,7,1,1.7,85,16,4.0,1.2,0.7,Other,5,8.1,9.8
+Shannon Allen,14,Male,Joshuaburgh,6.6,5.7,75,3,0.3,6,1,8,1.1,68,16,1.8,1.3,0.5,Browsing,2,6.9,10.0
+Angela Glenn,22,Female,Langfurt,8.2,5.6,55,6,0.0,5,5,6,0.9,116,14,1.4,2.2,1.6,Social Media,10,8.8,10.0
+Angela Parrish,72,Female,East Kyle,4.8,5.4,82,2,1.3,5,8,2,0.9,39,14,1.4,1.6,0.5,Gaming,7,7.9,8.7
+Logan Ortega,68,Male,Robertsfort,4.7,7.6,58,9,0.4,10,6,9,0.2,98,16,3.5,1.1,0.2,Education,1,9.6,10.0
+Debra Bennett,76,Other,South Anthony,2.8,7.6,82,1,3.0,4,8,4,0.9,59,18,2.8,1.6,0.4,Browsing,6,6.3,8.2
+Deborah Stewart,22,Male,Popefort,2.7,8.6,76,4,0.1,5,7,2,0.8,76,11,0.4,1.6,0.7,Education,7,5.8,4.1
+Sean Dillon,44,Female,Santiagofort,4.3,6.6,68,3,1.4,5,7,7,0.8,150,6,2.4,1.4,0.0,Gaming,3,9.8,9.0
+Curtis Wang,68,Female,Jessestad,8.3,9.5,66,10,0.0,2,10,6,0.3,131,11,3.8,2.1,1.5,Browsing,4,1.4,10.0
+Kristi Reyes MD,63,Other,Brittanychester,4.3,6.5,98,0,0.0,10,8,5,1.0,89,20,3.2,1.9,1.2,Gaming,1,3.6,10.0
+Christopher Padilla,19,Male,Leeside,8.6,6.6,78,10,0.9,2,8,6,1.1,108,16,2.1,2.2,0.7,Browsing,6,4.6,10.0
+Jared Green,15,Male,North Amy,0.0,6.9,88,4,0.1,8,6,7,0.8,107,12,3.9,2.8,0.7,Social Media,4,7.6,7.8
+Carol Weaver,13,Male,Gibsonchester,8.0,5.7,65,6,1.7,9,2,6,0.5,89,6,0.8,3.2,0.8,Other,6,3.3,10.0
+Christina Wilson,13,Male,Laurietown,7.6,7.8,93,4,0.0,7,2,7,1.2,67,19,3.2,2.6,1.2,Other,2,6.8,10.0
+Emma Evans,18,Female,Alexanderview,6.2,8.2,86,4,0.5,1,5,5,1.1,141,5,4.6,2.4,0.0,Education,1,6.6,10.0
+Christina Barnes,70,Male,Johnfort,5.2,7.1,61,1,0.4,2,5,7,0.7,32,10,4.2,2.1,0.2,Browsing,4,4.4,10.0
+Jamie Munoz,89,Male,East Courtneyshire,5.6,9.0,63,5,1.2,7,9,6,1.2,68,10,2.7,2.9,2.2,Social Media,1,5.7,10.0
+Kara Wood,13,Other,South Catherine,5.7,4.5,90,6,1.3,8,2,4,1.3,61,12,2.2,0.7,0.9,Browsing,6,4.2,10.0
+Jeffrey Roberts,58,Female,Katherinebury,7.0,7.0,98,3,1.3,2,3,10,1.4,29,17,3.8,2.0,0.9,Social Media,6,8.1,10.0
+Philip Patel,13,Female,North Christopher,0.0,4.5,63,5,0.4,5,10,9,0.8,141,18,3.3,0.0,1.0,Social Media,1,6.1,7.5
+Dylan Spencer,83,Female,West Jared,2.2,6.0,83,2,1.4,8,1,6,0.5,92,16,1.1,2.0,1.0,Gaming,5,4.4,7.3
+Kristina Morgan,10,Female,Annstad,4.3,7.3,95,9,2.1,4,3,3,0.7,130,16,3.8,0.6,2.5,Browsing,7,6.2,10.0
+Christopher Watts,13,Male,South Josephstad,5.6,5.8,85,4,0.6,1,2,8,1.4,44,7,2.1,0.0,1.5,Gaming,7,6.6,7.1
+Erica Johnson,2,Female,Lake Benjamin,7.3,10.0,96,6,2.2,3,6,2,2.4,99,17,2.1,0.1,1.6,Other,7,5.5,9.9
+Ryan Williams,90,Male,Lake Jasonchester,4.4,5.3,66,1,0.0,4,4,10,0.7,111,10,4.1,1.7,0.0,Other,8,4.7,10.0
+Justin Jones,80,Female,Aaronfurt,2.2,5.3,93,1,0.2,9,3,4,0.7,122,8,0.0,1.4,1.3,Gaming,2,8.1,5.0
+Taylor Pacheco,32,Male,Kimberlyfort,3.6,7.2,66,8,1.4,5,8,7,1.2,36,9,2.0,1.5,1.0,Gaming,5,4.7,6.0
+Gabrielle Wood,30,Female,New Regina,6.1,6.5,60,5,1.7,3,4,3,1.4,91,18,1.8,2.1,1.8,Browsing,4,5.9,10.0
+Bradley Brooks,73,Other,Port David,7.0,5.0,50,9,2.1,5,10,1,1.3,51,19,2.5,1.8,1.8,Other,10,7.9,10.0
+Ashley Lee,19,Other,Kingberg,3.8,7.5,63,7,0.8,6,5,5,1.5,83,20,2.9,0.9,0.2,Social Media,6,4.7,9.5
+Lisa Bowman,13,Female,West Emily,7.1,7.6,63,1,1.9,8,4,5,1.5,115,19,2.8,3.1,1.6,Education,10,0.3,10.0
+Andrew Martin,62,Male,Phillipsfort,4.4,6.1,76,2,0.8,3,2,3,1.4,58,7,3.6,1.0,0.7,Social Media,8,6.0,8.5
+Michael Strickland,56,Male,Jonesborough,5.9,7.4,84,8,0.6,10,2,1,1.5,49,12,2.0,1.7,0.2,Education,10,4.1,9.3
+Kelly Glover,19,Other,North Mikaylaton,5.3,7.1,82,7,0.0,2,9,1,1.0,89,14,1.8,2.1,1.6,Other,8,3.4,10.0
+Scott Thompson,47,Female,Markport,5.9,5.8,71,2,2.0,6,7,1,1.5,76,18,1.4,1.6,2.0,Other,4,7.7,10.0
+James Woodward,86,Female,North Micheleton,4.8,7.2,68,6,1.3,4,9,2,1.4,53,16,3.6,0.8,1.0,Education,9,7.2,9.9
+Lisa Rios,16,Female,New Ashley,5.3,5.9,96,5,0.1,10,2,10,1.4,143,12,3.1,1.1,0.8,Education,1,6.8,10.0
+Robert Bryant,15,Male,South Alexiston,5.1,5.4,63,0,0.9,1,2,3,1.7,87,12,1.5,1.5,1.4,Social Media,6,6.1,9.5
+Melanie Hughes,66,Other,South Jillmouth,5.9,4.9,57,5,0.2,6,1,2,1.3,21,19,2.0,2.8,0.3,Gaming,9,7.9,10.0
+Sharon Kelly,94,Other,North Michael,6.0,3.0,88,7,0.3,9,10,2,0.7,27,8,3.0,1.2,1.1,Browsing,8,4.7,10.0
+Colleen White,41,Female,South Christy,6.6,9.3,88,3,0.0,6,9,2,1.2,102,10,1.6,2.9,1.0,Other,4,6.8,10.0
+Aaron Leon,19,Female,Bethton,6.3,7.9,76,3,2.0,9,2,9,0.7,140,20,2.8,2.6,0.0,Gaming,9,8.4,10.0
+Alexandra Koch,16,Other,North Thomas,4.9,5.8,94,4,0.2,2,6,7,1.6,58,14,1.9,1.2,0.1,Other,8,7.3,9.1
+Russell Reynolds,17,Female,Fernandomouth,5.3,7.3,96,10,0.8,3,2,1,1.2,103,7,1.6,1.4,0.0,Education,4,7.9,8.1
+Michelle Reed,79,Female,Thomasside,2.7,5.6,58,9,1.4,4,5,9,1.0,144,6,2.8,1.9,0.8,Education,10,4.9,8.7
+Christopher Moses,16,Female,East Richardbury,2.0,5.1,68,6,0.4,3,5,2,1.4,30,16,1.2,1.0,2.7,Browsing,9,6.1,5.4
+Frank Lopez,19,Female,Carlamouth,5.2,6.0,98,5,0.0,8,3,1,1.0,39,7,3.3,0.0,0.0,Other,3,7.7,7.7
+Peter Bautista,18,Male,Whiteside,4.8,5.3,68,7,0.0,7,9,2,1.5,97,7,2.0,1.7,0.0,Social Media,3,3.8,9.2
+Peggy Butler,17,Male,New Natalieside,6.2,6.2,64,8,2.5,10,3,3,1.9,41,13,3.4,1.9,1.6,Social Media,8,8.5,10.0
+Todd Mcdaniel,16,Other,Michaelborough,4.4,7.5,80,3,0.8,1,6,8,0.7,20,10,2.6,2.4,0.7,Social Media,5,10.0,8.0
+Ms. Megan Doyle MD,74,Female,East Peter,2.6,7.1,78,7,1.4,7,10,8,1.5,129,20,3.3,3.2,0.2,Other,3,8.1,10.0
+Miranda Lee,100,Male,North Henryfort,11.0,8.1,75,8,0.3,8,7,8,0.3,139,19,3.2,4.0,1.2,Social Media,5,4.1,10.0
+Terri Ruiz,19,Female,Bonillaborough,5.0,6.5,55,7,1.2,8,9,7,1.1,32,9,1.8,3.3,0.0,Gaming,3,6.4,9.3
+Tracy Werner,16,Male,East Michaelmouth,5.0,7.9,100,0,0.3,4,9,8,0.9,26,15,1.6,0.0,0.8,Social Media,4,8.4,6.2
+Alexandra Gonzales,85,Other,North Danielville,2.0,7.1,68,2,1.9,8,1,1,0.6,145,11,2.6,0.8,0.2,Social Media,7,5.7,7.0
+Eric Hunter,18,Other,New Julie,5.0,5.5,71,6,0.4,7,3,10,1.0,92,14,1.5,0.6,1.5,Browsing,7,9.0,9.0
+Jorge Parker,15,Other,Garcialand,3.0,7.6,83,7,0.6,9,5,9,1.1,46,7,0.8,2.4,1.3,Gaming,9,5.2,4.7
+Kristen Sellers,36,Other,Lake Jasonfort,4.6,4.5,85,5,0.4,2,3,7,1.3,26,16,4.2,0.4,0.4,Education,1,3.8,10.0
+Jordan Lowe,18,Other,Port Donaldview,7.2,9.1,71,0,0.0,1,7,8,1.5,47,16,2.3,1.6,1.5,Education,5,6.6,10.0
+Cheryl Smith,14,Other,Jeffreyshire,5.5,6.9,89,10,0.1,9,3,10,1.7,126,10,3.9,0.2,0.5,Gaming,7,5.8,10.0
+Matthew Miles,14,Male,West Andrewchester,7.5,7.8,71,9,0.2,9,7,1,1.3,22,8,1.0,0.1,1.5,Browsing,8,9.0,6.7
+Sheila Woodward,80,Male,Montoyaville,8.4,6.0,88,6,2.5,3,2,2,0.8,77,8,1.0,2.5,2.4,Social Media,4,4.4,10.0
+Sarah Morris,14,Male,Port Leslieborough,7.4,7.7,94,6,0.7,9,2,10,0.2,40,15,1.5,0.5,0.7,Gaming,6,2.6,9.4
+Andrew Hammond,13,Female,South Timothymouth,4.0,10.0,56,2,1.9,5,5,9,0.2,83,6,2.3,0.7,1.3,Other,5,5.5,4.9
+Jessica Hall,16,Other,Greenshire,4.9,4.5,95,2,1.4,8,9,2,0.7,21,17,3.0,1.2,0.0,Gaming,8,3.5,10.0
+Kimberly Rubio,15,Other,West Kimberlyview,7.0,7.5,77,8,1.8,2,6,5,1.4,129,11,2.9,1.4,0.5,Education,7,7.3,10.0
+Nicholas Bennett,43,Male,West Dillonville,5.2,8.6,67,9,0.9,8,4,3,1.8,76,13,3.1,1.5,0.4,Browsing,10,9.4,9.6
+John Scott,13,Other,Rebeccaburgh,4.1,6.5,92,9,1.2,2,5,8,1.8,144,8,3.0,2.9,1.4,Other,1,4.2,10.0
+Heather Cunningham,19,Female,Priceville,6.4,5.2,97,7,1.9,5,2,2,1.2,55,13,1.6,0.8,1.1,Browsing,5,6.7,9.9
+John Pineda,14,Female,East Lindatown,3.5,5.1,82,0,1.6,5,2,5,1.4,64,11,1.1,2.2,0.5,Browsing,5,8.1,7.7
+Chad Brown,19,Other,Lake Carolynfort,8.6,6.6,63,7,1.7,3,6,9,1.0,91,20,3.3,0.0,0.8,Education,3,6.3,10.0
+Christine Ward,15,Other,West Danielle,4.7,4.7,51,7,0.0,4,7,9,1.2,140,10,2.4,0.0,0.5,Browsing,1,3.4,9.6
+Alicia Hill,90,Other,Lake Davidfort,4.7,3.0,83,10,0.9,8,2,9,1.0,102,5,2.1,1.2,1.4,Social Media,10,6.8,9.5
+Alyssa Tucker,18,Other,Lisafort,6.7,6.7,83,7,0.9,2,8,1,1.1,84,20,3.5,0.6,0.0,Social Media,3,6.8,10.0
+Michael Walters,41,Other,Mitchellhaven,3.9,4.4,65,10,1.1,3,6,2,0.5,51,16,3.7,1.0,1.5,Other,6,5.9,10.0
+Sarah Ramos,43,Other,Lake Rodney,4.5,6.4,51,9,1.7,1,8,5,0.8,46,11,0.9,0.8,0.5,Gaming,10,10.7,6.1
+William Saunders,8,Male,South Kellyberg,4.2,6.9,87,9,0.2,9,6,6,1.0,117,13,1.3,2.3,1.1,Browsing,10,2.3,9.3
+Benjamin Baird,16,Male,Taylorview,0.8,6.8,65,5,1.4,5,7,1,0.7,138,14,4.2,0.9,0.3,Other,6,6.5,8.1
+Kurt Gallagher,14,Male,Kathleenbury,6.4,7.1,94,6,1.3,8,5,10,0.9,113,16,2.0,0.6,1.8,Other,3,3.8,10.0
+Kurt Singh,18,Male,Johnsontown,6.2,4.7,96,8,0.8,9,4,5,2.0,64,6,2.4,0.1,1.0,Social Media,1,5.0,8.8
+Gavin Kerr,91,Other,Hopkinsmouth,5.3,6.9,84,3,1.5,5,7,7,0.2,56,6,1.0,1.6,0.8,Browsing,10,2.8,6.8
+Benjamin Taylor,19,Female,East Michaelside,4.3,5.4,56,10,1.6,9,2,10,0.9,144,8,3.3,2.0,0.2,Education,4,7.7,10.0
+Stacey Brown,37,Female,Mejiastad,8.9,3.9,55,6,1.3,3,9,9,1.2,21,12,2.3,2.0,0.0,Gaming,10,2.8,10.0
+Tammy Stewart,16,Other,West Cynthia,3.2,5.2,86,4,2.1,8,3,5,1.3,50,13,2.3,0.6,2.4,Education,3,4.4,7.1
+Marcus Meyer,56,Other,North Laura,9.1,4.7,59,3,1.7,1,10,6,0.9,135,19,2.2,2.8,0.6,Education,2,6.7,10.0
+David Martinez,19,Female,Michaelburgh,7.7,4.3,53,5,0.6,10,10,5,0.4,85,9,2.9,2.1,1.4,Social Media,4,5.1,10.0
+Angela Glenn,16,Female,Langfurt,8.2,5.6,55,6,0.0,5,5,6,0.9,116,14,1.4,2.2,1.6,Social Media,10,8.8,10.0
+Bobby Sellers,97,Male,East Christian,2.5,7.0,96,2,1.2,4,10,8,0.5,134,10,2.6,1.6,1.0,Social Media,2,5.8,7.9
+Hector Wright,17,Male,Juliaborough,8.4,6.1,54,0,1.2,3,2,3,0.8,94,19,1.8,0.2,1.4,Education,8,2.2,10.0
+Mary Cox,16,Male,Shannonview,7.6,6.1,71,7,1.0,2,10,10,0.4,49,13,3.0,2.2,0.1,Education,3,7.7,10.0
+Lindsey Sloan,26,Female,Lake Adamfort,3.3,5.7,93,5,1.7,9,6,7,0.1,72,17,3.6,1.2,0.3,Other,10,6.6,10.0
+Mary Ruiz,15,Male,North Dwaynemouth,5.6,7.7,75,9,0.0,3,9,5,0.2,72,14,2.0,1.9,0.7,Browsing,3,3.1,9.9
+Marcus Bullock,13,Female,Port Allisonfort,3.0,4.2,67,0,0.8,7,8,2,0.2,42,19,1.1,2.6,1.4,Gaming,6,6.8,9.2
+Mary Barrett,16,Female,Brockchester,6.3,5.9,88,1,0.0,9,10,9,0.5,141,11,3.5,1.1,0.0,Browsing,2,6.7,10.0
+Kimberly Vazquez,16,Female,Carlastad,7.0,7.4,93,7,2.0,7,4,8,1.3,94,19,3.1,1.6,1.3,Social Media,2,3.5,10.0
+Leonard Lewis,59,Female,Coffeyville,6.9,5.1,63,10,2.1,4,1,1,1.4,59,12,2.8,0.3,1.6,Browsing,4,8.3,10.0
+Ernest Morris,4,Female,Salazarville,4.1,7.4,57,8,1.2,5,9,9,1.4,42,5,2.7,3.2,1.0,Browsing,7,6.2,8.1
+Sara Johnson,99,Female,Michaelfort,2.6,6.3,98,2,0.0,7,10,7,0.8,65,14,2.4,2.5,0.0,Gaming,6,6.8,8.4
+Richard Mccarthy,14,Male,Nelsonland,4.4,6.3,66,6,0.5,2,3,8,0.6,64,8,2.2,1.5,1.2,Other,10,5.9,7.8
+Ian Mooney,57,Male,Port Kyle,5.9,6.5,75,2,0.1,6,3,3,1.2,63,7,2.8,1.4,0.4,Other,6,8.0,9.5
+Richard Smith,67,Female,Mitchellborough,2.0,6.3,77,4,1.2,4,3,10,0.7,123,8,1.6,1.7,0.9,Gaming,8,7.6,6.2
+Brenda Holland,14,Other,Bowenshire,4.9,3.4,68,7,1.1,1,10,7,0.9,86,20,1.0,0.0,0.7,Browsing,8,5.8,9.9
+Kristen Holmes,19,Other,Hickschester,4.9,4.4,86,5,1.8,7,6,7,0.9,90,15,2.5,1.2,0.5,Other,2,4.2,10.0
+Alexa Mcdonald,16,Female,Harrisbury,5.3,3.0,79,4,2.1,1,3,7,0.9,74,14,3.8,2.1,1.1,Other,3,3.4,10.0
+Lori Johnson,15,Other,Floresmouth,6.3,7.5,83,5,1.3,8,10,4,1.6,40,14,4.4,1.3,1.2,Education,2,5.7,10.0
+Pamela Johnson,11,Male,Derrickville,11.0,7.7,59,2,0.4,7,7,2,2.1,81,10,1.6,1.6,1.4,Browsing,8,6.2,10.0
+William Norris,18,Female,West Josephmouth,3.0,4.8,68,7,2.3,3,8,5,0.2,51,8,2.1,1.8,0.3,Social Media,2,5.9,7.1
+Mike Morgan,15,Other,Jessicamouth,5.8,4.8,62,9,0.0,5,1,9,0.9,28,13,4.4,1.8,1.5,Other,1,11.1,10.0
+Jodi Davis,2,Female,South Kariside,6.4,6.3,96,1,1.9,1,10,4,0.9,82,6,0.7,1.4,1.8,Other,7,4.9,8.2
+Juan Carpenter,95,Male,Flowersshire,6.7,5.9,79,7,0.0,2,9,7,0.2,130,17,2.2,2.1,0.2,Browsing,5,3.1,10.0
+Shelley Olson,16,Female,Port Steven,4.4,9.5,84,5,0.9,1,2,10,0.9,71,13,3.2,1.9,0.0,Education,4,7.9,8.8
+Lisa Gonzalez,67,Male,Deborahmouth,11.2,8.1,55,1,1.5,4,6,3,0.9,34,17,3.6,2.4,0.9,Browsing,5,8.2,10.0
+Joseph Thomas,17,Male,Parkerland,0.0,7.8,73,3,0.6,7,3,1,1.5,27,11,2.6,1.8,0.7,Social Media,9,6.9,3.2
+Teresa Reid,31,Female,West William,5.7,6.4,57,7,0.0,7,9,2,1.3,146,8,3.2,0.7,1.6,Other,6,7.6,10.0
+Michael Bell,10,Female,Travischester,4.4,4.3,93,0,1.9,1,4,9,1.1,28,18,3.0,1.3,0.8,Gaming,8,7.6,10.0
+Tamara Huynh,14,Male,North Edwardberg,3.6,8.7,51,4,1.6,10,10,4,1.1,119,7,1.7,0.0,1.9,Education,3,2.5,4.7
+Kayla Petersen,14,Male,Hardinghaven,3.1,6.0,89,7,1.7,3,7,6,0.9,92,12,0.6,3.1,2.1,Other,4,5.8,8.0
+Eric Yates,67,Male,Dustinmouth,7.8,6.7,81,8,1.6,2,2,7,0.7,36,10,2.7,0.6,0.8,Education,8,6.1,10.0
+Nicholas Powell,86,Male,Lake Ashleyville,4.8,6.5,51,1,0.7,9,2,3,1.4,146,16,2.0,3.0,1.5,Other,7,6.6,10.0
+Paul Jenkins,19,Female,North Michael,5.8,6.6,63,9,1.0,2,2,10,0.2,48,10,0.6,1.0,0.0,Browsing,4,4.7,7.1
+Brandy Scott,79,Other,North Randy,5.2,5.7,86,9,0.0,4,2,1,1.0,120,14,1.6,1.2,0.2,Gaming,10,7.4,10.0
+Luis Crawford,16,Other,South Brendashire,5.4,9.0,50,1,0.6,6,3,9,0.1,20,9,1.2,2.5,1.0,Browsing,9,2.0,6.8
+Christopher Yang,70,Other,Port Ashleyland,7.6,7.3,84,9,0.1,4,5,8,1.2,134,8,1.9,0.9,0.2,Education,9,6.9,10.0
+Kathryn Phillips,41,Female,Hansonview,4.4,6.8,76,8,2.4,9,1,10,0.4,74,13,3.0,2.3,0.3,Browsing,5,7.4,10.0
+Jared Walker,13,Other,New Kimberlyberg,5.2,7.4,93,4,2.3,2,7,5,1.9,47,15,1.4,1.5,0.8,Gaming,5,6.4,8.3
+Michael Duke,73,Female,Gordonton,2.5,6.6,53,8,1.4,4,10,8,0.6,71,9,2.6,0.6,0.9,Education,1,6.3,5.6
+Terry Kelly,27,Female,New Debbiehaven,7.3,7.2,80,10,0.0,7,3,5,1.3,146,17,3.0,2.3,0.4,Browsing,10,5.3,10.0
+Vanessa Knapp,18,Male,Colemanville,6.1,7.4,73,6,0.1,2,7,7,1.5,59,5,2.6,2.0,1.1,Social Media,10,5.3,9.2
+Kenneth Rivas,2,Female,New Davidborough,6.3,6.3,61,8,1.6,8,1,5,1.6,76,17,1.7,2.1,0.3,Education,2,5.8,10.0
+Margaret Thompson,14,Female,West Dominichaven,6.3,7.6,58,2,0.5,1,6,6,1.3,34,5,1.4,1.8,1.9,Social Media,7,5.2,7.4
+Bryan Barnes,18,Female,New Dawnshire,4.8,7.4,93,1,0.9,4,9,2,1.5,125,6,1.9,2.5,1.4,Education,10,6.2,9.2
+James Sanchez,19,Other,Adamsside,7.1,7.1,67,2,0.4,1,1,4,2.6,119,16,2.8,2.4,0.0,Gaming,4,5.3,10.0
+John Torres,100,Other,North Brian,2.8,5.1,95,9,0.0,7,10,7,0.1,119,9,2.4,1.2,1.4,Education,3,3.6,8.0
+Joseph Hill,32,Female,Suzanneburgh,6.3,6.2,52,9,2.6,3,3,6,1.5,43,14,2.4,1.4,1.5,Gaming,5,5.4,10.0
+Donald Sutton,16,Male,Meghanmouth,7.3,10.0,94,4,0.5,1,10,4,1.7,122,19,2.1,2.2,0.0,Browsing,2,7.1,10.0
+Dustin Wood,81,Male,Andrewside,6.2,8.3,59,2,1.0,3,1,9,0.8,123,16,2.7,2.1,0.8,Gaming,9,7.5,10.0
+Denise Peters,55,Other,Jonathonfort,4.6,5.7,98,4,0.6,8,5,1,1.1,46,18,2.2,2.5,1.7,Browsing,3,7.4,10.0
+Toni Gamble,14,Other,Michaelview,5.1,5.6,68,0,2.7,5,4,5,0.7,67,18,4.5,1.0,1.9,Other,2,4.7,10.0
+Denise Williams,27,Other,Lake Dannybury,5.9,6.4,79,10,1.6,4,5,5,0.2,117,15,2.8,2.5,0.6,Browsing,2,6.7,10.0
+Charles Davis,17,Other,Andrewton,6.5,4.4,81,10,2.4,4,8,5,1.6,20,11,3.9,0.0,0.8,Social Media,10,7.3,10.0
+John Cooper,59,Other,Paulstad,3.0,6.1,80,5,1.4,1,4,2,1.2,95,16,3.0,1.9,0.2,Other,7,7.5,10.0
+Kenneth Johnson,18,Other,Burnetthaven,3.1,7.2,51,7,0.8,1,9,3,1.4,110,13,3.0,1.1,1.1,Other,7,2.4,8.4
+Michael Garcia,26,Male,Greenstad,5.7,6.2,99,3,0.5,6,10,1,1.2,36,6,3.0,1.0,0.7,Gaming,2,6.4,8.5
+Sherri Clark,13,Male,Orozcoburgh,3.8,6.8,62,3,0.0,1,9,8,1.0,103,16,0.9,2.3,0.8,Gaming,6,5.5,8.9
+Scott Preston,15,Female,Jennifermouth,8.7,8.8,59,7,0.7,10,10,3,0.9,102,9,4.0,1.7,0.0,Gaming,2,8.5,10.0
+Frank Davis,19,Female,West Kelly,7.3,4.9,73,6,0.8,10,9,8,1.2,33,15,2.5,0.6,0.6,Browsing,3,7.0,10.0
+Whitney Montes,16,Male,West Taylor,4.7,4.9,90,1,1.0,3,3,5,1.8,101,12,2.1,1.6,1.2,Gaming,6,6.4,10.0
+James Anderson,51,Other,Lake Kenneth,4.2,6.3,63,3,0.8,8,7,3,1.2,70,6,2.4,2.5,1.6,Education,4,7.2,8.5
+Donna Wood,98,Other,Stevenshire,7.8,8.0,61,1,0.5,1,3,2,1.1,89,18,2.9,0.5,0.8,Education,1,8.8,10.0
+David Vazquez PhD,18,Female,Phillipsburgh,1.4,4.5,66,7,0.4,8,10,1,2.1,113,17,2.7,2.5,1.0,Social Media,9,7.7,10.0
+Alexandra Alvarez,96,Male,New Bonnie,4.0,5.1,87,10,2.1,5,4,6,0.8,45,14,1.5,1.8,0.3,Social Media,4,7.0,8.4
+Jennifer Wood,61,Female,Lake Jessica,4.3,6.8,67,8,1.8,3,7,5,1.3,129,12,1.8,1.1,1.4,Education,4,4.7,8.8
+Elizabeth Adams,13,Other,Berrymouth,5.2,8.5,82,5,1.1,3,1,8,0.0,58,15,2.0,3.1,1.4,Education,6,8.6,10.0
+Joseph Adams,13,Female,Deniseville,3.7,4.3,67,9,1.0,4,9,1,1.0,22,17,2.8,1.2,0.8,Browsing,5,10.4,9.4
+Spencer Ingram,62,Male,New Victoriaville,4.4,5.4,59,10,0.3,10,4,10,0.7,40,6,0.8,1.4,0.8,Gaming,9,2.6,5.9
+Nathaniel Brown,14,Other,West Willie,2.0,7.3,58,8,1.8,3,9,1,2.0,92,6,1.4,1.0,0.5,Gaming,10,6.9,3.8
+Aaron Webb,17,Female,New Michelle,4.2,5.3,91,8,0.0,7,1,2,1.0,47,13,2.2,2.2,0.6,Other,8,6.2,9.5
+Christopher Juarez,16,Female,Peterfort,3.3,7.2,74,4,1.3,2,7,4,1.0,111,6,2.7,1.8,1.6,Other,6,4.3,7.6
+Charles Williams,69,Other,Lisaport,4.2,5.6,88,10,0.5,9,6,2,1.1,58,19,3.3,0.4,0.2,Gaming,5,7.1,10.0
+Daniel Flores,84,Other,Lawrencechester,3.2,4.7,90,5,0.0,9,3,9,1.2,34,15,2.9,1.7,1.2,Gaming,7,3.7,9.1
+Alicia Wang,15,Other,Emilyfurt,5.0,5.5,53,9,1.6,3,5,10,0.0,37,8,2.8,1.2,0.5,Gaming,10,9.2,8.6
+Sandra Barton,54,Female,Port Lisamouth,5.5,5.5,62,8,0.8,9,4,7,0.7,67,18,3.8,2.9,0.0,Social Media,7,6.7,10.0
+Kimberly Clements,16,Other,Howeside,0.0,7.6,71,6,0.8,6,8,6,1.7,98,5,2.2,0.0,1.3,Social Media,3,11.1,1.4
+Connor Burke,14,Other,East Taylorfort,7.1,5.0,82,0,0.8,10,9,10,1.3,28,15,2.2,0.7,0.6,Other,3,3.2,10.0
+Tracy Parker,16,Other,Nelsonborough,3.0,4.2,96,2,0.9,10,3,8,0.7,96,7,2.3,2.0,0.5,Gaming,9,2.9,8.5
+Andrew Brown,52,Female,Nixonville,3.8,5.5,96,3,0.4,10,1,9,1.3,102,15,3.1,1.5,1.2,Social Media,5,6.8,10.0
+Douglas Powers,14,Other,Douglasfurt,7.1,7.9,84,10,0.5,5,6,6,1.1,110,6,0.0,3.2,0.5,Education,6,10.2,9.8
+Melinda Harris,19,Other,South Antonio,3.5,5.1,86,5,2.4,3,8,10,1.4,148,19,0.9,3.7,0.7,Education,9,8.4,10.0
+Becky Perkins,17,Female,Davidshire,5.5,7.5,90,7,0.9,6,2,2,0.7,55,7,2.5,1.0,0.3,Other,9,4.4,7.8
+Gina Wilson,18,Other,Kingfurt,6.2,7.6,79,1,1.6,6,10,3,0.1,54,14,2.5,0.0,1.5,Education,5,6.7,8.8
+Nicholas Richmond,94,Other,Michaelberg,8.5,5.7,62,7,0.5,10,4,6,1.7,33,5,4.4,0.4,1.5,Other,6,3.7,10.0
+Bailey Flores,15,Other,Lake Martha,4.1,4.5,59,8,0.8,10,1,8,0.6,32,10,2.2,1.0,0.5,Education,9,9.3,7.7
+Ethan Marquez,19,Male,Port Zacharyborough,4.7,5.2,99,7,1.2,5,4,1,0.2,36,16,2.6,1.6,1.6,Gaming,2,0.7,10.0
+Mr. Samuel Miller DDS,31,Male,Port Vincentchester,3.2,8.3,58,8,1.6,8,8,4,1.0,72,7,3.2,1.0,1.1,Gaming,3,4.2,6.1
+Brittany King,19,Female,East Janet,3.0,10.0,96,2,0.5,9,1,10,1.3,134,10,1.9,1.5,1.2,Gaming,1,4.7,6.1
+Tammy Rodriguez,15,Male,Heatherton,5.3,6.6,85,9,2.3,6,1,9,1.0,50,6,1.2,0.5,0.6,Gaming,6,6.7,5.9
+Christian Perkins,17,Male,East Wendymouth,6.7,8.5,91,4,1.4,8,7,2,0.2,49,9,2.1,3.5,1.5,Browsing,8,5.7,10.0
+Amy Duncan,11,Other,Georgeberg,3.8,4.6,93,5,0.2,3,2,8,1.8,64,5,2.2,3.4,0.4,Gaming,7,6.7,9.4
+Sarah Nguyen,76,Female,South Heatherton,7.4,5.8,70,4,0.6,4,9,3,1.1,59,19,4.3,0.4,0.4,Gaming,8,9.1,10.0
+Alexander Bailey,77,Other,Jasminville,0.8,7.4,70,7,1.7,9,1,1,0.8,67,10,2.9,0.9,1.2,Browsing,6,8.9,4.2
+Lawrence Ritter,32,Other,South Megan,1.5,5.7,55,8,0.7,8,4,4,1.2,48,19,2.0,1.4,0.6,Other,3,5.5,6.8
+Lisa Guerra,16,Male,South Kellystad,4.1,5.4,62,6,1.0,8,9,6,2.1,62,9,2.3,0.0,1.6,Other,9,7.1,6.7
+Dr. Shelly Miller,13,Male,East Randy,4.5,6.9,84,4,1.0,6,9,3,1.0,48,12,1.8,1.7,0.5,Social Media,6,3.6,7.9
+Brandon Peters,20,Other,Lake Anthonyland,3.0,5.7,66,6,0.7,2,3,2,1.4,39,14,2.8,1.8,0.3,Education,2,6.5,8.3
+Ashley Daniels DDS,8,Male,Port Benjamin,5.2,8.6,87,0,1.1,6,10,1,0.2,80,12,1.2,1.4,1.7,Social Media,10,4.6,7.5
+Joel Patterson,18,Other,Jessicabury,8.1,7.8,84,8,1.0,2,5,7,0.9,53,10,2.0,0.0,0.5,Browsing,2,7.0,9.3
+Susan Mcintosh,18,Other,Bakerland,1.9,7.3,97,8,1.0,4,5,8,0.8,139,17,1.7,1.9,1.5,Gaming,3,4.1,8.0
+Eric Baldwin,16,Other,East Heidi,4.9,6.8,56,1,0.9,2,7,5,0.6,86,11,2.8,2.0,0.7,Social Media,5,8.7,10.0
+Robert Gilbert,18,Male,Douglasfort,7.2,6.6,76,2,1.3,5,10,1,1.1,145,9,3.2,0.7,0.9,Other,9,4.9,10.0
+Sarah Harrison,15,Other,North Cherylburgh,2.0,5.9,74,5,0.9,2,9,6,1.1,47,12,2.0,1.3,1.4,Other,1,4.4,5.7
+Jonathan Guerra,62,Male,West Jennifer,4.6,7.6,61,9,2.3,8,10,4,1.6,62,9,3.0,2.3,1.7,Education,7,3.0,9.1
+Paul Dunn,18,Other,New Deniseville,3.1,4.2,61,9,1.1,10,3,7,1.1,112,11,2.2,0.4,1.7,Gaming,6,4.2,8.0
+Nicole Jimenez,98,Other,Lake Anthony,0.0,5.4,69,8,2.0,6,10,6,1.5,136,8,3.3,1.2,0.0,Gaming,3,3.7,6.1
+Barry Rose,27,Male,Williamhaven,1.8,4.7,87,1,0.3,2,5,10,0.6,24,14,2.2,0.0,0.0,Social Media,9,5.7,4.9
+Courtney Rice,16,Other,Lake Jacobbury,7.7,5.4,62,6,0.5,8,6,5,1.5,46,5,2.5,2.5,0.5,Education,10,3.8,10.0
+Edward Hartman,13,Female,Lake Carol,5.3,5.8,80,8,2.5,6,5,7,0.7,29,13,3.2,2.9,2.3,Other,6,4.7,10.0
+April Wilkerson,6,Male,Perkinsfurt,3.6,8.3,61,8,0.5,4,8,8,1.3,40,9,3.3,2.2,1.7,Social Media,6,5.6,7.5
+Michael Dudley,8,Male,West Jasonstad,9.5,5.8,68,7,1.3,3,9,9,1.3,113,17,2.5,2.0,0.2,Social Media,3,7.6,10.0
+Sonia Smith,65,Other,Lake Logan,5.1,5.4,68,0,1.2,2,4,8,1.3,110,12,3.2,1.5,1.8,Education,3,4.7,10.0
+Joshua Howard,43,Other,Stephaniehaven,2.8,6.0,79,8,0.7,1,8,4,0.6,78,5,2.2,1.3,0.4,Gaming,4,6.7,5.9
+Laura Burke,77,Other,Craigbury,5.9,6.6,54,10,1.6,10,10,6,1.1,29,12,2.2,0.0,0.2,Gaming,5,3.5,7.8
+Brandi King,53,Female,Evanschester,1.0,6.2,60,5,1.4,6,3,10,0.4,25,16,3.1,0.0,2.0,Gaming,4,5.8,4.7
+Eric Logan,40,Female,Marthafurt,3.8,4.9,92,8,0.0,5,5,3,2.2,43,7,1.9,3.3,1.6,Gaming,9,8.3,8.8
+Brent Brown,68,Male,Lake Gregory,7.4,5.4,76,4,1.8,10,2,5,1.2,42,19,2.3,0.9,0.7,Gaming,8,5.9,10.0
+Angela Duncan,93,Male,Lake Rebekah,5.5,8.5,64,8,0.0,9,9,1,0.6,41,7,2.3,2.7,0.3,Other,10,7.0,8.5
+Cheryl Castillo,16,Other,Paigefort,4.1,5.0,54,1,0.2,7,9,9,0.7,31,11,3.1,0.9,0.7,Education,8,7.7,8.4
+Sergio Evans,13,Female,Port Andrew,2.9,6.0,69,10,2.6,7,10,4,1.2,58,5,3.7,0.7,0.3,Gaming,8,8.5,6.5
+Erin Lee,17,Female,Ruthbury,3.4,7.5,72,3,1.8,9,8,4,1.0,101,14,3.6,1.4,1.5,Other,2,4.0,9.5
+Christopher Wright,18,Other,North Johnnystad,9.4,7.3,50,7,0.9,10,7,1,1.4,119,16,0.4,1.7,0.6,Other,1,3.5,10.0
+Leonard Lewis,15,Female,Coffeyville,6.9,5.1,63,10,2.1,4,1,1,1.4,59,12,2.8,0.3,1.6,Browsing,4,8.3,10.0
+Jesse Gonzalez,16,Other,South Brandonfurt,4.9,6.7,52,10,1.3,9,3,1,0.1,67,10,0.8,1.8,0.6,Gaming,8,6.1,7.5
+Sierra Tran,32,Female,Lake Thomasport,0.9,7.4,94,2,1.5,10,1,4,0.0,104,11,3.0,2.3,0.0,Browsing,4,3.4,6.8
+Patrick Li,3,Female,North Richard,6.8,5.8,77,5,1.2,5,7,8,1.8,21,5,1.4,1.1,0.0,Social Media,2,9.7,7.8
+Corey Weaver,28,Male,Jamesfort,2.6,7.3,54,8,0.1,3,4,6,0.3,103,15,2.2,1.8,1.3,Gaming,3,4.8,8.0
+Michelle Dunn,24,Female,Port Sarah,2.3,4.3,56,4,0.2,10,8,6,1.0,72,10,2.1,2.1,2.6,Social Media,3,6.1,7.8
+John Benson,52,Other,Nolanside,2.1,7.1,50,1,0.9,2,1,8,0.6,26,18,3.3,0.8,0.0,Education,8,7.0,6.8
+Danielle Bates,66,Other,Charleston,4.5,4.8,82,4,1.1,1,6,5,1.0,21,20,1.9,2.9,0.2,Gaming,5,7.8,10.0
+Wendy Perry,67,Female,West James,6.1,3.2,60,4,0.5,5,8,1,1.3,48,11,2.0,2.8,0.4,Other,4,7.5,10.0
+Amy Fox,54,Male,New Shirleybury,7.8,6.8,98,2,1.4,10,9,3,0.8,39,18,1.1,0.8,1.8,Gaming,8,6.0,10.0
+Renee Dean,22,Female,Lake Jacobmouth,3.5,7.8,50,9,0.5,10,2,9,1.7,81,17,0.5,1.2,2.9,Education,4,6.5,6.3
+Marc Mills,19,Female,New Denisechester,8.8,7.1,90,1,0.7,1,4,7,1.3,95,18,1.7,1.7,1.0,Browsing,8,5.9,10.0
+John Dawson,19,Female,South David,2.2,7.6,86,5,1.4,1,3,8,1.0,64,5,1.5,2.3,0.7,Education,7,8.9,4.5
+James Anderson,14,Other,Lake Kenneth,4.2,6.3,63,3,0.8,8,7,3,1.2,70,6,2.4,2.5,1.6,Education,4,7.2,8.5
+Carl Cantu,13,Male,New Shannontown,4.3,6.5,64,3,0.6,10,7,4,0.0,67,20,3.0,2.8,0.7,Social Media,9,8.3,10.0
+Jordan Wilson DVM,17,Female,Marieland,7.0,6.7,91,3,0.4,4,10,7,0.0,45,5,2.7,2.2,0.8,Browsing,3,6.1,10.0

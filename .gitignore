@@ -21,11 +21,8 @@ mlartifacts/
 mlflow.db
 
 # DVC / Pipeline outputs & artifacts
-artifacts/
-reports/
 /data/ingested/
 /data/processed/
-/models/
 
 # macOS & IDE files
 .DS_Store

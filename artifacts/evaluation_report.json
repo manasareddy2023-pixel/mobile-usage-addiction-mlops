@@ -1,0 +1,21 @@
+{
+  "best_model": "random_forest",
+  "best_r2_score": 0.9568,
+  "metrics": {
+    "ridge": {
+      "r2_score": 0.7364,
+      "mae": 0.6437,
+      "rmse": 0.8243
+    },
+    "random_forest": {
+      "r2_score": 0.9568,
+      "mae": 0.1839,
+      "rmse": 0.3336
+    },
+    "gradient_boosting": {
+      "r2_score": 0.9431,
+      "mae": 0.2856,
+      "rmse": 0.3828
+    }
+  }
+}
