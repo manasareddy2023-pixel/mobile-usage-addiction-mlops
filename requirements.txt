@@ -1,0 +1,17 @@
+# Core Data & ML
+numpy
+pandas
+scikit-learn
+scipy
+joblib
+
+# Visualization (EDA & Evaluation)
+matplotlib
+seaborn
+
+# Experiment Tracking & Pipeline Versioning (MLOps)
+mlflow
+dvc
+
+# Web App Deployment
+streamlit

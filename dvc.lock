@@ -1,0 +1,158 @@
+schema: '2.0'
+stages:
+  data_ingestion:
+    cmd: python src/data_ingestion.py
+    deps:
+    - path: data/phone_addiction_dataset.csv
+      hash: md5
+      md5: 5093956ff225df7d507ab0af0215ec78
+      size: 595229
+    - path: src/data_ingestion.py
+      hash: md5
+      md5: e2c068e9258b53db47443ac41afdc3e7
+      size: 1369
+    params:
+      params.yaml:
+        data_ingestion.random_state: 42
+        data_ingestion.raw_data_path: artifacts/raw.csv
+        data_ingestion.source_path: data/phone_addiction_dataset.csv
+        data_ingestion.test_data_path: artifacts/test.csv
+        data_ingestion.test_size: 0.2
+        data_ingestion.train_data_path: artifacts/train.csv
+    outs:
+    - path: artifacts/raw.csv
+      hash: md5
+      md5: 3a99ce03131280dcad6cdc2b5d155e30
+      size: 608902
+    - path: artifacts/test.csv
+      hash: md5
+      md5: 56690fe1a0242cc9f1f618fcb672e8b0
+      size: 121958
+    - path: artifacts/train.csv
+      hash: md5
+      md5: a65757a463dee38b1cf9a7977ab8849d
+      size: 487294
+  data_preprocessing:
+    cmd: python src/data_preprocessing.py
+    deps:
+    - path: artifacts/test.csv
+      hash: md5
+      md5: 56690fe1a0242cc9f1f618fcb672e8b0
+      size: 121958
+    - path: artifacts/train.csv
+      hash: md5
+      md5: a65757a463dee38b1cf9a7977ab8849d
+      size: 487294
+    - path: src/data_preprocessing.py
+      hash: md5
+      md5: 45bc6467098b33a53dfe454efcbaa2b8
+      size: 2043
+    params:
+      params.yaml:
+        data_preprocessing.clean_test_path: artifacts/clean_test.csv
+        data_preprocessing.clean_train_path: artifacts/clean_train.csv
+        data_preprocessing.drop_cols:
+        - Name
+        - Location
+    outs:
+    - path: artifacts/clean_test.csv
+      hash: md5
+      md5: 2829af746a880f4c934f8376144a2d14
+      size: 89073
+    - path: artifacts/clean_train.csv
+      hash: md5
+      md5: 451b2d7fcc041ca945553cb56afe3bbd
+      size: 354358
+  feature_engineering:
+    cmd: python src/feature_engineering.py
+    deps:
+    - path: artifacts/clean_test.csv
+      hash: md5
+      md5: 2829af746a880f4c934f8376144a2d14
+      size: 89073
+    - path: artifacts/clean_train.csv
+      hash: md5
+      md5: 451b2d7fcc041ca945553cb56afe3bbd
+      size: 354358
+    - path: src/feature_engineering.py
+      hash: md5
+      md5: ca2e2214d4808bf6623451f303826e6f
+      size: 3618
+    params:
+      params.yaml:
+        feature_engineering.preprocessor_path: artifacts/preprocessor.pkl
+        feature_engineering.target_col: Addiction_Level
+        feature_engineering.test_features_path: artifacts/test_features.npz
+        feature_engineering.train_features_path: artifacts/train_features.npz
+    outs:
+    - path: artifacts/preprocessor.pkl
+      hash: md5
+      md5: 38c0975805a3dd77d660a3edb8986469
+      size: 4013
+    - path: artifacts/test_features.npz
+      hash: md5
+      md5: 590b907ec9130122df2e50db90cdfba8
+      size: 259474
+    - path: artifacts/train_features.npz
+      hash: md5
+      md5: 1ab96279a69b60274ef3fc975f9b1681
+      size: 1033186
+  model_building:
+    cmd: python src/model_building.py
+    deps:
+    - path: artifacts/train_features.npz
+      hash: md5
+      md5: 1ab96279a69b60274ef3fc975f9b1681
+      size: 1033186
+    - path: src/model_building.py
+      hash: md5
+      md5: 7a9376e4e8eef869766b9ac08f3ca53e
+      size: 1504
+    params:
+      params.yaml:
+        model_building.gradient_boosting:
+          n_estimators: 100
+          learning_rate: 0.1
+          max_depth: 3
+        model_building.models_dir: artifacts/models
+        model_building.random_forest:
+          n_estimators: 150
+          max_depth:
+        model_building.random_state: 42
+        model_building.ridge:
+          alpha: 1.0
+    outs:
+    - path: artifacts/models
+      hash: md5
+      md5: 626351e37145c73ed4b09fb8438067d9.dir
+      size: 25713630
+      nfiles: 3
+  model_evaluation:
+    cmd: python src/model_evaluation.py
+    deps:
+    - path: artifacts/models
+      hash: md5
+      md5: 626351e37145c73ed4b09fb8438067d9.dir
+      size: 25713630
+      nfiles: 3
+    - path: artifacts/test_features.npz
+      hash: md5
+      md5: 590b907ec9130122df2e50db90cdfba8
+      size: 259474
+    - path: src/model_evaluation.py
+      hash: md5
+      md5: 3ddf6f24e375e8ff67fc1b44e357d411
+      size: 2377
+    params:
+      params.yaml:
+        model_evaluation.best_model_path: artifacts/best_model.pkl
+        model_evaluation.report_path: reports/evaluation_report.json
+    outs:
+    - path: artifacts/best_model.pkl
+      hash: md5
+      md5: 958ddeda53591a2767efec39217f48c0
+      size: 25574060
+    - path: reports/evaluation_report.json
+      hash: md5
+      md5: 069ce02efa6d9d9188e62c0046889afc
+      size: 371

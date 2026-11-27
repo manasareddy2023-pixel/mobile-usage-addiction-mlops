@@ -1,0 +1,17 @@
+myenv/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.git/
+.gitignore
+.dvc/
+.dvcignore
+.env
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
+.idea/
+mlruns/
+mlartifacts/
+mlflow.db

@@ -1,0 +1,37 @@
+data_ingestion:
+  source_path: data/phone_addiction_dataset.csv
+  raw_data_path: artifacts/raw.csv
+  train_data_path: artifacts/train.csv
+  test_data_path: artifacts/test.csv
+  test_size: 0.2
+  random_state: 42
+
+data_preprocessing:
+  clean_train_path: artifacts/clean_train.csv
+  clean_test_path: artifacts/clean_test.csv
+  drop_cols:
+    - Name
+    - Location
+
+feature_engineering:
+  target_col: Addiction_Level
+  preprocessor_path: artifacts/preprocessor.pkl
+  train_features_path: artifacts/train_features.npz
+  test_features_path: artifacts/test_features.npz
+
+model_building:
+  models_dir: artifacts/models
+  random_state: 42
+  ridge:
+    alpha: 1.0
+  random_forest:
+    n_estimators: 150
+    max_depth: null
+  gradient_boosting:
+    n_estimators: 100
+    learning_rate: 0.1
+    max_depth: 3
+
+model_evaluation:
+  best_model_path: artifacts/best_model.pkl
+  report_path: reports/evaluation_report.json

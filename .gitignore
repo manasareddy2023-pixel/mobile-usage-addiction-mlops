@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+myenv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# MLflow
+mlruns/
+mlartifacts/
+mlflow.db
+
+# DVC / Pipeline outputs & artifacts
+artifacts/
+reports/
+/data/ingested/
+/data/processed/
+/models/
+
+# macOS & IDE files
+.DS_Store
+.vscode/
+.idea/

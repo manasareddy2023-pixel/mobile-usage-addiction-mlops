@@ -1,0 +1,76 @@
+stages:
+  data_ingestion:
+    cmd: python src/data_ingestion.py
+    deps:
+      - src/data_ingestion.py
+      - data/phone_addiction_dataset.csv
+    params:
+      - data_ingestion.source_path
+      - data_ingestion.raw_data_path
+      - data_ingestion.train_data_path
+      - data_ingestion.test_data_path
+      - data_ingestion.test_size
+      - data_ingestion.random_state
+    outs:
+      - artifacts/raw.csv
+      - artifacts/train.csv
+      - artifacts/test.csv
+
+  data_preprocessing:
+    cmd: python src/data_preprocessing.py
+    deps:
+      - src/data_preprocessing.py
+      - artifacts/train.csv
+      - artifacts/test.csv
+    params:
+      - data_preprocessing.clean_train_path
+      - data_preprocessing.clean_test_path
+      - data_preprocessing.drop_cols
+    outs:
+      - artifacts/clean_train.csv
+      - artifacts/clean_test.csv
+
+  feature_engineering:
+    cmd: python src/feature_engineering.py
+    deps:
+      - src/feature_engineering.py
+      - artifacts/clean_train.csv
+      - artifacts/clean_test.csv
+    params:
+      - feature_engineering.target_col
+      - feature_engineering.preprocessor_path
+      - feature_engineering.train_features_path
+      - feature_engineering.test_features_path
+    outs:
+      - artifacts/preprocessor.pkl
+      - artifacts/train_features.npz
+      - artifacts/test_features.npz
+
+  model_building:
+    cmd: python src/model_building.py
+    deps:
+      - src/model_building.py
+      - artifacts/train_features.npz
+    params:
+      - model_building.models_dir
+      - model_building.random_state
+      - model_building.ridge
+      - model_building.random_forest
+      - model_building.gradient_boosting
+    outs:
+      - artifacts/models
+
+  model_evaluation:
+    cmd: python src/model_evaluation.py
+    deps:
+      - src/model_evaluation.py
+      - artifacts/test_features.npz
+      - artifacts/models
+    params:
+      - model_evaluation.best_model_path
+      - model_evaluation.report_path
+    outs:
+      - artifacts/best_model.pkl
+    metrics:
+      - reports/evaluation_report.json:
+          cache: false
