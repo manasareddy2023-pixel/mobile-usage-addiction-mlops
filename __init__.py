@@ -1,0 +1,1 @@
+"""Test suite for the Mobile Usage Addiction Level Prediction MLOps project."""
